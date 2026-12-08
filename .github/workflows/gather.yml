@@ -78,8 +78,8 @@ jobs:
           INPUT_MODEL: ${{ inputs.model }}
         run: |
           if [ -z "${GEMINI_API_KEY:-}" ]; then
-            echo "Error: GEMINI_API_KEY repository secret is not configured." >&2
-            exit 1
+            echo "GEMINI_API_KEY not set: skipping Gemini API gather (feeds still published)."
+            exit 0
           fi
           EXTRA_ARGS=()
           if [ "${INPUT_WEEKLY}" = "true" ]; then
@@ -114,11 +114,13 @@ jobs:
 
           mkdir -p "../content-tree/inbox/${BRIEF_DATE}"
           cp "inbox-out/${BRIEF_DATE}/feeds.json" "../content-tree/inbox/${BRIEF_DATE}/feeds.json"
-          cp "inbox-out/${BRIEF_DATE}/gemini.md" "../content-tree/inbox/${BRIEF_DATE}/gemini.md"
+          if [ -f "inbox-out/${BRIEF_DATE}/gemini.md" ]; then
+            cp "inbox-out/${BRIEF_DATE}/gemini.md" "../content-tree/inbox/${BRIEF_DATE}/gemini.md"
+          fi
 
           git -C ../content-tree config user.name "github-actions[bot]"
           git -C ../content-tree config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git -C ../content-tree add "inbox/${BRIEF_DATE}/feeds.json" "inbox/${BRIEF_DATE}/gemini.md"
+          git -C ../content-tree add "inbox/${BRIEF_DATE}"
 
           if git -C ../content-tree diff --cached --quiet; then
             echo "No inbox changes to commit for ${BRIEF_DATE}."
