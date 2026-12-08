@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Archive — Morning Brief</title>
+  <meta name="description" content="Past editions of Morning Brief, listed newest first.">
+  <meta name="theme-color" content="#FAF7F2">
+
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/icons/icon-192.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap"></noscript>
+  <link rel="modulepreload" href="./assets/js/archive.js">
+  <link rel="modulepreload" href="./assets/js/config.js">
+  <link rel="modulepreload" href="./assets/js/theme.js">
+
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var q = params.get('theme');
+        var stored = window.localStorage.getItem('morning-brief-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = (q === 'light' || q === 'dark')
+          ? q
+          : ((stored === 'light' || stored === 'dark') ? stored : (prefersDark ? 'dark' : 'light'));
+        document.documentElement.dataset.theme = theme;
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', theme === 'dark' ? '#14130F' : '#FAF7F2');
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <script type="module" src="./assets/js/archive.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a class="masthead-brand" id="masthead-home-link" href="./">
+        <span class="masthead-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="24" height="24" fill="none">
+            <path d="M6 19a10 10 0 0 1 20 0Z" fill="#B54007"/>
+            <path d="M16 4v3M7.5 8.5l2.1 2.1M24.5 8.5l-2.1 2.1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            <line x1="3" y1="21.5" x2="29" y2="21.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <line x1="5" y1="25.5" x2="27" y2="25.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="masthead-title">Morning Brief</span>
+      </a>
+
+      <div class="masthead-actions">
+        <a class="masthead-link" id="masthead-today-link" href="./">Today</a>
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-pressed="false"
+          aria-label="Switch to dark paper theme"
+        >
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/>
+          </svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <span class="theme-toggle-label">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-content" tabindex="-1">
+    <div id="archive-root" aria-live="polite">
+      <header class="edition-header">
+        <div class="edition-kicker-row">
+          <span class="edition-kicker">Editions</span>
+        </div>
+        <h1 class="edition-date">Archive</h1>
+      </header>
+      <p class="archive-intro">Loading past editions…</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <span>Morning Brief</span>
+        <span class="edition-meta-sep" aria-hidden="true">·</span>
+        <span id="footer-version">v1.0.0</span>
+        <span class="edition-meta-sep" aria-hidden="true">·</span>
+        <span id="footer-source">Live edition</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

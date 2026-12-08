@@ -1,0 +1,82 @@
+# Verified free RSS/Atom feeds grouped by section.
+# Never add x.com / twitter.com or scraping endpoints here.
+
+sources:
+  ai:
+    - name: Hacker News (100+ pts)
+      url: https://hnrss.org/frontpage?points=100
+      max_items: 15
+    - name: OpenAI News
+      url: https://openai.com/news/rss.xml
+      max_items: 10
+    - name: Google DeepMind Blog
+      url: https://deepmind.google/blog/rss.xml
+      max_items: 10
+    - name: Google AI Blog
+      url: https://blog.google/technology/ai/rss/
+      max_items: 10
+    - name: Hugging Face Blog
+      url: https://huggingface.co/blog/feed.xml
+      max_items: 10
+    - name: MIT News AI
+      url: https://news.mit.edu/rss/topic/artificial-intelligence2
+      max_items: 8
+    - name: Anthropic GitHub Activity
+      url: https://github.com/anthropics.atom
+      max_items: 8
+
+  fde:
+    - name: The Pragmatic Engineer
+      url: https://newsletter.pragmaticengineer.com/feed
+      max_items: 8
+    - name: Martin Fowler
+      url: https://martinfowler.com/feed.atom
+      max_items: 8
+    - name: GitHub Engineering Blog
+      url: https://github.blog/engineering/feed/
+      max_items: 8
+    - name: Engineering at Meta
+      url: https://engineering.fb.com/feed/
+      max_items: 8
+    - name: Vercel Blog
+      url: https://vercel.com/atom
+      max_items: 8
+
+  india:
+    - name: Press Information Bureau (PIB) India
+      url: https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3
+      max_items: 15
+    - name: The Hindu National
+      url: https://www.thehindu.com/news/national/feeder/default.rss
+      max_items: 12
+    - name: Mint News
+      url: https://www.livemint.com/rss/news
+      max_items: 10
+
+  cricket:
+    - name: ESPNcricinfo India
+      url: https://www.espncricinfo.com/rss/content/story/feeds/6.xml
+      max_items: 12
+    - name: ESPNcricinfo Global
+      url: https://www.espncricinfo.com/rss/content/story/feeds/0.xml
+      max_items: 10
+    - name: BBC Sport Cricket
+      url: https://feeds.bbci.co.uk/sport/cricket/rss.xml
+      max_items: 10
+
+  kids:
+    - name: NASA Learning Resources
+      url: https://www.nasa.gov/learning-resources/feed/
+      max_items: 6
+    - name: Science Sparks
+      url: https://www.science-sparks.com/feed/
+      max_items: 6
+    - name: TinkerLab
+      url: https://tinkerlab.com/feed/
+      max_items: 6
+    - name: Left Brain Craft Brain
+      url: https://leftbraincraftbrain.com/feed/
+      max_items: 6
+    - name: KQED MindShift
+      url: https://ww2.kqed.org/mindshift/feed/
+      max_items: 6

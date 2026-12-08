@@ -1,0 +1,338 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T12:42:00Z",
+  "read_minutes": 5,
+  "top3": [
+    {
+      "text": "Sample: Anthropic publishes a compact tool-use caching pattern that cuts multi-step agent latency by 38%.",
+      "section": "ai"
+    },
+    {
+      "text": "Sample: Forward-deployed teams are shifting from bespoke Python glue scripts to replayable trace harnesses before customer handoff.",
+      "section": "fde"
+    },
+    {
+      "text": "Sample: RBI simplifies NRE-to-NRO recurring bill autopay limits for overseas Indian families.",
+      "section": "india"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "Prompt-cached tool schemas trim multi-turn agent latency (Sample)",
+          "what": "Caching static MCP and tool definitions across turns avoids re-tokenizing thousands of schema lines on every tool loop.",
+          "use": "Pin stable tool lists at the top of your system block in coding agents so long debugging sessions stay fast and cheap.",
+          "tag": "Feature",
+          "sources": [
+            {
+              "name": "Engineering notes",
+              "url": "https://example.com/ai/tool-schema-caching"
+            }
+          ],
+          "via": "official",
+          "diagram": "flowchart LR\n  S[\"System + Tool Schemas (Cached)\"] --> M[\"Reasoning Turn\"]\n  U[\"New User Message\"] --> M\n  M --> T[\"Tool Call Result\"]\n  T --> M"
+        },
+        {
+          "headline": "Open-weight 32B reasoning checkpoint matches frontier SQL accuracy (Sample)",
+          "what": "A quantized 32B model scores within 2% of flagship models on enterprise text-to-SQL benchmarks while fitting on a single L40S GPU.",
+          "use": "Viable candidate for air-gapped client VPC deployments where sensitive financial tables cannot leave customer infrastructure.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "Model card",
+              "url": "https://example.com/ai/sql-checkpoint-32b"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://example.com/hn/sql-checkpoint-discussion"
+            }
+          ],
+          "via": "web",
+          "diagram": "flowchart TB\n  Q[\"Natural Language Question\"] --> R[\"Schema Retriever (Top-12 Tables)\"]\n  R --> G[\"Local 32B SQL Model\"]\n  G --> V[\"Read-Only AST Validator\"]\n  V -->|Valid| DB[\"Warehouse Query\"]\n  V -->|Invalid| G"
+        },
+        {
+          "headline": "Structured diff sandboxes replace raw bash for agent file edits (Sample)",
+          "what": "A lightweight open-source runner wraps agent file edits in git worktree snapshots with automatic rollback on failing smoke checks.",
+          "use": "Adopt this pattern in internal enterprise agent templates so non-destructive dry runs are the default for customer repos.",
+          "tag": "Tool",
+          "sources": [
+            {
+              "name": "GitHub repository",
+              "url": "https://example.com/ai/diff-sandbox-runner"
+            }
+          ],
+          "via": "web",
+          "diagram": "sequenceDiagram\n  participant A as Agent\n  participant W as Git Worktree\n  participant T as Smoke Tests\n  A->>W: Apply patch\n  W->>T: Run check\n  alt Passes\n    T-->>A: Fast-forward branch\n  else Fails\n    T-->>W: Rollback snapshot\n  end"
+        },
+        {
+          "headline": "Eval study shows synthetic user personas miss real edge-case jargon (Sample)",
+          "what": "Researchers compared 1,000 simulated enterprise chats against production logs and found 41% of failures came from domain acronyms.",
+          "use": "Always seed customer eval suites with 20 real anonymized support tickets before trusting synthetic benchmarks.",
+          "tag": "Research",
+          "sources": [
+            {
+              "name": "Paper summary",
+              "url": "https://example.com/ai/domain-acronyms-eval"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Lightweight Python workflow library drops external broker requirement (Sample)",
+          "what": "A new 400-line SQLite-backed durable task queue lets small agent services resume interrupted multi-step runs after container restarts.",
+          "use": "Clean fit for scheduled internal reporting scripts without standing up Redis or Temporal.",
+          "tag": "Framework",
+          "sources": [
+            {
+              "name": "Release notes",
+              "url": "https://example.com/ai/sqlite-durable-tasks"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Browser agent benchmark highlights login-wall and session handoff gaps (Sample)",
+          "what": "Updated web automation suite finds most failures occur during multi-tab OAuth redirects rather than DOM clicking.",
+          "use": "Prefer official CLI or scoped OAuth APIs over browser automation whenever integrating enterprise SaaS tools.",
+          "tag": "Research",
+          "sources": [
+            {
+              "name": "Benchmark report",
+              "url": "https://example.com/ai/browser-oauth-gaps"
+            }
+          ],
+          "via": "web"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "Skill of the day: Replayable customer failure harnesses (Sample)",
+          "what": "Capture every broken customer prompt, tool payload, and expected output as a single JSON fixture you can re-run in under 5 seconds.",
+          "use": "Turns one-off Slack bug reports during field deployments into permanent regression guards before handover.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Field engineering handbook",
+              "url": "https://example.com/fde/replay-harnesses"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  Before[\"Before: Ad-hoc Prompt Tweak -> Fragile Fix\"]\n  After[\"After: Ticket JSON -> Replay Suite -> Verified Prompt\"]\n  Before --> After"
+        },
+        {
+          "headline": "Case study: Cutting healthcare intake onboarding from 6 weeks to 4 days (Sample)",
+          "what": "An FDE team shipped a read-only shadow pipeline on day 2 so clinical ops could inspect extracted fields side-by-side before cutover.",
+          "use": "Propose a zero-write shadow mode in week-one enterprise kickoffs to earn stakeholder trust early.",
+          "tag": "Case study",
+          "sources": [
+            {
+              "name": "Pragmatic Engineer note",
+              "url": "https://example.com/fde/shadow-mode-onboarding"
+            }
+          ],
+          "via": "web"
+        },
+        {
+          "headline": "Try this week: Write a 1-page customer exit criteria doc on Day 1 (Sample)",
+          "what": "Define three measurable accuracy and latency numbers that turn a prototype engagement into production ownership.",
+          "use": "Share the scorecard in your Friday sponsor update so scope stays crisp and handoff never drags.",
+          "tag": "Try this week",
+          "sources": [
+            {
+              "name": "FDE playbook",
+              "url": "https://example.com/fde/exit-criteria-template"
+            }
+          ],
+          "via": "official"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: government",
+      "items": [
+        {
+          "headline": "RBI streamlines NRE/NRO recurring utility autopay rules (Sample)",
+          "what": "Updated circular raises e-mandate limits for family healthcare, school fee, and municipal property tax payments from overseas accounts.",
+          "tag": "Finance",
+          "sources": [
+            {
+              "name": "PIB release",
+              "url": "https://example.com/india/rbi-nro-emandate"
+            }
+          ],
+          "via": "official"
+        },
+        {
+          "headline": "OCI portal adds unified digital document re-upload flow (Sample)",
+          "what": "Passport-renewal updates for OCI holders now support single-session PDF verification with tracked status alerts.",
+          "tag": "Policy",
+          "sources": [
+            {
+              "name": "Ministry notice",
+              "url": "https://example.com/india/oci-portal-update"
+            }
+          ],
+          "via": "official"
+        },
+        {
+          "headline": "UPI International expands merchant QR acceptance in three corridors (Sample)",
+          "what": "NPCI adds new retail payment acquirers so NRE-linked UPI apps clear cross-border merchant bills without card surcharges.",
+          "tag": "Payments",
+          "sources": [
+            {
+              "name": "National brief",
+              "url": "https://example.com/india/upi-international-expansion"
+            }
+          ],
+          "via": "web"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "India seal three-wicket chase in fourth T20I thriller (Sample)",
+          "what": "An unbeaten 54 off 31 balls by the middle order guided India past 186 with four deliveries remaining.",
+          "tag": "Result",
+          "sources": [
+            {
+              "name": "ESPNcricinfo report",
+              "url": "https://example.com/cricket/india-4th-t20i-report"
+            }
+          ],
+          "via": "web"
+        },
+        {
+          "headline": "Lead pacer cleared for final Test squad after workload review (Sample)",
+          "what": "Medical staff signed off on full-intensity bowling spells ahead of next week's series opener.",
+          "tag": "Squad",
+          "sources": [
+            {
+              "name": "BCCI advisory",
+              "url": "https://example.com/cricket/pacer-fitness-clearance"
+            }
+          ],
+          "via": "official"
+        },
+        {
+          "headline": "Next match: 5th T20I under lights tomorrow at 7:00 PM IST / 7:30 AM CT (Sample)",
+          "what": "Series decider shifts to a batting-friendly surface with dew expected after the 10-over mark.",
+          "tag": "Fixture",
+          "sources": [
+            {
+              "name": "Match preview",
+              "url": "https://example.com/cricket/5th-t20i-preview"
+            }
+          ],
+          "via": "web"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Kitchen Sink Paper-Boat Cargo Challenge (Sample)",
+          "what": "Fold three different paper boat shapes and test how many coins each hull holds before sinking.",
+          "use": "Ask him to predict which shape wins before dropping the first coin.",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "PBS Kids STEM",
+              "url": "https://example.com/kids/paper-boat-cargo"
+            }
+          ],
+          "via": "web",
+          "extra": {
+            "materials": ["Scrap printer paper", "Small tub or kitchen sink", "15-20 coins"],
+            "minutes": 25,
+            "learns": "Buoyancy, hull width vs. stability, and making a simple hypothesis"
+          }
+        },
+        {
+          "headline": "Austin Public Library Saturday ScratchJr Story Lab (Sample)",
+          "what": "Free 45-minute weekend workshop introducing age-6 kids to animated story blocks and character motion.",
+          "tag": "Program",
+          "sources": [
+            {
+              "name": "Austin Library events",
+              "url": "https://example.com/kids/austin-library-scratchjr"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "property",
+      "title": "Property watch",
+      "items": [
+        {
+          "headline": "Ground-floor corner retail shop, Prahlad Nagar (Sample)",
+          "what": "Road-facing commercial unit near corporate offices with existing frontage glass and basement parking allocation.",
+          "tag": "Commercial",
+          "sources": [
+            {
+              "name": "Portal listing",
+              "url": "https://example.com/property/ahmedabad-prahlad-nagar-shop"
+            }
+          ],
+          "via": "web",
+          "extra": {
+            "city": "Ahmedabad",
+            "price_inr": "₹1.32 cr",
+            "area_sqft": "680 sq ft carpet",
+            "verify": true
+          }
+        },
+        {
+          "headline": "Main-road double-height showroom unit, Kushalbagh stretch (Sample)",
+          "what": "Commercial storefront on high-footfall market corridor suitable for clinic, pharmacy, or bank branch.",
+          "tag": "Bank e-auction",
+          "sources": [
+            {
+              "name": "Bank e-auction notice",
+              "url": "https://example.com/property/banswara-kushalbagh-unit"
+            }
+          ],
+          "via": "web",
+          "extra": {
+            "city": "Banswara",
+            "price_inr": "₹1.05 cr",
+            "area_sqft": "920 sq ft built-up",
+            "verify": true
+          }
+        },
+        {
+          "headline": "High-street ground retail shop, Chembur East (Sample)",
+          "what": "Compact commercial shop close to metro station exit with clear RERA registration details to cross-check.",
+          "tag": "RERA check",
+          "sources": [
+            {
+              "name": "MahaRERA check",
+              "url": "https://example.com/property/mumbai-chembur-shop"
+            }
+          ],
+          "via": "web",
+          "extra": {
+            "city": "Mumbai",
+            "price_inr": "₹1.48 cr",
+            "area_sqft": "390 sq ft carpet",
+            "verify": true
+          }
+        }
+      ]
+    }
+  ]
+}

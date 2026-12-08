@@ -1,0 +1,98 @@
+sections:
+  - id: ai
+    title: "AI: latest and greatest"
+    cadence: daily
+    max_items: 8
+    tags:
+      - Model
+      - Feature
+      - Framework
+      - Tool
+      - Research
+    focus: >
+      Notable AI model releases, developer features, agent frameworks, coding tools,
+      and practical research from the past 24-48 hours. Include one-line "what it is"
+      and one-line "enterprise / agent workflow use case" notes. Flag unconfirmed rumors.
+    sources_hint: >
+      Official labs (Anthropic, OpenAI, Google DeepMind, Meta, Mistral), Hacker News,
+      GitHub Trending, Simon Willison, Latent Space, Ben's Bites, and watchlist voices.
+
+  - id: fde
+    title: "FDE corner"
+    cadence: daily
+    max_items: 3
+    tags:
+      - Skill
+      - Case study
+      - Try this week
+    focus: >
+      Forward Deployed Engineering and production AI implementation practice:
+      1 concrete skill of the day, 1 real-world case study / job pattern / engineering talk,
+      and 1 actionable "try this week" exercise. Keep career/field practice distinct from
+      general model news.
+    sources_hint: >
+      Pragmatic Engineer, engineering blogs (Palantir, OpenAI, Anthropic, Scale),
+      field engineering talks, Will Larson, Eugene Yan, Hamel Husain.
+
+  - id: india
+    title: "India: government"
+    cadence: daily
+    max_items: 3
+    tags:
+      - Finance
+      - Policy
+      - Payments
+      - Travel
+    focus: >
+      Official Government of India, RBI, NPCI, SEBI, and Ministry of External Affairs
+      policy decisions, circulars, or digital public infrastructure changes relevant to
+      overseas Indians and families.
+    sources_hint: >
+      Press Information Bureau (pib.gov.in), RBI press releases, The Hindu national desk.
+
+  - id: cricket
+    title: "Indian cricket"
+    cadence: daily
+    max_items: 3
+    tags:
+      - Result
+      - Squad
+      - Fixture
+    focus: >
+      Latest India men's, women's, and India A cricket match results, squad/injury updates,
+      BCCI selection announcements, and the next scheduled fixture with IST and US Central time.
+    sources_hint: >
+      ESPNcricinfo India news, BCCI official announcements, Cricbuzz.
+
+  - id: kids
+    alias: kiaan
+    title: "Kids corner"
+    cadence: daily
+    max_items: 2
+    tags:
+      - Activity
+      - Program
+    focus: >
+      1 simple screen-free at-home hands-on STEM, craft, or reading activity for a 6-year-old
+      (20-45 minutes, household materials, what concept it teaches) plus 1 Austin-area
+      weekend program or free online learning resource for age 6.
+    sources_hint: >
+      Austin Public Library, Austin Parks & Recreation, PBS Kids, Khan Academy Kids,
+      ScratchJr, Exploratorium Tinkering Studio.
+
+  - id: property
+    title: "Property watch"
+    cadence: weekly
+    day_of_week: sunday
+    max_items: 5
+    tags:
+      - Verify on portal
+      - Bank e-auction
+      - RERA
+    focus: >
+      Weekly Sunday digest of up to 5 commercial retail shop listings, bank e-auctions
+      (Baanknet / IBAPI), or RERA-registered commercial projects in Ahmedabad, Banswara,
+      or Mumbai. Surface direct public links and basic city/size metadata only; mark items
+      to verify directly on portal.
+    sources_hint: >
+      Baanknet, IBAPI, MahaRERA, GujRERA, indexed commercial portal listings.

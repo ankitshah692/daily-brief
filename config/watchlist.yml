@@ -1,0 +1,220 @@
+# Curated starter watchlist of AI & FDE voices.
+# Policy: NEVER scrape x.com or twitter.com.
+# `x_handle` is reference metadata only (e.g. for public search-grounded queries);
+# `feeds` lists strictly non-X RSS/Atom feeds (blog, Substack, GitHub, Bluesky RSS).
+
+policy:
+  do_not_scrape_x: true
+  allowed_feed_types:
+    - blog
+    - substack
+    - newsletter
+    - github
+    - bluesky_rss
+
+voices:
+  - name: Andrej Karpathy
+    role: AI researcher & educator
+    section: ai
+    x_handle: karpathy
+    feeds:
+      - type: blog
+        url: https://karpathy.bearblog.dev/feed/
+      - type: github
+        url: https://github.com/karpathy.atom
+      - type: bluesky_rss
+        url: https://bsky.app/profile/karpathy.bsky.social/rss
+
+  - name: Simon Willison
+    role: AI tooling & Datasette creator
+    section: ai
+    x_handle: simonw
+    feeds:
+      - type: blog
+        url: https://simonwillison.net/atom/everything/
+      - type: bluesky_rss
+        url: https://bsky.app/profile/simonwillison.net/rss
+
+  - name: swyx (Shawn Wang)
+    role: AI Engineering & Latent Space editor
+    section: ai
+    x_handle: swyx
+    feeds:
+      - type: substack
+        url: https://www.latent.space/feed
+      - type: bluesky_rss
+        url: https://bsky.app/profile/swyx.io/rss
+
+  - name: Eugene Yan
+    role: Applied ML & evals practitioner
+    section: fde
+    x_handle: eugeneyan
+    feeds:
+      - type: blog
+        url: https://eugeneyan.com/rss/
+
+  - name: Hamel Husain
+    role: LLM evals & developer tooling
+    section: fde
+    x_handle: HamelHusain
+    feeds:
+      - type: blog
+        url: https://hamel.dev/index.xml
+
+  - name: Lilian Weng
+    role: AI research synthesis
+    section: ai
+    x_handle: lilianweng
+    feeds:
+      - type: blog
+        url: https://lilianweng.github.io/index.xml
+
+  - name: Jay Alammar
+    role: Visual LLM & transformer explainers
+    section: ai
+    x_handle: JayAlammar
+    feeds:
+      - type: blog
+        url: https://jalammar.github.io/feed.xml
+
+  - name: Sebastian Raschka
+    role: LLM engineering & open-weights research
+    section: ai
+    x_handle: rasbt
+    feeds:
+      - type: substack
+        url: https://magazine.sebastianraschka.com/feed
+      - type: github
+        url: https://github.com/rasbt.atom
+
+  - name: Nathan Lambert
+    role: Post-training, RLHF & open models
+    section: ai
+    x_handle: natolambert
+    feeds:
+      - type: substack
+        url: https://www.interconnects.ai/feed
+
+  - name: Ethan Mollick
+    role: Enterprise AI adoption & field trials
+    section: ai
+    x_handle: emollick
+    feeds:
+      - type: substack
+        url: https://www.oneusefulthing.org/feed
+      - type: bluesky_rss
+        url: https://bsky.app/profile/emollick.bsky.social/rss
+
+  - name: Gergely Orosz
+    role: Software & forward-deployed engineering patterns
+    section: fde
+    x_handle: GergelyOrosz
+    feeds:
+      - type: substack
+        url: https://newsletter.pragmaticengineer.com/feed
+
+  - name: Will Larson
+    role: Engineering strategy & technical leadership
+    section: fde
+    x_handle: Lethain
+    feeds:
+      - type: blog
+        url: https://lethain.com/feeds/
+
+  - name: Charity Majors
+    role: Production engineering & observability
+    section: fde
+    x_handle: mipsytipsy
+    feeds:
+      - type: blog
+        url: https://charity.wtf/feed/
+
+  - name: Kelsey Hightower
+    role: Cloud infrastructure & customer engineering
+    section: fde
+    x_handle: kelseyhightower
+    feeds:
+      - type: github
+        url: https://github.com/kelseyhightower.atom
+
+  - name: Chip Huyen
+    role: AI engineering systems
+    section: ai
+    x_handle: chipro
+    feeds:
+      - type: blog
+        url: https://huyenchip.com/feed.xml
+
+  - name: Mitchell Hashimoto
+    role: Developer tools & agentic coding workflows
+    section: fde
+    x_handle: mitchellh
+    feeds:
+      - type: blog
+        url: https://mitchellh.com/feed.xml
+      - type: bluesky_rss
+        url: https://bsky.app/profile/mitchellh.com/rss
+
+  - name: Amanda Askell
+    role: Model alignment & character
+    section: ai
+    x_handle: AmandaAskell
+    feeds:
+      - type: bluesky_rss
+        url: https://bsky.app/profile/askell.bsky.social/rss
+
+  - name: Arvind Narayanan
+    role: AI evaluation & limits
+    section: ai
+    x_handle: random_walker
+    feeds:
+      - type: substack
+        url: https://www.aisnakeoil.com/feed
+
+  - name: Ben Tossell
+    role: Applied AI products & workflows
+    section: ai
+    x_handle: bentossell
+    feeds:
+      - type: newsletter
+        url: https://www.bensbites.com/feed
+
+  - name: Cameron R. Wolfe
+    role: Deep learning & frontier paper breakdowns
+    section: ai
+    x_handle: cw_research
+    feeds:
+      - type: substack
+        url: https://cameronrwolfe.substack.com/feed
+
+  - name: Harrison Chase
+    role: Agent frameworks & orchestration
+    section: fde
+    x_handle: hwchase17
+    feeds:
+      - type: github
+        url: https://github.com/hwchase17.atom
+
+  - name: Jerry Liu
+    role: Enterprise RAG & document agents
+    section: fde
+    x_handle: jerryjliu0
+    feeds:
+      - type: github
+        url: https://github.com/jerryjliu.atom
+
+  - name: Francois Chollet
+    role: Reasoning benchmarks & ARC
+    section: ai
+    x_handle: fchollet
+    feeds:
+      - type: github
+        url: https://github.com/fchollet.atom
+
+  - name: Georgi Gerganov
+    role: Local inference & llama.cpp
+    section: ai
+    x_handle: ggerganov
+    feeds:
+      - type: github
+        url: https://github.com/ggerganov.atom

@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T12:40:00Z",
+  "read_minutes": 4,
+  "top3": [
+    {
+      "text": "Sample: Small verification models outperform retry loops for deterministic JSON extraction.",
+      "section": "ai"
+    },
+    {
+      "text": "Sample: Always ship a one-command health check with customer agent deployments.",
+      "section": "fde"
+    },
+    {
+      "text": "Sample: India women's side clinch ODI series with disciplined middle-overs spin.",
+      "section": "cricket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "Typed schema repair beats blind LLM retries on messy exports (Sample)",
+          "what": "Using a tiny deterministic parser before invoking a fallback LLM cuts JSON parsing errors by 80%.",
+          "use": "Place a strict schema validator right after tool responses in automated data pipelines.",
+          "tag": "Tool",
+          "sources": [
+            {
+              "name": "Engineering post",
+              "url": "https://example.com/ai/typed-schema-repair"
+            }
+          ],
+          "via": "web",
+          "diagram": "flowchart LR\n  Raw[\"Raw Model Output\"] --> Parse[\"Strict Schema Parser\"]\n  Parse -->|Valid| Done[\"Accept Payload\"]\n  Parse -->|Minor Error| Repair[\"Deterministic Coercer\"]\n  Repair --> Done"
+        },
+        {
+          "headline": "Minimal context windows speed up targeted code review agents (Sample)",
+          "what": "Passing only changed hunks plus two-hop symbol definitions improves bug catch rate over full-repo dumps.",
+          "use": "Keep PR review prompts focused on diff hunks and type signatures.",
+          "tag": "Research",
+          "sources": [
+            {
+              "name": "Eval note",
+              "url": "https://example.com/ai/focused-diff-context"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "Skill of the day: One-command customer smoke checks (Sample)",
+          "what": "A single `./verify.sh` script checking credentials, API reachability, and sample throughput saves hours on support calls.",
+          "use": "Include a smoke script in every client repo README before leaving onboarding.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "FDE notes",
+              "url": "https://example.com/fde/one-command-smoke-check"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: government",
+      "items": [
+        {
+          "headline": "DigiLocker expands university transcript API coverage (Sample)",
+          "what": "More state universities now issue cryptographically signed degree records accessible from abroad.",
+          "tag": "Policy",
+          "sources": [
+            {
+              "name": "PIB update",
+              "url": "https://example.com/india/digilocker-transcripts"
+            }
+          ],
+          "via": "official"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "India women wrap up ODI series 2-0 with match to spare (Sample)",
+          "what": "Left-arm spin duo shared five wickets to defend 248 on a slow track.",
+          "tag": "Result",
+          "sources": [
+            {
+              "name": "Match summary",
+              "url": "https://example.com/cricket/india-women-odi-series"
+            }
+          ],
+          "via": "web"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Shadow Puppet Theater with Flashlights (Sample)",
+          "what": "Cut simple animal shapes from cereal-box cardboard and measure how shadow size changes as you move closer to the wall.",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "Khan Academy Kids ideas",
+              "url": "https://example.com/kids/shadow-puppet-science"
+            }
+          ],
+          "via": "web",
+          "extra": {
+            "materials": ["Cereal-box cardboard", "Tape & wooden spoon", "Flashlight"],
+            "minutes": 20,
+            "learns": "Light distance, angles, and storytelling"
+          }
+        }
+      ]
+    }
+  ]
+}
