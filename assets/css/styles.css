@@ -375,6 +375,7 @@ button {
 .notice-card p {
   margin: 0 0 14px;
   color: var(--muted);
+  overflow-wrap: anywhere;
 }
 
 .notice-card-actions {

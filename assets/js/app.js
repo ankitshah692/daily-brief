@@ -774,7 +774,7 @@ function renderFatalFallback(root, baseUrl) {
   card.appendChild(h1);
 
   const p = document.createElement('p');
-  p.textContent = `Could not reach ${baseUrl}/index.json. If the content branch hasn’t been published yet, you can preview the sample edition locally.`;
+  p.textContent = 'The first edition hasn’t been published yet, or the connection dropped. Try again in a minute, or open the sample edition.';
   card.appendChild(p);
 
   const actions = document.createElement('div');
