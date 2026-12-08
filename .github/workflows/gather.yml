@@ -1,0 +1,128 @@
+name: Daily Brief Gather
+
+on:
+  schedule:
+    # 11:00 UTC (05:00 CST / 06:00 CDT)
+    - cron: '0 11 * * *'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Target brief date (YYYY-MM-DD, defaults to today America/Chicago)'
+        required: false
+        type: string
+      include_weekly:
+        description: 'Include weekly Sunday sections (e.g., Property watch)'
+        required: false
+        type: boolean
+        default: false
+      model:
+        description: 'Optional Gemini model override'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  gather:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Check out repository code
+        uses: actions/checkout@v4
+        with:
+          path: code
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python dependencies
+        run: python -m pip install --no-cache-dir google-genai pyyaml
+
+      - name: Resolve target date
+        id: brief_date
+        env:
+          INPUT_DATE: ${{ inputs.date }}
+        run: |
+          if [ -n "${INPUT_DATE}" ]; then
+            if ! [[ "${INPUT_DATE}" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+              echo "Invalid date format: ${INPUT_DATE}" >&2
+              exit 1
+            fi
+            BRIEF_DATE="${INPUT_DATE}"
+          else
+            BRIEF_DATE="$(TZ=America/Chicago date +%Y-%m-%d)"
+          fi
+          echo "date=${BRIEF_DATE}" >> "$GITHUB_OUTPUT"
+          echo "Target brief date: ${BRIEF_DATE}"
+
+      - name: Fetch RSS and watchlist feeds
+        working-directory: code
+        run: |
+          mkdir -p ../inbox-out
+          python3 scripts/fetch_feeds.py \
+            --date "${{ steps.brief_date.outputs.date }}" \
+            --sources config/sources.yml \
+            --watchlist config/watchlist.yml \
+            --out-dir ../inbox-out
+
+      - name: Gather grounded research via Gemini API
+        working-directory: code
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          INPUT_WEEKLY: ${{ inputs.include_weekly }}
+          INPUT_MODEL: ${{ inputs.model }}
+        run: |
+          if [ -z "${GEMINI_API_KEY:-}" ]; then
+            echo "Error: GEMINI_API_KEY repository secret is not configured." >&2
+            exit 1
+          fi
+          EXTRA_ARGS=()
+          if [ "${INPUT_WEEKLY}" = "true" ]; then
+            EXTRA_ARGS+=(--include-weekly)
+          fi
+          if [ -n "${INPUT_MODEL:-}" ]; then
+            EXTRA_ARGS+=(--model "${INPUT_MODEL}")
+          fi
+          python3 scripts/gather_gemini.py \
+            --date "${{ steps.brief_date.outputs.date }}" \
+            --sections-config config/sections.yml \
+            --watchlist config/watchlist.yml \
+            --prompt prompts/gather_gemini.md \
+            --out-dir ../inbox-out \
+            "${EXTRA_ARGS[@]}"
+
+      - name: Commit inbox files to content branch only
+        env:
+          BRIEF_DATE: ${{ steps.brief_date.outputs.date }}
+        run: |
+          if git -C code fetch origin content:refs/remotes/origin/content 2>/dev/null; then
+            git -C code worktree add -B content ../content-tree refs/remotes/origin/content
+          else
+            git -C code worktree add --orphan -b content ../content-tree
+          fi
+
+          CURRENT_BRANCH="$(git -C ../content-tree symbolic-ref --short HEAD)"
+          if [ "${CURRENT_BRANCH}" != "content" ]; then
+            echo "Safety abort: expected branch 'content', got '${CURRENT_BRANCH}'" >&2
+            exit 1
+          fi
+
+          mkdir -p "../content-tree/inbox/${BRIEF_DATE}"
+          cp "inbox-out/${BRIEF_DATE}/feeds.json" "../content-tree/inbox/${BRIEF_DATE}/feeds.json"
+          cp "inbox-out/${BRIEF_DATE}/gemini.md" "../content-tree/inbox/${BRIEF_DATE}/gemini.md"
+
+          git -C ../content-tree config user.name "github-actions[bot]"
+          git -C ../content-tree config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C ../content-tree add "inbox/${BRIEF_DATE}/feeds.json" "inbox/${BRIEF_DATE}/gemini.md"
+
+          if git -C ../content-tree diff --cached --quiet; then
+            echo "No inbox changes to commit for ${BRIEF_DATE}."
+          else
+            git -C ../content-tree commit -m "chore(inbox): gather ${BRIEF_DATE}"
+            git -C ../content-tree push origin content:refs/heads/content
+          fi
