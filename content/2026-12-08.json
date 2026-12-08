@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T18:55:00Z",
+  "read_minutes": 6,
+  "top3": [
+    {
+      "text": "Claude agents can now call MCP servers as themselves, with no stored secret.",
+      "section": "ai"
+    },
+    {
+      "text": "Amazon's open Ergo model brings near-frontier agentic coding you can self-host.",
+      "section": "ai"
+    },
+    {
+      "text": "India v Sri Lanka ODIs start Sunday; Gill captains, Bumrah and Jadeja return.",
+      "section": "cricket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "Amazon releases Ergo, an open-weights coding agent model",
+          "what": "A 1.1T-parameter mixture-of-experts model (55B active, 1M context) that ranks near the top of open models on agentic coding; free license, weights on Hugging Face, also on Bedrock at $1/$3 per million tokens.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "About Amazon, Dec 1",
+              "url": "https://www.aboutamazon.com/amazon-ergo"
+            }
+          ],
+          "via": "official",
+          "use": "A self-hostable coding agent for teams that can't send code to outside APIs; worth a pilot behind Claude Code or OpenCode.",
+          "diagram": "flowchart LR\n  Dev[\"Engineer\"] --> Harness[\"Claude Code / OpenCode\"]\n  Harness --> Ergo[\"Ergo (self-hosted via vLLM)\"]\n  Ergo --> Repo[\"Private repo\"]\n  Harness -.-> Bedrock[\"or Bedrock API\"]"
+        },
+        {
+          "headline": "Claude can now act as itself when calling MCP servers",
+          "what": "Anthropic launched workload authorization grants (beta) for Claude Managed Agents: an agent calls an OAuth-protected MCP server with its own identity, so you store no secret.",
+          "tag": "Feature",
+          "sources": [
+            {
+              "name": "Claude release notes, Dec 8",
+              "url": "https://platform.claude.com/docs/en/release-notes/overview.md"
+            }
+          ],
+          "via": "official",
+          "use": "The clean answer to 'where do agent credentials live?' when you roll MCP tools out to many engineers.",
+          "diagram": "sequenceDiagram\n  participant A as Managed agent\n  participant I as Identity provider\n  participant M as MCP server\n  A->>I: Prove workload identity\n  I-->>A: Short-lived token\n  A->>M: Call tool with token\n  M-->>A: Result (no stored secret)"
+        },
+        {
+          "headline": "Anthropic ships a Terraform provider for Claude",
+          "what": "Beta provider (anthropics/anthropic) manages workspaces, service accounts, and Managed Agents resources (agents, environments, vaults, skills) as code.",
+          "tag": "Tool",
+          "sources": [
+            {
+              "name": "Claude release notes, Dec 3",
+              "url": "https://platform.claude.com/docs/en/release-notes/overview.md"
+            }
+          ],
+          "via": "official",
+          "use": "Version-control your team's agents and skills like any other infra; review changes in PRs instead of clicking in consoles.",
+          "diagram": "flowchart LR\n  TF[\"main.tf (agents, skills)\"] --> PR[\"Pull request review\"]\n  PR --> Apply[\"terraform apply\"]\n  Apply --> Claude[\"Claude Platform\"]"
+        },
+        {
+          "headline": "Google ships Gemini 4 Live and Live Translate",
+          "what": "Real-time voice models: first audio in about 0.39s (3x faster), live translation across 70+ languages; in the Gemini app, Antigravity, and preview in AI Studio / Live API.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "Google blog, Dec 2",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+            }
+          ],
+          "via": "official",
+          "use": "Voice front-ends for agents, and live translation in meetings with India-based teams."
+        },
+        {
+          "headline": "Cohere releases Transcribe 2, open speech-to-text",
+          "what": "Apache-2.0 speech recognition in 14 languages, with a 450M Nano model for on-device use; Simon Willison built a live in-browser demo.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "Simon Willison, Dec 7",
+              "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+            },
+            {
+              "name": "Cohere blog",
+              "url": "https://cohere.com/blog/transcribe-2"
+            }
+          ],
+          "via": "gemini",
+          "use": "Free, local transcription for meeting and discovery-call notes inside your own agents."
+        },
+        {
+          "headline": "Airia adds enterprise controls for MCP",
+          "what": "Team toolkits behind one URL, shared app instructions, cross-client memory, and support for several MCP spec versions.",
+          "tag": "Tool",
+          "sources": [
+            {
+              "name": "GlobeNewswire, Dec 7",
+              "url": "https://www.globenewswire.com/news-release/2026/12/07/3416788/0/en/airia-announces-new-enterprise-capabilities-for-mcp.html"
+            }
+          ],
+          "via": "gemini",
+          "use": "A reference checklist for governing MCP at org scale: credentials, version drift, tool-poisoning scans."
+        },
+        {
+          "headline": "Five real AI-agent cyberattacks from 2026",
+          "what": "The Hacker News lists live campaigns where attackers pointed AI pentest agents at portals, helpdesks and APIs, and what to test as a result.",
+          "tag": "Research",
+          "sources": [
+            {
+              "name": "The Hacker News, Dec 8",
+              "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html"
+            }
+          ],
+          "via": "gemini",
+          "use": "Turn it into a test list for ORDS endpoints and internal agent sandboxes."
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "Skill of the day: own it past go-live",
+          "what": "FDEs stay after launch to tune drifting AI behaviour and push field fixes back into the core product; that loop is what separates FDE from classic solutions engineering.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Rohit Ghumare",
+              "url": "https://rohitghumare.com/blog/what-a-forward-deployed-engineer-does/"
+            }
+          ],
+          "via": "gemini",
+          "diagram": "flowchart LR\n  Field[\"Customer workaround\"] --> Doc[\"Document failure modes\"]\n  Doc --> Tool[\"Shared tool / skill\"]\n  Tool --> Platform[\"Core platform\"]\n  Platform --> Field"
+        },
+        {
+          "headline": "Example: OpenAI's applied AI engineers at Millennium",
+          "what": "OpenAI expanded its multiyear deal with Millennium; its applied AI engineers keep working with the firm's tech and business leaders to find where ChatGPT and Codex add the most value.",
+          "tag": "Example",
+          "sources": [
+            {
+              "name": "OpenAI, Dec 8",
+              "url": "https://openai.com/index/millennium-expands-openai-access/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Try this week: promote one workaround",
+          "what": "Pick one AI workaround a Dev/PM/QE team built, spend 45 minutes listing how it breaks, and write a one-page spec to turn it into a shared MCP tool or skill.",
+          "tag": "Try",
+          "sources": [
+            {
+              "name": "Devshree Bharatia",
+              "url": "https://devshreebharatia.substack.com/p/starter-kit-to-become-a-forward-deployed"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: government",
+      "items": [
+        {
+          "headline": "India–EU trade pact to be signed Dec 16 in Brussels",
+          "what": "Zero tariffs on 99% of Indian trade volume into Europe; expected to take effect around March–April 2027.",
+          "tag": "Policy",
+          "sources": [
+            {
+              "name": "Swarajya",
+              "url": "https://swarajyamag.com/news-brief/india-eu-free-trade-pact-set-for-16-december-signing-during-pm-modis-brussels-visit-expected-to-enter-into-force-by-march-april-2027"
+            }
+          ],
+          "via": "web"
+        },
+        {
+          "headline": "India and Canada restart their energy dialogue",
+          "what": "Oil, LNG and LPG trade plus upstream investment; Canadian firms invited into India's offshore exploration scheme.",
+          "tag": "Policy",
+          "sources": [
+            {
+              "name": "PIB, Dec 7",
+              "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2346741&reg=48&lang=1"
+            }
+          ],
+          "via": "official"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "India squads named for Sri Lanka home series",
+          "what": "Gill leads the ODIs (KL Rahul vice-captain), Shreyas Iyer leads the T20Is; Bumrah and Jadeja return, Axar and Samson left out.",
+          "tag": "Squad",
+          "sources": [
+            {
+              "name": "All India Radio News",
+              "url": "https://newsonair.gov.in/bcci-announces-indias-squads-for-upcoming-white-ball-home-series-against-sri-lanka/"
+            }
+          ],
+          "via": "official"
+        },
+        {
+          "headline": "Next: India vs Sri Lanka, 1st ODI, Sun Dec 13",
+          "what": "Visakhapatnam, 2:00 PM IST, which is 2:30 AM Central.",
+          "tag": "Fixture",
+          "sources": [
+            {
+              "name": "BCCI",
+              "url": "https://www.bcci.tv/matches/a9cecd28-bc41-41bb-a0a8-e1b145cb8926/india-vs-sri-lanka"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Baroda win a record-equalling 3rd Mushtaq Ali Trophy",
+          "what": "Beat Andhra by 7 wickets in the Nagpur final; Rasikh Salam 67* off 36 and 2 wickets.",
+          "tag": "Result",
+          "sources": [
+            {
+              "name": "Telangana Today",
+              "url": "https://telanganatoday.com/baroda-lift-third-syed-mushtaq-ali-trophy-title-after-seven-wicket-win-over-andhra"
+            }
+          ],
+          "via": "web"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Galaxy pinwheel + gravity drop (30 min)",
+          "what": "Make a spinning spiral-galaxy pinwheel, then drop two balls together; say galaxia, estrella, planeta, gravedad as you go.",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "NASA Space Place en Español",
+              "url": "https://spaceplace.nasa.gov/menu/laser/space/sp/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Space plus four new Spanish words in one go.",
+          "extra": {
+            "materials": [
+              "Paper",
+              "Pencil with eraser",
+              "Pushpin",
+              "Two balls of different sizes"
+            ],
+            "minutes": 30,
+            "learns": "How spiral galaxies turn, that gravity pulls everything down at the same rate, 4 Spanish words"
+          }
+        },
+        {
+          "headline": "Spanish–English holiday storytime, Wed Dec 23",
+          "what": "Free bilingual stories and songs at Austin Public Library, 9:30 AM. Check the branch on the library site before going.",
+          "tag": "Program",
+          "sources": [
+            {
+              "name": "Event listing",
+              "url": "https://grewp.org/en/agenda/austin/austin/spanish-english-storytime-holiday-event-storytimes-spanish-english-storytime-holiday-7784782"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "title": "Golden nuggets",
+      "items": [
+        {
+          "headline": "Roman Space Telescope's first wide look at the Carina Nebula",
+          "what": "One of the first infrared images from NASA's new Roman telescope, which will hunt thousands of exoplanets.",
+          "tag": "Cosmology",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 8",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Verstappen wins the Abu Dhabi finale from P4",
+          "what": "Piastri 2nd, Antonelli 3rd; Hadjar took his first pole but finished 8th.",
+          "tag": "F1",
+          "sources": [
+            {
+              "name": "Formula 1",
+              "url": "https://www.formula1.com/en/latest/article/4-winners-and-5-losers-from-abu-dhabi-2026.3hgjJ5oyrTmvvMz4qJqZRK"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Shield AI tests the engine of its X-BAT drone fighter",
+          "what": "Unmanned vertical-takeoff fighter; tethered flights before year-end, free flights Feb–Mar 2027.",
+          "tag": "Jets",
+          "sources": [
+            {
+              "name": "Militarnyi, Dec 8",
+              "url": "https://militarnyi.com/en/news/usa-flight-tests-x-bat-unmanned-fighter-jet/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    }
+  ]
+}
