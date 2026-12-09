@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T12:40:00Z",
+  "read_minutes": 5,
+  "top3": [
+    {
+      "text": "Claude wrote its own search code and found a dwarf planet in 16 years of public data.",
+      "section": "ai"
+    },
+    {
+      "text": "Agents now generate 79% of AI tokens on OpenRouter, up from 19% a year ago.",
+      "section": "ai"
+    },
+    {
+      "text": "Private firms beat HAL to build India's 5th-gen AMCA fighter prototypes.",
+      "section": "india"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "Claude finds a dwarf planet hidden in public telescope data",
+          "what": "Asked to hunt for Planet 9, Claude wrote its own 'shift and stack' search over TESS, Pan-STARRS, ZTF and Subaru archives and found a 700–900 km object beyond Neptune; an MIT team found the same one independently.",
+          "tag": "Research",
+          "sources": [
+            {
+              "name": "Anthropic, Dec 8",
+              "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+            }
+          ],
+          "via": "gemini",
+          "use": "Proof that an agent can write its own analysis tool and grind through years of noisy data; the same pattern fits large log or audit-table hunts.",
+          "diagram": "flowchart LR\n  Goal[\"Prompt: find Planet 9\"] --> Code[\"Claude writes shift-and-stack code\"]\n  Code --> Data[\"16 years of public images\"]\n  Data --> Paths[\"Test 25,000 motion paths per patch\"]\n  Paths --> Hit[\"Dwarf planet candidate\"]\n  Hit --> Check[\"Confirmed by MIT team\"]"
+        },
+        {
+          "headline": "Google adds on-device yes/no, choice and score decisions",
+          "what": "Google AI Edge can now make small structured decisions locally in milliseconds: ML Kit on Android, MediaPipe on iOS, Mac, Windows, Linux and web, using Gemma 4 and EmbeddingGemma 2.",
+          "tag": "Tool",
+          "sources": [
+            {
+              "name": "Google Developers Blog, Dec 8",
+              "url": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Free, offline guardrails or routing inside an iPhone app, with no API call per decision.",
+          "diagram": "flowchart LR\n  Input[\"User input / photo\"] --> Model[\"Gemma on device\"]\n  Model --> B[\"Yes / No\"]\n  Model --> C[\"Pick one option\"]\n  Model --> S[\"Score 0-1\"]\n  B & C & S --> App[\"App acts, no cloud call\"]"
+        },
+        {
+          "headline": "OpenRouter: agents now drive 79% of AI tokens",
+          "what": "Its 2026 report counts 3.13 quadrillion tokens, up 25x in a year; agentic API keys went from 19% of volume last December to 79% in November.",
+          "tag": "Research",
+          "sources": [
+            {
+              "name": "OpenRouter State of AI 2026",
+              "url": "https://openrouter.ai/state-of-ai/2026"
+            }
+          ],
+          "via": "gemini",
+          "use": "A hard number for leadership decks on why token budgets and agent governance need owners now."
+        },
+        {
+          "headline": "Claude Centralized Management is out of beta",
+          "what": "Enterprise parent orgs can create one Admin API key that works across all their Claude organizations; compliance keys see more of the activity feed.",
+          "tag": "Feature",
+          "sources": [
+            {
+              "name": "Claude release notes, Dec 8",
+              "url": "https://platform.claude.com/docs/en/release-notes/overview.md"
+            }
+          ],
+          "via": "official",
+          "use": "One admin key and audit trail across many teams' Claude orgs, instead of one per org."
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "Skill of the day: split capability evals from regression evals",
+          "what": "Capability evals are hard tasks you expect to fail at first and climb; regression evals should pass ~100% and catch backsliding. Check the end state, and use simulated users for chat agents.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Anthropic: Demystifying evals for AI agents",
+              "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents"
+            }
+          ],
+          "via": "gemini",
+          "diagram": "flowchart TB\n  Change[\"Prompt or model change\"] --> R[\"Regression suite (should be ~100%)\"]\n  Change --> C[\"Capability suite (low, climbing)\"]\n  R -->|any fail| Block[\"Block release\"]\n  C -->|score up| Ship[\"Ship + report progress\"]"
+        },
+        {
+          "headline": "Try this week: a 10-case regression suite",
+          "what": "Pick one agent flow your teams use, capture 10 real edge-case inputs with pass/fail checks on the end state in Python, and run them before every prompt or model change. Under an hour.",
+          "tag": "Try",
+          "sources": [
+            {
+              "name": "Anthropic: Demystifying evals for AI agents",
+              "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: government",
+      "items": [
+        {
+          "headline": "Private firms win India's 5th-gen fighter prototype deal",
+          "what": "A Bharat Forge-led group with BEML and Data Patterns will build five AMCA prototypes (about ₹15,000 cr) with DRDO's ADA; HAL didn't qualify. First flight targeted for 2029.",
+          "tag": "Defence",
+          "sources": [
+            {
+              "name": "Business Today, Dec 7",
+              "url": "https://www.businesstoday.in/india/story/indias-amca-programme-bharat-forge-led-consortium-bags-rs-15000-crore-project-571736-2026-12-07"
+            }
+          ],
+          "via": "web"
+        },
+        {
+          "headline": "BIS certification now mandatory for 120 appliance types",
+          "what": "A new Quality Control Order phases in from Dec 3 (large makers), Jan 1 (small) and Apr 1, 2027 (micro); uncertified appliances can't be sold.",
+          "tag": "Policy",
+          "sources": [
+            {
+              "name": "AffairsCloud, Dec 8",
+              "url": "https://affairscloud.com/current-affairs-8-december-2026/"
+            }
+          ],
+          "via": "web"
+        },
+        {
+          "headline": "India Post and DHL launch cross-border shipping",
+          "what": "India Post Global Express covers 12 countries, aimed at small Indian exporters.",
+          "tag": "Scheme",
+          "sources": [
+            {
+              "name": "AffairsCloud, Dec 8",
+              "url": "https://affairscloud.com/current-affairs-8-december-2026/"
+            }
+          ],
+          "via": "web"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "Sri Lanka name squads: Kusal Mendis to captain",
+          "what": "Mendis leads both ODI and T20I sides; Nissanka, Kamindu Mendis and Hasaranga in the ODI squad.",
+          "tag": "Squad",
+          "sources": [
+            {
+              "name": "MyKhel, Dec 3",
+              "url": "https://www.mykhel.com/cricket/sri-lanka-squad-for-india-series-2026-kusal-mendis-to-lead-odi-and-t20i-teams-full-squads-announced-460739.html"
+            }
+          ],
+          "via": "web"
+        },
+        {
+          "headline": "Next: India vs Sri Lanka, 1st ODI, Sun Dec 13",
+          "what": "Visakhapatnam, 2:00 PM IST, which is 2:30 AM Central. No new injury news in the last day.",
+          "tag": "Fixture",
+          "sources": [
+            {
+              "name": "BCCI",
+              "url": "https://www.bcci.tv/matches/a9cecd28-bc41-41bb-a0a8-e1b145cb8926/india-vs-sri-lanka"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Moon rocks + day-and-night lab (30 min)",
+          "what": "Mix baking soda, a little water and cocoa into cratered 'rocas lunares', then use a flashlight and an orange to show rotación. Say Luna, Sol, Tierra, cráter.",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "PBS LearningMedia: Ready Jet Go!",
+              "url": "https://www.pbslearningmedia.org/resource/toursolarsystem/tour-of-the-solar-system-ready-jet-go/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Craters and why we have day and night, plus four Spanish words.",
+          "extra": {
+            "materials": [
+              "Baking soda",
+              "Water",
+              "Cocoa powder or dark food colouring",
+              "Flashlight",
+              "An orange"
+            ],
+            "minutes": 30,
+            "learns": "Moon craters, Earth's rotation, 4 Spanish words"
+          }
+        },
+        {
+          "headline": "Free Lego Labs and STEM Builder Labs this month",
+          "what": "Drop-in afternoon sessions across Austin Public Library branches in December. Check the calendar for your nearest branch and time.",
+          "tag": "Program",
+          "sources": [
+            {
+              "name": "Austin Public Library events",
+              "url": "https://library.austintexas.gov/events/calendar"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "title": "Golden nuggets",
+      "items": [
+        {
+          "headline": "Gaia flags thousands of possible planets",
+          "what": "Today's NASA picture shows 963 stars that wobble as if a planet tugs them; Gaia has found about 9,600 candidates in all.",
+          "tag": "Cosmology",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 9",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Hadjar fastest in the last F1 test of 2026",
+          "what": "On 2027-tyre testing in Abu Dhabi, Ferrari had several breakdowns, including a power-unit change for Leclerc.",
+          "tag": "F1",
+          "sources": [
+            {
+              "name": "MotorBiscuit, Dec 9",
+              "url": "https://www.motorbiscuit.com/ferrari-suffers-multiple-breakdowns-on-last-day-of-f1-running-in-2026-as-hadjar-tops/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    }
+  ]
+}
