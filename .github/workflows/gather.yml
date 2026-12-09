@@ -101,30 +101,30 @@ jobs:
           BRIEF_DATE: ${{ steps.brief_date.outputs.date }}
         run: |
           if git -C code fetch origin content:refs/remotes/origin/content 2>/dev/null; then
-            git -C code worktree add -B content ../content-tree refs/remotes/origin/content
+            git -C code worktree add -B content "${GITHUB_WORKSPACE}/content-tree" refs/remotes/origin/content
           else
-            git -C code worktree add --orphan -b content ../content-tree
+            git -C code worktree add --orphan -b content "${GITHUB_WORKSPACE}/content-tree"
           fi
 
-          CURRENT_BRANCH="$(git -C ../content-tree symbolic-ref --short HEAD)"
+          CURRENT_BRANCH="$(git -C "${GITHUB_WORKSPACE}/content-tree" symbolic-ref --short HEAD)"
           if [ "${CURRENT_BRANCH}" != "content" ]; then
             echo "Safety abort: expected branch 'content', got '${CURRENT_BRANCH}'" >&2
             exit 1
           fi
 
-          mkdir -p "../content-tree/inbox/${BRIEF_DATE}"
-          cp "inbox-out/${BRIEF_DATE}/feeds.json" "../content-tree/inbox/${BRIEF_DATE}/feeds.json"
+          mkdir -p "${GITHUB_WORKSPACE}/content-tree/inbox/${BRIEF_DATE}"
+          cp "inbox-out/${BRIEF_DATE}/feeds.json" "${GITHUB_WORKSPACE}/content-tree/inbox/${BRIEF_DATE}/feeds.json"
           if [ -f "inbox-out/${BRIEF_DATE}/gemini.md" ]; then
-            cp "inbox-out/${BRIEF_DATE}/gemini.md" "../content-tree/inbox/${BRIEF_DATE}/gemini.md"
+            cp "inbox-out/${BRIEF_DATE}/gemini.md" "${GITHUB_WORKSPACE}/content-tree/inbox/${BRIEF_DATE}/gemini.md"
           fi
 
-          git -C ../content-tree config user.name "github-actions[bot]"
-          git -C ../content-tree config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git -C ../content-tree add "inbox/${BRIEF_DATE}"
+          git -C "${GITHUB_WORKSPACE}/content-tree" config user.name "github-actions[bot]"
+          git -C "${GITHUB_WORKSPACE}/content-tree" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "${GITHUB_WORKSPACE}/content-tree" add "inbox/${BRIEF_DATE}"
 
-          if git -C ../content-tree diff --cached --quiet; then
+          if git -C "${GITHUB_WORKSPACE}/content-tree" diff --cached --quiet; then
             echo "No inbox changes to commit for ${BRIEF_DATE}."
           else
-            git -C ../content-tree commit -m "chore(inbox): gather ${BRIEF_DATE}"
-            git -C ../content-tree push origin content:refs/heads/content
+            git -C "${GITHUB_WORKSPACE}/content-tree" commit -m "chore(inbox): gather ${BRIEF_DATE}"
+            git -C "${GITHUB_WORKSPACE}/content-tree" push origin content:refs/heads/content
           fi
