@@ -78,6 +78,85 @@
       ]
     },
     {
+      "id": "markets",
+      "title": "Stocks to watch",
+      "items": [
+        {
+          "headline": "Market: sideways (neutral)",
+          "what": "S&P 500 ETF at 724, below its 50-day (752) and below its 200-day (733). Our scan found 0 full setups in 902 stocks. Watch list only, not buy advice.",
+          "tag": "Regime",
+          "sources": [
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  U[\"902 stocks\"] --> T[\"148 in uptrend\"]\n  T --> B[\"0 with a tight base\"]\n  B --> P[\"0 full setups\"]"
+        },
+        {
+          "headline": "AJG — 1.5% below its pivot (293.91)",
+          "what": "Strength rank 77/99, 4-week base (6.6% → 5.4% → 4.6%). Missed one check: had a sharp shakeout, needs to settle.",
+          "tag": "Near miss",
+          "sources": [
+            {
+              "name": "AJG quote",
+              "url": "https://finance.yahoo.com/quote/AJG"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "TRGP — 4.7% above its pivot (300.39)",
+          "what": "Strength rank 93/99, 5-week base (17.5% → 9.1%). Missed one check: last pullback not quite tight enough yet.",
+          "tag": "Near miss",
+          "sources": [
+            {
+              "name": "TRGP quote",
+              "url": "https://finance.yahoo.com/quote/TRGP"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "CRL — 4.8% below its pivot (358.77)",
+          "what": "Strength rank 97/99, 5-week base (17.9% → 13.4%). Missed one check: last pullback not quite tight enough yet.",
+          "tag": "Near miss",
+          "sources": [
+            {
+              "name": "CRL quote",
+              "url": "https://finance.yahoo.com/quote/CRL"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "ARMK — 5.4% above its pivot (57.43)",
+          "what": "Strength rank 90/99, 5-week base (11.5% → 6.5%). Missed one check: already a bit past its buy point.",
+          "tag": "Near miss",
+          "sources": [
+            {
+              "name": "ARMK quote",
+              "url": "https://finance.yahoo.com/quote/ARMK"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "GKOS — 4% off its high",
+          "what": "Strength rank 99/99, up 18% in a month, 24% above its 50-day average. No base yet; watch for a tight pullback. (Healthcare)",
+          "tag": "Leader",
+          "sources": [
+            {
+              "name": "GKOS quote",
+              "url": "https://finance.yahoo.com/quote/GKOS"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
       "id": "fde",
       "title": "FDE corner",
       "items": [
