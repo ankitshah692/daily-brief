@@ -1,0 +1,1712 @@
+{
+  "date": "2026-12-10",
+  "fetched_at": "2026-12-11T04:09:38Z",
+  "window_hours": 72,
+  "stats": {
+    "feeds_total": 53,
+    "feeds_ok": 51,
+    "feeds_failed": 2,
+    "items_total": 188
+  },
+  "feed_status": [
+    {
+      "section": "ai",
+      "name": "Hacker News (100+ pts)",
+      "url": "https://hnrss.org/frontpage?points=100",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "section": "ai",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "section": "ai",
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "ok": false,
+      "error": "not well-formed (invalid token): line 1, column 0"
+    },
+    {
+      "section": "ai",
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "section": "ai",
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "ok": true,
+      "count": 9
+    },
+    {
+      "section": "ai",
+      "name": "MIT News AI",
+      "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "section": "ai",
+      "name": "Anthropic GitHub Activity",
+      "url": "https://github.com/anthropics.atom",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "section": "fde",
+      "name": "The Pragmatic Engineer",
+      "url": "https://newsletter.pragmaticengineer.com/feed",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "section": "fde",
+      "name": "Martin Fowler",
+      "url": "https://martinfowler.com/feed.atom",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "section": "fde",
+      "name": "GitHub Engineering Blog",
+      "url": "https://github.blog/engineering/feed/",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "section": "fde",
+      "name": "Engineering at Meta",
+      "url": "https://engineering.fb.com/feed/",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "section": "fde",
+      "name": "Vercel Blog",
+      "url": "https://vercel.com/atom",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "section": "india",
+      "name": "Press Information Bureau (PIB) India",
+      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "section": "india",
+      "name": "The Hindu National",
+      "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+      "ok": true,
+      "count": 12
+    },
+    {
+      "section": "india",
+      "name": "Mint News",
+      "url": "https://www.livemint.com/rss/news",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "section": "cricket",
+      "name": "ESPNcricinfo India",
+      "url": "https://www.espncricinfo.com/rss/content/story/feeds/6.xml",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "section": "cricket",
+      "name": "ESPNcricinfo Global",
+      "url": "https://www.espncricinfo.com/rss/content/story/feeds/0.xml",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "section": "cricket",
+      "name": "BBC Sport Cricket",
+      "url": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "section": "kids",
+      "name": "NASA Learning Resources",
+      "url": "https://www.nasa.gov/learning-resources/feed/",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "section": "kids",
+      "name": "Science Sparks",
+      "url": "https://www.science-sparks.com/feed/",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "section": "kids",
+      "name": "TinkerLab",
+      "url": "https://tinkerlab.com/feed/",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "section": "kids",
+      "name": "Left Brain Craft Brain",
+      "url": "https://leftbraincraftbrain.com/feed/",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "section": "kids",
+      "name": "KQED MindShift",
+      "url": "https://ww2.kqed.org/mindshift/feed/",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "section": "ai",
+      "name": "Andrej Karpathy (blog)",
+      "url": "https://karpathy.bearblog.dev/feed/",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "section": "ai",
+      "name": "Andrej Karpathy (github)",
+      "url": "https://github.com/karpathy.atom",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "section": "ai",
+      "name": "Andrej Karpathy (bluesky_rss)",
+      "url": "https://bsky.app/profile/karpathy.bsky.social/rss",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "section": "ai",
+      "name": "Simon Willison (blog)",
+      "url": "https://simonwillison.net/atom/everything/",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "section": "ai",
+      "name": "Simon Willison (bluesky_rss)",
+      "url": "https://bsky.app/profile/simonwillison.net/rss",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "section": "ai",
+      "name": "swyx (Shawn Wang) (substack)",
+      "url": "https://www.latent.space/feed",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "section": "ai",
+      "name": "swyx (Shawn Wang) (bluesky_rss)",
+      "url": "https://bsky.app/profile/swyx.io/rss",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "section": "fde",
+      "name": "Eugene Yan (blog)",
+      "url": "https://eugeneyan.com/rss/",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "section": "fde",
+      "name": "Hamel Husain (blog)",
+      "url": "https://hamel.dev/index.xml",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "section": "ai",
+      "name": "Lilian Weng (blog)",
+      "url": "https://lilianweng.github.io/index.xml",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "section": "ai",
+      "name": "Jay Alammar (blog)",
+      "url": "https://jalammar.github.io/feed.xml",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "section": "ai",
+      "name": "Sebastian Raschka (substack)",
+      "url": "https://magazine.sebastianraschka.com/feed",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "section": "ai",
+      "name": "Sebastian Raschka (github)",
+      "url": "https://github.com/rasbt.atom",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "section": "ai",
+      "name": "Nathan Lambert (substack)",
+      "url": "https://www.interconnects.ai/feed",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "section": "ai",
+      "name": "Ethan Mollick (substack)",
+      "url": "https://www.oneusefulthing.org/feed",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "section": "ai",
+      "name": "Ethan Mollick (bluesky_rss)",
+      "url": "https://bsky.app/profile/emollick.bsky.social/rss",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "section": "fde",
+      "name": "Will Larson (blog)",
+      "url": "https://lethain.com/feeds/",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "section": "fde",
+      "name": "Charity Majors (blog)",
+      "url": "https://charity.wtf/feed/",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "section": "fde",
+      "name": "Kelsey Hightower (github)",
+      "url": "https://github.com/kelseyhightower.atom",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "section": "ai",
+      "name": "Chip Huyen (blog)",
+      "url": "https://huyenchip.com/feed.xml",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "section": "fde",
+      "name": "Mitchell Hashimoto (blog)",
+      "url": "https://mitchellh.com/feed.xml",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "section": "fde",
+      "name": "Mitchell Hashimoto (bluesky_rss)",
+      "url": "https://bsky.app/profile/mitchellh.com/rss",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "section": "ai",
+      "name": "Amanda Askell (bluesky_rss)",
+      "url": "https://bsky.app/profile/askell.bsky.social/rss",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "section": "ai",
+      "name": "Arvind Narayanan (substack)",
+      "url": "https://www.aisnakeoil.com/feed",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "section": "ai",
+      "name": "Ben Tossell (newsletter)",
+      "url": "https://www.bensbites.com/feed",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "section": "ai",
+      "name": "Cameron R. Wolfe (substack)",
+      "url": "https://cameronrwolfe.substack.com/feed",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "section": "fde",
+      "name": "Harrison Chase (github)",
+      "url": "https://github.com/hwchase17.atom",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "section": "fde",
+      "name": "Jerry Liu (github)",
+      "url": "https://github.com/jerryjliu.atom",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "section": "ai",
+      "name": "Francois Chollet (github)",
+      "url": "https://github.com/fchollet.atom",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "section": "ai",
+      "name": "Georgi Gerganov (github)",
+      "url": "https://github.com/ggerganov.atom",
+      "ok": true,
+      "count": 4
+    }
+  ],
+  "sections": {
+    "ai": [
+      {
+        "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+        "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+        "source": "Hacker News (100+ pts)",
+        "published_at": "2026-12-11T02:39:54Z",
+        "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 107 # Comments: 38"
+      },
+      {
+        "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+        "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+        "source": "Hacker News (100+ pts)",
+        "published_at": "2026-12-10T23:32:35Z",
+        "summary": "Article URL: https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html Comments URL: https://news.ycombinator.com/item?id=50846306 Points: 100 # Comments: 36"
+      },
+      {
+        "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+        "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+        "source": "Simon Willison (blog)",
+        "published_at": "2026-12-10T23:29:13Z",
+        "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows…"
+      },
+      {
+        "title": "sqlite-utils 4.3",
+        "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+        "source": "Simon Willison (blog)",
+        "published_at": "2026-12-10T23:17:18Z",
+        "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table crea…"
+      },
+      {
+        "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+        "url": "https://latent.space/p/lovable/",
+        "source": "swyx (Shawn Wang) (substack)",
+        "published_at": "2026-12-10T21:51:50Z",
+        "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ..."
+      },
+      {
+        "title": "Bring back netbooks please",
+        "url": "https://jetgirl.art/bring-back-netbooks-please/",
+        "source": "Hacker News (100+ pts)",
+        "published_at": "2026-12-10T20:48:43Z",
+        "summary": "Article URL: https://jetgirl.art/bring-back-netbooks-please/ Comments URL: https://news.ycombinator.com/item?id=50844197 Points: 246 # Comments: 278"
+      },
+      {
+        "title": "Visualizing code helps a lot",
+        "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+        "source": "Hacker News (100+ pts)",
+        "published_at": "2026-12-10T20:24:57Z",
+        "summary": "Article URL: https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot Comments URL: https://news.ycombinator.com/item?id=50843876 Points: 179 # Comments: 68"
+      },
+      {
+        "title": "GitLab pushes a prompt injection to every instance",
+        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+        "source": "Hacker News (100+ pts)",
+        "published_at": "2026-12-10T20:13:06Z",
+        "summary": "Article URL: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/ Comments URL: https://news.ycombinator.com/item?id=50843712 Points: 479 # Comments: 276"
+      },
+      {
+        "title": "rasbt closed an issue in LLMs-from-scratch",
+        "url": "https://github.com/rasbt/LLMs-from-scratch/issues/1138",
+        "source": "Sebastian Raschka (github)",
+        "published_at": "2026-12-10T20:07:50Z",
+        "summary": "rasbt closed an issue in rasbt/LLMs-from-scratch · December 10, 2026 12:07 MHA implementations: Flex Attention: Creating create_block_mask on every forward pass #1138 ### Bug description I noticed that the inputs to that function do not change with each pass. Simply caching it,…"
+      },
+      {
+        "title": "rasbt contributed to rasbt/LLMs-from-scratch",
+        "url": "https://github.com/rasbt/LLMs-from-scratch/pull/1148",
+        "source": "Sebastian Raschka (github)",
+        "published_at": "2026-12-10T20:07:48Z",
+        "summary": "rasbt merged rasbt/LLMs-from-scratch#1148 · December 10, 2026 12:07 MHA improvements #1148 Closes #1138 +38 -18 1 comment"
+      },
+      {
+        "title": "German restaurant serves up the full grandma experience",
+        "url": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
+        "source": "Hacker News (100+ pts)",
+        "published_at": "2026-12-10T20:05:21Z",
+        "summary": "Article URL: https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9 Comments URL: https://news.ycombinator.com/item?id=50843600 Points: 118 # Comments: 59"
+      },
+      {
+        "title": "Attention really is all you need",
+        "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+        "source": "Hacker News (100+ pts)",
+        "published_at": "2026-12-10T20:01:47Z",
+        "summary": "Article URL: https://nickalexander.org/attention-really-is-all-you-need.html Comments URL: https://news.ycombinator.com/item?id=50843521 Points: 412 # Comments: 155"
+      },
+      {
+        "title": "Worst Car Rental Ever",
+        "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+        "source": "Hacker News (100+ pts)",
+        "published_at": "2026-12-10T19:44:36Z",
+        "summary": "Article URL: http://blog.rongarret.info/2026/12/worst-car-rental-ever.html Comments URL: https://news.ycombinator.com/item?id=50843242 Points: 607 # Comments: 350"
+      },
+      {
+        "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+        "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+        "source": "Hacker News (100+ pts)",
+        "published_at": "2026-12-10T19:39:30Z",
+        "summary": "Article URL: https://www.zyphra.com/our-work/zaya1.5-8b-diffusion Comments URL: https://news.ycombinator.com/item?id=50843159 Points: 106 # Comments: 15"
+      },
+      {
+        "title": "Grafana introduces open-weight models for Observability",
+        "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+        "source": "Hacker News (100+ pts)",
+        "published_at": "2026-12-10T19:37:37Z",
+        "summary": "Article URL: https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/ Comments URL: https://news.ycombinator.com/item?id=50843120 Points: 190 # Comments: 13"
+      },
+      {
+        "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+        "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+        "source": "Hacker News (100+ pts)",
+        "published_at": "2026-12-10T19:17:07Z",
+        "summary": "Article URL: https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf Comments URL: https://news.ycombinator.com/item?id=50842801 Points: 260 # Comments: 186"
+      },
+      {
+        "title": "The Open Data Behind Nemotron Models",
+        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "source": "Hugging Face Blog",
+        "published_at": "2026-12-10T19:15:09Z",
+        "summary": ""
+      },
+      {
+        "title": "Evangelion UI",
+        "url": "https://www.ff.bio/ui/evangelion",
+        "source": "Hacker News (100+ pts)",
+        "published_at": "2026-12-10T18:28:53Z",
+        "summary": "Article URL: https://www.ff.bio/ui/evangelion Comments URL: https://news.ycombinator.com/item?id=50842081 Points: 402 # Comments: 93"
+      },
+      {
+        "title": "Private equity is making pet care worse, vets and owners say",
+        "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+        "source": "Hacker News (100+ pts)",
+        "published_at": "2026-12-10T18:25:25Z",
+        "summary": "Article URL: https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care Comments URL: https://news.ycombinator.com/item?id=50842022 Points: 462 # Comments: 335"
+      },
+      {
+        "title": "Gemini Transcribe 1",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "source": "Hacker News (100+ pts)",
+        "published_at": "2026-12-10T17:17:34Z",
+        "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/ Comments URL: https://news.ycombinator.com/item?id=50841026 Points: 447 # Comments: 252"
+      },
+      {
+        "title": "New updates to SynthID Detector",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+        "source": "Google AI Blog",
+        "published_at": "2026-12-10T17:00:00Z",
+        "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
+      },
+      {
+        "title": "Playground is expanding to more countries and languages around the world.",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+        "source": "Google AI Blog",
+        "published_at": "2026-12-10T17:00:00Z",
+        "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
+      },
+      {
+        "title": "Search Live adds new visual responses for your voice conversations.",
+        "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+        "source": "Google AI Blog",
+        "published_at": "2026-12-10T17:00:00Z",
+        "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
+      },
+      {
+        "title": "Our work with the Farm Bureau to support U.S. farmers",
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+        "source": "Google AI Blog",
+        "published_at": "2026-12-10T16:00:00Z",
+        "summary": "A barn in a grass field"
+      },
+      {
+        "title": "Training the next Olmo with Google Cloud TPUs",
+        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "source": "Hugging Face Blog",
+        "published_at": "2026-12-10T15:05:52Z",
+        "summary": ""
+      },
+      {
+        "title": "Investing in San Francisco",
+        "url": "https://openai.com/index/investing-in-san-francisco-housing",
+        "source": "OpenAI News",
+        "published_at": "2026-12-10T15:00:00Z",
+        "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+      },
+      {
+        "title": "ggerganov closed an issue in llama.cpp",
+        "url": "https://github.com/ggml-org/llama.cpp/issues/31228",
+        "source": "Georgi Gerganov (github)",
+        "published_at": "2026-12-10T14:59:48Z",
+        "summary": "ggerganov closed an issue in ggml-org/llama.cpp · December 10, 2026 06:59 spec: DFlash drafters with attention_bias=true (the gpt-oss drafters) fail to load — \"wrong number of tensors; expected 123, got 91\" #31228 ### Summary A DFlash draft model trained with `attention_bias: tr…"
+      },
+      {
+        "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+        "source": "Hacker News (100+ pts)",
+        "published_at": "2026-12-10T14:04:16Z",
+        "summary": "Article URL: https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/ Comments URL: https://news.ycombinator.com/item?id=50838361 Points: 279 # Comments: 43"
+      },
+      {
+        "title": "Honoring human rights defenders",
+        "url": "https://openai.com/index/honoring-human-rights-defenders",
+        "source": "OpenAI News",
+        "published_at": "2026-12-10T14:00:00Z",
+        "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
+      },
+      {
+        "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+        "url": "https://latent.space/p/decision-models-security/",
+        "source": "swyx (Shawn Wang) (substack)",
+        "published_at": "2026-12-10T14:00:00Z",
+        "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones."
+      },
+      {
+        "title": "Additional privacy information for Australian users",
+        "url": "https://openai.com/policies/au-privacy-information",
+        "source": "OpenAI News",
+        "published_at": "2026-12-10T12:00:00Z",
+        "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
+      },
+      {
+        "title": "ggerganov closed an issue in llama.cpp",
+        "url": "https://github.com/ggml-org/llama.cpp/issues/33447",
+        "source": "Georgi Gerganov (github)",
+        "published_at": "2026-12-10T10:12:55Z",
+        "summary": "ggerganov closed an issue in ggml-org/llama.cpp · December 10, 2026 02:12 Eval bug: rope_theta is not written to GGUF for StableLM, Gemma, Gemma2 and Falcon (stable-code-3b runs with base 10000 instead of 1e6) #33447 ### Name and Version version: 1.1.0-dev (build 1, commit 75bfc…"
+      },
+      {
+        "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+        "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+        "source": "Hugging Face Blog",
+        "published_at": "2026-12-10T09:18:08Z",
+        "summary": ""
+      },
+      {
+        "title": "ggerganov opened a pull request in llama.cpp",
+        "url": "https://github.com/ggml-org/llama.cpp/pull/34283",
+        "source": "Georgi Gerganov (github)",
+        "published_at": "2026-12-10T08:58:25Z",
+        "summary": "ggerganov opened ggml-org/llama.cpp#34283 · December 10, 2026 00:58 metal : support BF16 dst_type for im2col #34283 Overview Metal backend: allow GGML_OP_IM2COL with dst_type = BF16 . instantiate kernel_im2col / kernel_im2col_ext with bfloat (guarded by GGML_META… +53 -107"
+      },
+      {
+        "title": "Reconstructing molecular structures with AI",
+        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+        "source": "OpenAI News",
+        "published_at": "2026-12-10T08:00:00Z",
+        "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
+      },
+      {
+        "title": "Quoting Claude Model 4",
+        "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+        "source": "Simon Willison (blog)",
+        "published_at": "2026-12-10T07:35:15Z",
+        "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, an…"
+      },
+      {
+        "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+        "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+        "source": "MIT News AI",
+        "published_at": "2026-12-10T05:00:00Z",
+        "summary": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization."
+      },
+      {
+        "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+        "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+        "source": "swyx (Shawn Wang) (substack)",
+        "published_at": "2026-12-10T04:44:23Z",
+        "summary": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck."
+      },
+      {
+        "title": "PSF Fundraiser campaign for 2026",
+        "url": "https://simonwillison.net/2026/Dec/10/donate/",
+        "source": "Simon Willison (blog)",
+        "published_at": "2026-12-10T01:39:20Z",
+        "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head o…"
+      },
+      {
+        "title": "Phonon TTS now speaks 15 languages",
+        "url": "https://huggingface.co/blog/phonon-15-languages",
+        "source": "Hugging Face Blog",
+        "published_at": "2026-12-10T00:00:00Z",
+        "summary": ""
+      },
+      {
+        "title": "Accelerating Color’s beta development with open models",
+        "url": "https://huggingface.co/blog/color-speech",
+        "source": "Hugging Face Blog",
+        "published_at": "2026-12-10T00:00:00Z",
+        "summary": ""
+      },
+      {
+        "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+        "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+        "source": "Hugging Face Blog",
+        "published_at": "2026-12-10T00:00:00Z",
+        "summary": ""
+      },
+      {
+        "title": "Try your Google AI Ultra plan in eligible coding agents",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+        "source": "Google AI Blog",
+        "published_at": "2026-12-09T22:30:00Z",
+        "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
+      },
+      {
+        "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
+        "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
+        "source": "MIT News AI",
+        "published_at": "2026-12-09T22:15:00Z",
+        "summary": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future."
+      },
+      {
+        "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+        "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+        "source": "MIT News AI",
+        "published_at": "2026-12-09T19:20:00Z",
+        "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S."
+      },
+      {
+        "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+        "source": "Hugging Face Blog",
+        "published_at": "2026-12-09T19:14:53Z",
+        "summary": ""
+      },
+      {
+        "title": "ggerganov added ServeurpersoCom to ggml-org/llama.cpp",
+        "url": "https://github.com/ggml-org/llama.cpp",
+        "source": "Georgi Gerganov (github)",
+        "published_at": "2026-12-09T18:41:05Z",
+        "summary": "ggerganov added ServeurpersoCom to ggml-org/llama.cpp · December 9, 2026 10:41"
+      },
+      {
+        "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "source": "OpenAI News",
+        "published_at": "2026-12-09T18:00:00Z",
+        "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+      },
+      {
+        "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+        "source": "Hugging Face Blog",
+        "published_at": "2026-12-09T17:04:49Z",
+        "summary": ""
+      },
+      {
+        "title": "We’re co-designing an AI research assistant for policymakers.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+        "source": "Google AI Blog",
+        "published_at": "2026-12-09T17:00:00Z",
+        "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
+      },
+      {
+        "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+        "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+        "source": "MIT News AI",
+        "published_at": "2026-12-09T16:25:00Z",
+        "summary": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return."
+      },
+      {
+        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "source": "OpenAI News",
+        "published_at": "2026-12-09T16:00:00Z",
+        "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+      },
+      {
+        "title": "[AINews] Nano Banana 3: Editability is All You Need",
+        "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+        "source": "swyx (Shawn Wang) (substack)",
+        "published_at": "2026-12-09T12:07:44Z",
+        "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop"
+      },
+      {
+        "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+        "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+        "source": "MIT News AI",
+        "published_at": "2026-12-09T11:30:00Z",
+        "summary": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering."
+      },
+      {
+        "title": "A better way to identify unknown molecules",
+        "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+        "source": "MIT News AI",
+        "published_at": "2026-12-09T10:00:00Z",
+        "summary": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring."
+      },
+      {
+        "title": "How much water and electricity does AI use?",
+        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+        "source": "OpenAI News",
+        "published_at": "2026-12-09T09:00:00Z",
+        "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
+      },
+      {
+        "title": "Designing deep-learning models that require less memory and power when deployed",
+        "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+        "source": "MIT News AI",
+        "published_at": "2026-12-09T05:00:00Z",
+        "summary": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks."
+      },
+      {
+        "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+        "url": "https://huggingface.co/blog/recall-eval",
+        "source": "Hugging Face Blog",
+        "published_at": "2026-12-09T00:00:00Z",
+        "summary": ""
+      },
+      {
+        "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
+        "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
+        "source": "MIT News AI",
+        "published_at": "2026-12-08T21:50:00Z",
+        "summary": "The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from all nine Leinweber institutes and forums around the nation."
+      },
+      {
+        "title": "Scaling a coordinated response to critical vulnerabilities",
+        "url": "https://openai.com/index/vulnerability-response-with-ai",
+        "source": "OpenAI News",
+        "published_at": "2026-12-08T18:00:00Z",
+        "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+      },
+      {
+        "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+        "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+        "source": "Google AI Blog",
+        "published_at": "2026-12-08T17:00:00Z",
+        "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
+      },
+      {
+        "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+        "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+        "source": "Google AI Blog",
+        "published_at": "2026-12-08T17:00:00Z",
+        "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
+      },
+      {
+        "title": "I dunno why I make some things",
+        "url": "https://www.bensbites.com/p/i-dunno-why-i-make-some-things",
+        "source": "Ben Tossell (newsletter)",
+        "published_at": "2026-12-08T14:02:42Z",
+        "summary": "But it’s not procrastination...."
+      },
+      {
+        "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+        "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+        "source": "OpenAI News",
+        "published_at": "2026-12-08T08:00:00Z",
+        "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+      },
+      {
+        "title": "Millennium expands access to OpenAI models and expertise",
+        "url": "https://openai.com/index/millennium-expands-openai-access",
+        "source": "OpenAI News",
+        "published_at": "2026-12-08T05:00:00Z",
+        "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
+      },
+      {
+        "title": "RSI's human factors",
+        "url": "https://www.interconnects.ai/p/rsis-human-factors",
+        "source": "Nathan Lambert (substack)",
+        "published_at": "2026-12-07T22:01:39Z",
+        "summary": "How human emotions, organizations, and contributions are under-appreciated by the AI industry."
+      },
+      {
+        "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+        "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+        "source": "Nathan Lambert (substack)",
+        "published_at": "2026-12-02T19:56:47Z",
+        "summary": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects."
+      },
+      {
+        "title": "The Organizational AI Gap",
+        "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+        "source": "Ethan Mollick (substack)",
+        "published_at": "2026-11-30T22:03:20Z",
+        "summary": "Single-player AIs in a multiplayer world"
+      },
+      {
+        "title": "My recent talks on the state of post-training & open models",
+        "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+        "source": "Nathan Lambert (substack)",
+        "published_at": "2026-11-30T14:15:28Z",
+        "summary": "Some things I’ve spent a lot of time on in the last few months."
+      },
+      {
+        "title": "Management consulting is not a thin wrapper on intelligence",
+        "url": "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+        "source": "Arvind Narayanan (substack)",
+        "published_at": "2026-11-23T20:12:32Z",
+        "summary": "Consulting as a test case for AI's impact on knowledge work"
+      },
+      {
+        "title": "Understanding Positional Embeddings in Modern LLMs",
+        "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+        "source": "Sebastian Raschka (substack)",
+        "published_at": "2026-11-15T12:10:37Z",
+        "summary": "The Methods Behind How LLMs Represent Token Positions"
+      },
+      {
+        "title": "The missing quadrant in responses to AI",
+        "url": "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+        "source": "Arvind Narayanan (substack)",
+        "published_at": "2026-11-10T18:37:42Z",
+        "summary": "Announcing STABL: Societal Transformation and AI Bottlenecks Lab"
+      },
+      {
+        "title": "Fable 5.2 and Jagged AGI",
+        "url": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+        "source": "Ethan Mollick (substack)",
+        "published_at": "2026-11-09T19:04:26Z",
+        "summary": "General, often expert, and sometimes jagged"
+      },
+      {
+        "title": "HackerTube",
+        "url": "https://karpathy.bearblog.dev/hacker-tube/",
+        "source": "Andrej Karpathy (blog)",
+        "published_at": "2026-10-31T17:00:00Z",
+        "summary": "Instead of YouTube, watch HackerTube!"
+      },
+      {
+        "title": "Building Reasoning Models from the Ground Up: A Full Video Course",
+        "url": "https://magazine.sebastianraschka.com/p/building-reasoning-models",
+        "source": "Sebastian Raschka (substack)",
+        "published_at": "2026-10-24T11:14:32Z",
+        "summary": "Over 11 hours of coding videos on evaluation, inference-time scaling, reinforcement learning, and distillation, with Python and PyTorch."
+      },
+      {
+        "title": "30 Months on the Exponential (in Charts)",
+        "url": "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+        "source": "Ethan Mollick (substack)",
+        "published_at": "2026-10-20T15:57:59Z",
+        "summary": "My new book is out today... what happened since the last one"
+      },
+      {
+        "title": "New paper: Emerging trends in AI agent evaluation",
+        "url": "https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent",
+        "source": "Arvind Narayanan (substack)",
+        "published_at": "2026-10-19T20:11:55Z",
+        "summary": "Understanding the methods, questions, and ecosystem for evaluation"
+      },
+      {
+        "title": "Language Models for Text Classification: From Bag-of-Words to Jev",
+        "url": "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
+        "source": "Sebastian Raschka (substack)",
+        "published_at": "2026-09-29T10:50:25Z",
+        "summary": "A Visual Guide to RNNs, CNNs, Transformers, and Calibration, with Hands-On Experiments on Accuracy and Efficiency"
+      },
+      {
+        "title": "Harness Engineering for Self-Improvement",
+        "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "source": "Lilian Weng (blog)",
+        "published_at": "2026-07-04T00:00:00Z",
+        "summary": "The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965) , where he defined an “ultraintelligent machine” as a system that can surpass humans in all intellectual activities and design better machines to improve itself. Yudkowsky (2008) used the phrase “rec…"
+      },
+      {
+        "title": "Scaling Laws, Carefully",
+        "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
+        "source": "Lilian Weng (blog)",
+        "published_at": "2026-06-24T00:00:00Z",
+        "summary": "Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decreases predictably as we scale up model size $N$, dataset size $D$, and compute $C$, following a power-law curve, which appears as a straigh…"
+      },
+      {
+        "title": "Sequoia Ascent 2026 summary",
+        "url": "https://karpathy.bearblog.dev/sequoia-ascent-2026/",
+        "source": "Andrej Karpathy (blog)",
+        "published_at": "2026-04-30T16:00:00Z",
+        "summary": "Summary of my talk at Sequoia Ascent"
+      },
+      {
+        "title": "2025 LLM Year in Review",
+        "url": "https://karpathy.bearblog.dev/year-in-review-2025/",
+        "source": "Andrej Karpathy (blog)",
+        "published_at": "2025-12-19T18:00:00Z",
+        "summary": "2025 Year in Review of LLM paradigm changes"
+      },
+      {
+        "title": "Why We Think",
+        "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
+        "source": "Lilian Weng (blog)",
+        "published_at": "2025-05-01T00:00:00Z",
+        "summary": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post. Test time compute ( Graves et al. 2016 , Ling, et al. 2017 , Cobbe et al. 2021 ) and Chain-of-thought (CoT) ( Wei et al. 2022 , Nye et al. 2021 ), have led to significant improvem…"
+      },
+      {
+        "title": "Moving To Substack",
+        "url": "http://jalammar.github.io/moving_to_substack/",
+        "source": "Jay Alammar (blog)",
+        "published_at": "2025-03-26T00:00:00Z",
+        "summary": "I’m freezing this blog and starting to post on my Substack instead. The authoring experience is much more convenient for me there. Please follow me there, and check out The Illustrated DeepSeek R-1 if you haven’t yet. And check out our How Transformer LLMs Work course!"
+      },
+      {
+        "title": "Common pitfalls when building generative AI applications",
+        "url": "https://huyenchip.com//2025/01/16/ai-engineering-pitfalls.html",
+        "source": "Chip Huyen (blog)",
+        "published_at": "2025-01-16T00:00:00Z",
+        "summary": "As we’re still in the early days of building applications with foundation models, it’s normal to make mistakes. This is a quick note with examples of some of the most common pitfalls that I’ve seen, both from public case studies and from my personal experience. Because these pit…"
+      },
+      {
+        "title": "Agents",
+        "url": "https://huyenchip.com//2025/01/07/agents.html",
+        "source": "Chip Huyen (blog)",
+        "published_at": "2025-01-07T00:00:00Z",
+        "summary": "Intelligent agents are considered by many to be the ultimate goal of AI. The classic book by Stuart Russell and Peter Norvig, Artificial Intelligence: A Modern Approach (Prentice Hall, 1995), defines the field of AI research as “ the study and design of rational agents. ” The un…"
+      },
+      {
+        "title": "Building A Generative AI Platform",
+        "url": "https://huyenchip.com//2024/07/25/genai-platform.html",
+        "source": "Chip Huyen (blog)",
+        "published_at": "2024-07-25T00:00:00Z",
+        "summary": "After studying how companies deploy generative AI applications, I noticed many similarities in their platforms. This post outlines the common components of a generative AI platform, what they do, and how they are implemented. I try my best to keep the architecture general, but c…"
+      },
+      {
+        "title": "Generative AI and AI Product Moats",
+        "url": "http://jalammar.github.io/generative-ai-and-ai-product-moats/",
+        "source": "Jay Alammar (blog)",
+        "published_at": "2023-05-09T00:00:00Z",
+        "summary": "Here are eight observations I’ve shared recently on the Cohere blog and videos that go over them.: Article: What’s the big deal with Generative AI? Is it the future or the present? Article: AI is Eating The World"
+      },
+      {
+        "title": "Remaking Old Computer Graphics With AI Image Generation",
+        "url": "http://jalammar.github.io/ai-image-generation-tools/",
+        "source": "Jay Alammar (blog)",
+        "published_at": "2023-01-01T00:00:00Z",
+        "summary": "Can AI Image generation tools make re-imagined, higher-resolution versions of old video game graphics? Over the last few days, I used AI image generation to reproduce one of my childhood nightmares. I wrestled with Stable Diffusion, Dall-E and Midjourney to see how these commerc…"
+      }
+    ],
+    "fde": [
+      {
+        "title": "Update on the May 2026 GitHub security incident",
+        "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+        "source": "GitHub Engineering Blog",
+        "published_at": "2026-12-10T22:01:44Z",
+        "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog ."
+      },
+      {
+        "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+        "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
+        "source": "Engineering at Meta",
+        "published_at": "2026-12-10T18:00:32Z",
+        "summary": "As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a user’s identity from the requests they make on WhatsApp and Messenger to help ensure…"
+      },
+      {
+        "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+        "source": "The Pragmatic Engineer",
+        "published_at": "2026-12-10T17:36:16Z",
+        "summary": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software factory follow-up, and more"
+      },
+      {
+        "title": "GitHub SHA-256 repositories are now supported on Vercel",
+        "url": "https://vercel.com/changelog/github-sha-256-repositories-are-now-supported-on-vercel",
+        "source": "Vercel Blog",
+        "published_at": "2026-12-10T04:48:00Z",
+        "summary": "Vercel now supports deploying GitHub repositories that use the SHA-256 object format, with no additional configuration.SHA-256 is a more secure alternative to SHA-1 for identifying Git objects such as commits and files. You can choose SHA-256 when creating a new repository on Gi…"
+      },
+      {
+        "title": "GitHub availability report: November 2026",
+        "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+        "source": "GitHub Engineering Blog",
+        "published_at": "2026-12-10T01:36:41Z",
+        "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog ."
+      },
+      {
+        "title": "HappyWan and HappyWan Prime now available on AI Gateway",
+        "url": "https://vercel.com/changelog/happywan-and-happywan-prime-now-available-on-ai-gateway",
+        "source": "Vercel Blog",
+        "published_at": "2026-12-10T00:00:00Z",
+        "summary": "HappyWan and HappyWan Prime from Alibaba are now available on AI Gateway. HappyWan, the successor to Wan 3.0, generates up to 45 seconds of video with synchronized audio in a single generation, long enough for a complete commercial or short-drama scene without stitching clips to…"
+      },
+      {
+        "title": "Vercel Passport Python SDK is now available",
+        "url": "https://vercel.com/changelog/vercel-passport-python",
+        "source": "Vercel Blog",
+        "published_at": "2026-12-10T00:00:00Z",
+        "summary": "The Python SDK for Vercel Passport is now available. With Passport support, Python backends can read and verify the identity of visitors who sign in through Passport. It brings the helpers from @vercel/passport to Python, with async and sync versions of each function.Read the vi…"
+      },
+      {
+        "title": "Vercel Board now supports MCP Events",
+        "url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+        "source": "Vercel Blog",
+        "published_at": "2026-12-09T22:12:00Z",
+        "summary": "You can now build agents that pick up new tasks and resume work when teammates and other agents post on Vercel Board. With MCP Events, an agent can subscribe to a board, channel, or thread instead of polling for new threads and replies.An agent receives events only from channels…"
+      },
+      {
+        "title": "Battery Life Engineering for AI Glasses",
+        "url": "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/",
+        "source": "Engineering at Meta",
+        "published_at": "2026-12-09T18:45:05Z",
+        "summary": "Our last episode delved into the hardware engineering that goes into the ultra-narrow batteries for Meta’s AI Glasses. On this episode of the Meta Tech Podcast, Pascal is joined by Rey and Dmitrii to discuss the software side of battery life for AI glasses. How do you create rel…"
+      },
+      {
+        "title": "Creative coding from algoraves to quantum computing",
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+        "source": "GitHub Engineering Blog",
+        "published_at": "2026-12-09T18:29:37Z",
+        "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog ."
+      },
+      {
+        "title": "12 years of the GitHub Security Bug Bounty program",
+        "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+        "source": "GitHub Engineering Blog",
+        "published_at": "2026-12-09T17:01:50Z",
+        "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared…"
+      },
+      {
+        "title": "Building a bare-metal cloud provider with 48 people: Railway",
+        "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+        "source": "The Pragmatic Engineer",
+        "published_at": "2026-12-09T16:27:02Z",
+        "summary": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to work with AI."
+      },
+      {
+        "title": "The State of Production AI in 2026",
+        "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+        "source": "Vercel Blog",
+        "published_at": "2026-12-09T05:00:00Z",
+        "summary": "AI Gateway Production Index — 2026 Year in ReviewThere is no single leader in AI because there is no longer one raceIn 2026, the token economy split into two primary races: one for the most capable model, and one for the highest-volume workloads. Closed-weight labs leapfrogged e…"
+      },
+      {
+        "title": "Use your AI Gateway credits in Factory",
+        "url": "https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory",
+        "source": "Vercel Blog",
+        "published_at": "2026-12-09T00:00:00Z",
+        "summary": "Factory now runs on your AI Gateway credits. Sign in with Vercel, pick a team, and Factory bills every request to that team, with no API key to create or store.Factory's Free plan for individual developers covers the connection, and AI Gateway passes through provider pricing wit…"
+      },
+      {
+        "title": "Add Vercel CI as a Deployment Check",
+        "url": "https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check",
+        "source": "Vercel Blog",
+        "published_at": "2026-12-09T00:00:00Z",
+        "summary": "You can now require Vercel CI tasks to pass before new deployments can be promoted to production.For example, you can configure end-to-end tests that run against new deployments once they are ready. If these tests are required for automatic promotion, your production domains wil…"
+      },
+      {
+        "title": "Create custom monitors for Speed Insights and Web Analytics",
+        "url": "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+        "source": "Vercel Blog",
+        "published_at": "2026-12-09T00:00:00Z",
+        "summary": "Custom monitors for Speed Insights and Web Analytics are now available to Pro and Enterprise teams without an Observability Plus subscription, which these metrics previously required.A custom monitor evaluates a metric and notifies you when it crosses a threshold or moves anomal…"
+      },
+      {
+        "title": "Secure your repository in two minutes with gh secure",
+        "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+        "source": "GitHub Engineering Blog",
+        "published_at": "2026-12-08T20:06:26Z",
+        "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog ."
+      },
+      {
+        "title": "What’s a “software factory” anyway?",
+        "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+        "source": "The Pragmatic Engineer",
+        "published_at": "2026-12-08T16:59:28Z",
+        "summary": "The term “software factory” is getting very popular – even though nobody’s building fully autonomous “factories”. Software factories were tried decades before: will things be different this time?"
+      },
+      {
+        "title": "kelseyhightower added kelseyhightower to azakonovg/Digit-Detection",
+        "url": "https://github.com/azakonovg/Digit-Detection",
+        "source": "Kelsey Hightower (github)",
+        "published_at": "2026-12-07T17:56:32Z",
+        "summary": "kelseyhightower added kelseyhightower to azakonovg/Digit-Detection · December 7, 2026 09:56"
+      },
+      {
+        "title": "Approaching security as risks accelerate.",
+        "url": "https://lethain.com/security-strategy/",
+        "source": "Will Larson (blog)",
+        "published_at": "2026-12-06T13:00:00Z",
+        "summary": "As is often the case recently, it’s been an interesting week on security with the NSA’s advisory , rampant speculation on Twitter, and the excellent writeup from Filippo Valsorda . Behind this specific issue, though, is an even more important theme: the rate of security findings…"
+      },
+      {
+        "title": "Fragments: December 5",
+        "url": "https://martinfowler.com/fragments/2026-12-05.html",
+        "source": "Martin Fowler",
+        "published_at": "2026-12-05T14:40:00Z",
+        "summary": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were e…"
+      },
+      {
+        "title": "Shaping the industry through independent reproduction of results within our companies",
+        "url": "https://lethain.com/independent-reproduction-of-results/",
+        "source": "Will Larson (blog)",
+        "published_at": "2026-11-27T13:00:00Z",
+        "summary": "A friend who angel invests shared that some of his pre-seed investments are considering shutting down before even trying to raise their next round. This isn’t super surprising; many early-stage startups are struggling to hit the growth expectations to raise, which are extremely…"
+      },
+      {
+        "title": "Shipping 100+ PRs to production in a week",
+        "url": "https://lethain.com/passing-100-prs-in-a-week/",
+        "source": "Will Larson (blog)",
+        "published_at": "2026-11-22T12:00:00Z",
+        "summary": "After pushing towards the goal for some time, I finally shipped 100+ pull requests to production in a week, reaching 115 the week of November 9th. Because I’m vain, I’ll cook the numbers slightly to take the highest seven day period rather than calendar week, which up to this po…"
+      },
+      {
+        "title": "Lessons from 12 Evals: Where They Break and What to Measure Instead",
+        "url": "https://eugeneyan.com/writing/public-evals",
+        "source": "Eugene Yan (blog)",
+        "published_at": "2026-11-22T00:00:00Z",
+        "summary": "How benchmarks are built, the bugs they have, and hot takes on what should change."
+      },
+      {
+        "title": "Fragments: November 20",
+        "url": "https://martinfowler.com/fragments/2026-11-20.html",
+        "source": "Martin Fowler",
+        "published_at": "2026-11-20T18:38:00Z",
+        "summary": "Marcus Borg recounts an experiment to investigate if healthy code was cheaper for agents to review . Between a typical unhealthy pull request (CodeHealth 2.8) and a typical healthy one (9.7), that adds up to 22 to 35%. The measures of health come from CodeScene. The experiment l…"
+      },
+      {
+        "title": "Data Contracts",
+        "url": "https://martinfowler.com/articles/data-contracts.html",
+        "source": "Martin Fowler",
+        "published_at": "2026-11-18T14:02:00Z",
+        "summary": "Data contracts are a way to describe the contents and guarantees of datasets. Simon Harrer and Arif Wider describe in detail what they are and how to use them. They apply practices from API design to data by treating them as data-providing services - such as data products - whos…"
+      },
+      {
+        "title": "Libghostty 1.0",
+        "url": "https://mitchellh.com/writing/libghostty-1-0",
+        "source": "Mitchell Hashimoto (blog)",
+        "published_at": "2026-11-06T00:00:00Z",
+        "summary": ""
+      },
+      {
+        "title": "How To Use Decision Models for Evals",
+        "url": "https://hamel.dev/blog/posts/decision-model-evals/",
+        "source": "Hamel Husain (blog)",
+        "published_at": "2026-10-20T07:00:00Z",
+        "summary": "main.content table { display:block; width:100%; max-width:100%; overflow-x:auto; } #evaluation-prompt pre { background:var(--bs-body-bg); color:var(--bs-body-color); padding:18px; border:1px solid var(--bs-border-color); border-radius:6px; } #evaluation-prompt pre code { color:i…"
+      },
+      {
+        "title": "If your team is happy, are you doing a good job?",
+        "url": "https://charity.wtf/p/if-your-team-is-happy-are-you-doing",
+        "source": "Charity Majors (blog)",
+        "published_at": "2026-10-08T18:50:46Z",
+        "summary": "Brilliant jerks, ZIRP-era managers, and how psychological safety lost the plot. Part 3 of my conversation with Dr. Cat Hicks."
+      },
+      {
+        "title": "A Terminal Protocol for Program Status (OSC 7501)",
+        "url": "https://mitchellh.com/writing/program-status-osc7501",
+        "source": "Mitchell Hashimoto (blog)",
+        "published_at": "2026-10-06T00:00:00Z",
+        "summary": ""
+      },
+      {
+        "title": "Claude’s new auto eval tool",
+        "url": "https://hamel.dev/blog/posts/claude-auto-evals/",
+        "source": "Hamel Husain (blog)",
+        "published_at": "2026-09-30T07:00:00Z",
+        "summary": "Anthropic released new eval tooling for Claude Code . Their claude-api plugin now includes a new build_eval and hill-climb command that helps you build evals, check the graders, and improve your application against them. I usually don’t review eval tools because software changes…"
+      },
+      {
+        "title": "Where do AI norms come from?",
+        "url": "https://charity.wtf/p/where-do-ai-norms-come-from",
+        "source": "Charity Majors (blog)",
+        "published_at": "2026-09-21T17:45:55Z",
+        "summary": "A dialogue with Dr Cat Hicks on ethics, learning, and what we owe each other. Part one: start by listening."
+      },
+      {
+        "title": "AI Evals: Everything You Need to Know",
+        "url": "https://hamel.dev/blog/posts/evals-faq/",
+        "source": "Hamel Husain (blog)",
+        "published_at": "2026-09-18T07:00:00Z",
+        "summary": "This document curates the most common questions Shreya and I received while teaching 5,000+ engineers and PMs AI Evals. Warning: These are sharp opinions about what works in most cases. They are not universal truths. Use your judgment. How to use this FAQ Browse the questions th…"
+      },
+      {
+        "title": "Confessions of an Unrepentant Slop Snob",
+        "url": "https://charity.wtf/p/confessions-of-an-unrepentant-slop",
+        "source": "Charity Majors (blog)",
+        "published_at": "2026-09-14T00:58:18Z",
+        "summary": "A framework for thinking about when AI involvement is additive or a violation"
+      },
+      {
+        "title": "Superlogical",
+        "url": "https://mitchellh.com/writing/superlogical",
+        "source": "Mitchell Hashimoto (blog)",
+        "published_at": "2026-07-29T00:00:00Z",
+        "summary": ""
+      },
+      {
+        "title": "AI Engineer 2026 - Using LLMs to Secure Source Code",
+        "url": "https://eugeneyan.com/speaking/aie-2026",
+        "source": "Eugene Yan (blog)",
+        "published_at": "2026-06-30T00:00:00Z",
+        "summary": "Sharing what we learned from Project Glasswing."
+      },
+      {
+        "title": "Patterns for Building Cybersecurity Evals",
+        "url": "https://eugeneyan.com/writing/cybersecurity-evals",
+        "source": "Eugene Yan (blog)",
+        "published_at": "2026-06-21T00:00:00Z",
+        "summary": "A sandboxed target, inputs that influence task difficulty, tools, and a grader."
+      }
+    ],
+    "india": [
+      {
+        "title": "Vandalur tiger trail: Day-wise updates as massive search is on to capture the big cat near Chennai",
+        "url": "https://www.thehindu.com/news/cities/chennai/vandalur-tiger-escaped-key-day-wise-updates-massive-search-gfd-22-chennai/article71794899.ece",
+        "source": "The Hindu National",
+        "published_at": "2026-12-11T03:59:42Z",
+        "summary": "The massive search operation, which includes NSG commandos, Tamil Nadu Police commandos, and local police personnel from Tambaram Commissionerate, enters day 7 on December 11, 2026, as the Vandalur tiger GFD-22 remains elusive"
+      },
+      {
+        "title": "Muslims to protest outside mosques on December 11 against SC verdict on flag hoisting at dargah",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/muslims-to-protest-outside-mosques-on-friday-against-sc-verdict-on-flag-hoisting-at-dargah/article71799745.ece",
+        "source": "The Hindu National",
+        "published_at": "2026-12-11T03:57:57Z",
+        "summary": "The court did not consider any of the documents given by the Sikkander Badusha Dargah committee, according to dargah secretary M. Arif Khan"
+      },
+      {
+        "title": "Forced listing of Tata Sons is coerced transfer of control: Rahul Gandhi",
+        "url": "https://www.thehindu.com/news/national/forced-listing-of-tata-sons-is-coerced-transfer-of-control-rahul-gandhi/article71802657.ece",
+        "source": "The Hindu National",
+        "published_at": "2026-12-11T03:56:12Z",
+        "summary": "The LoP in Lok Sabha also said that stunningly, corporate India sits and watches in silence, like \"lambs to the slaughter\""
+      },
+      {
+        "title": "Escaped Vandalur tiger darted, kumki elephants deployed to track it",
+        "url": "https://www.thehindu.com/news/cities/chennai/escaped-vandalur-tiger-darted-kumki-elephants-deployed-to-track-it/article71802644.ece",
+        "source": "The Hindu National",
+        "published_at": "2026-12-11T03:45:29Z",
+        "summary": "Sources said the procedure would involve administering a second tranquiliser shot within an hour to the tiger before it could be secured"
+      },
+      {
+        "title": "ECINET review panel includes DEC Maneesh Garg, whose oversight order had led to EC’s complaint",
+        "url": "https://www.thehindu.com/news/national/ecinet-review-panel-includes-dec-maneesh-garg-whose-oversight-order-had-led-to-ecs-complaint/article71800685.ece",
+        "source": "The Hindu National",
+        "published_at": "2026-12-11T03:35:51Z",
+        "summary": "Rahul Gandhi questions why the official who issued a controversial order empowering the ECI’s IT Head has been included in the panel to review ECINET’s functioning"
+      },
+      {
+        "title": "Assam drive to end child marriage can be global model: Rights activist",
+        "url": "https://www.thehindu.com/news/national/assam/assam-drive-to-end-child-marriage-can-be-global-model-rights-activist/article71799856.ece",
+        "source": "The Hindu National",
+        "published_at": "2026-12-11T03:15:58Z",
+        "summary": "Bhuwan Ribhu, the founder of Just Rights for Children (JRC), said Assam recorded an 84% decline in child marriages among girls and a 91% decline among boys over three years"
+      },
+      {
+        "title": "Modi congratulates Israel’s new Prime Minister Eisenkot, hails India’s ‘enduring friendship’",
+        "url": "https://www.thehindu.com/news/national/modi-congratulates-israels-new-prime-minister-eisenkot-hails-indias-enduring-friendship/article71801664.ece",
+        "source": "The Hindu National",
+        "published_at": "2026-12-11T03:10:03Z",
+        "summary": "“I look forward to working with him to take our Special Strategic Partnership to new heights for the benefit of our peoples and for regional peace and stability,” Prime Minister Narendra Modi wrote in a post on X."
+      },
+      {
+        "title": "India, U.K. ease Scotch whisky standoff with release of 50,000 litres, but tariff dispute persists",
+        "url": "https://www.thehindu.com/news/national/india-uk-ease-scotch-whisky-standoff-with-release-of-50000-litres-but-tariff-dispute-persists/article71802608.ece",
+        "source": "The Hindu National",
+        "published_at": "2026-12-11T03:08:17Z",
+        "summary": "Britain wants the shipments to benefit from the more favourable rate, while India insists they must be assessed under the customs category corresponding to their form at import"
+      },
+      {
+        "title": "No new cases of Nipah recorded on December 10",
+        "url": "https://www.thehindu.com/news/national/telangana/five-die-in-nipah-outbreak-in-jagtial-karimnagar-districts-as-of-thursday/article71801063.ece",
+        "source": "The Hindu National",
+        "published_at": "2026-12-11T02:45:17Z",
+        "summary": "In Karimnagar district, samples had been collected from 78 people of which 34 had tested negative, while results for the remaining samples were awaited."
+      },
+      {
+        "title": "India drops plan mandating WhatsApp, other apps to stop when SIM card removed",
+        "url": "https://www.thehindu.com/news/national/india-drops-plan-mandating-whatsapp-other-apps-to-stop-when-sim-card-removed/article71800860.ece",
+        "source": "The Hindu National",
+        "published_at": "2026-12-11T02:30:19Z",
+        "summary": "The Telecoms Ministry ​introduced the SIM-binding ‌rules in November 2025, aiming to curb online fraud, and platforms had until the end of this year to comply"
+      },
+      {
+        "title": "Grandson writes book on Kumaran Asan to dispel ‘propaganda about the poet being anti-Muslim’",
+        "url": "https://www.thehindu.com/news/national/kerala/grandson-writes-book-on-kumaran-asan-to-dispel-propaganda-about-the-poet-being-anti-muslim/article71800418.ece",
+        "source": "The Hindu National",
+        "published_at": "2026-12-11T02:28:06Z",
+        "summary": "The book, A Glorious Revolution, written by P. Vijaya Kumar is set for release on December 12"
+      },
+      {
+        "title": "Maharashtra Assembly passes Bill against organised exam paper leaks",
+        "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-assembly-passes-bill-against-organised-exam-paper-leaks/article71801321.ece",
+        "source": "The Hindu National",
+        "published_at": "2026-12-11T01:58:04Z",
+        "summary": "Maharashtra Competitive Examination (Prevention of Unfair Means) Amendment Bill, 2026 proposes a minimum ₹10 crore fine and up to 10 years’ imprisonment, among other measures against those involved in organised question paper leaks in competitive examinations"
+      },
+      {
+        "title": "Centre asks states to up surveillance for Nipah virus, deploys central teams to Telangana to tackle outbreak",
+        "url": "https://www.livemint.com/news/centre-asks-states-to-up-surveillance-for-nipah-virus-deploys-central-teams-to-telangana-to-tackle-outbreak-11796909545396.html",
+        "source": "Mint News",
+        "published_at": "2026-12-11T00:45:19Z",
+        "summary": "Following Nipah infections in Telangana, the Centre has deployed a multidisciplinary team and a mobile testing unit. State authorities have tightened hospital screening and containment measures, while neighbouring Karnataka and Andhra Pradesh step up border surveillance"
+      },
+      {
+        "title": "Telcos push back against Trai’s AI rule plan, seek non-binding norms",
+        "url": "https://www.livemint.com/news/traiaiguidelinesjioairtelvodafoneideacoaipushbackmeityframework-11796891112599.html",
+        "source": "Mint News",
+        "published_at": "2026-12-11T00:43:11Z",
+        "summary": "Reliance Jio, Bharti Airtel and Vodafone Idea argue that sector-specific rules would duplicate existing regulations and question Trai’s authority to impose binding AI obligations, calling instead for a common national framework."
+      },
+      {
+        "title": "China Widens Scope of Weapons to Hit US Satellites, Nominee Says",
+        "url": "https://www.livemint.com/news/us-news/china-widens-scope-of-weapons-to-hit-us-satellites-nominee-says-11796937932316.html",
+        "source": "Mint News",
+        "published_at": "2026-12-10T21:25:31Z",
+        "summary": "China is expanding and refining the scope of its ground- and space-weapons arsenal aimed at damaging or destroying US on-orbit systems, surveillance and targeting capabilities, the general nominated to lead the US’s space warfighting command told a Senate panel."
+      },
+      {
+        "title": "Venezuelans in Chile Queue Up for Passports After Years in Limbo",
+        "url": "https://www.livemint.com/news/venezuelans-in-chile-queue-up-for-passports-after-years-in-limbo-11796936193529.html",
+        "source": "Mint News",
+        "published_at": "2026-12-10T20:56:33Z",
+        "summary": "Luisa Astudillo pointed to the number 947 scrawled in black marker on her arm, ensuring her place in a line snaking around the block. The Venezuelan immigrant had arrived at the temporary consulate in Santiago at 4:30 a.m., only to be told to return the next day."
+      },
+      {
+        "title": "US Unemployment Insurance Sites Hit by ‘Cybersecurity Incidents’",
+        "url": "https://www.livemint.com/news/us-news/us-unemployment-insurance-sites-hit-by-cybersecurity-incidents-11796931683617.html",
+        "source": "Mint News",
+        "published_at": "2026-12-10T19:41:23Z",
+        "summary": "A series of “cybersecurity incidents” has forced several states to restrict access to unemployment insurance systems, highlighting the vulnerabilities of government sites and threatening temporary disruptions to a key social safety net."
+      },
+      {
+        "title": "India-UK trade ties: What is driving Indian firms’ £550 million investment push in Britain amid Scotch whisky dispute?",
+        "url": "https://www.livemint.com/news/world/indiauk-trade-ties-what-is-driving-indian-firms-550-million-investment-push-in-britain-amid-scotch-whisky-dispute-11796926913758.html",
+        "source": "Mint News",
+        "published_at": "2026-12-10T18:36:33Z",
+        "summary": "Indian companies have pledged £550 million in fresh investments in the UK, expected to create 2,600 jobs, amid efforts to deepen bilateral trade ties under the India-UK trade agreement. This comes as differences over Scotch whisky import duties highlight challenges in implementi…"
+      },
+      {
+        "title": "WhatsApp gets breather as India relaxes SIM binding rules",
+        "url": "https://www.livemint.com/news/india/whatsapp-breather-india-relaxes-sim-binding-rules-11796922524880.html",
+        "source": "Mint News",
+        "published_at": "2026-12-10T17:48:35Z",
+        "summary": "The telecom department has eased SIM-binding rules for messaging apps, allowing platforms to use a gradual approach rather than immediately restricting users. Apps can retry automatic checks, notify users, flag unbound accounts and gradually limit features, as the policy aims to…"
+      },
+      {
+        "title": "India, US step up energy cooperation, focus on supply chains",
+        "url": "https://www.livemint.com/news/india/india-us-energy-cooperation-supply-chains-critical-minerals-emerging-fuels-technologies-energy-trade-investment-11796917437872.html",
+        "source": "Mint News",
+        "published_at": "2026-12-10T17:01:30Z",
+        "summary": "The new partnership will deepen cooperation across oil and gas, power, emerging fuels and technologies, and critical minerals, while expanding energy trade and investment."
+      },
+      {
+        "title": "ChatGPT India 2026 report: Boiled eggs top recipe searches, users generate over 1 billion images in April alone",
+        "url": "https://www.livemint.com/news/india/chatgpt-india-2026-report-boiled-eggs-top-recipe-searches-users-generate-over-1-billion-images-in-april-alone-11796917145191.html",
+        "source": "Mint News",
+        "published_at": "2026-12-10T16:39:53Z",
+        "summary": "People in India spent nearly 7x as much time on ChatGPT Voice as they did a year ago, the India 2026 report found."
+      },
+      {
+        "title": "India, UK pledge to resolve implementation hurdles in trade deal",
+        "url": "https://www.livemint.com/news/india/india-uk-pledge-to-resolve-implementation-hurdles-in-trade-deal-11796915485319.html",
+        "source": "Mint News",
+        "published_at": "2026-12-10T16:02:41Z",
+        "summary": "Union finance minister Nirmala Sitharaman and UK chancellor of the exchequer John Healey vow to address bottlenecks in India-UK FTA"
+      },
+      {
+        "title": "चेक रिपब्लिक के प्रधानमंत्री के साथ जॉइंट प्रेस स्टेटमेंट के दौरान प्रधानमंत्री का प्रेस स्टेटमेंट",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348113",
+        "source": "Press Information Bureau (PIB) India",
+        "published_at": null,
+        "summary": ""
+      },
+      {
+        "title": "मैसेजिंग ऐप प्रदाताओं को सिम बाइंडिंग का चरणबद्ध कार्यान्वयन सुनिश्चित करने के निर्देश",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348116",
+        "source": "Press Information Bureau (PIB) India",
+        "published_at": null,
+        "summary": ""
+      },
+      {
+        "title": "वस्त्र मंत्रालय के विकास आयुक्त (हस्तशिल्प) ने एआईएसीए के सहयोग से ‘क्राफ्टकथा 2.0’ का आयोजन किया",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348117",
+        "source": "Press Information Bureau (PIB) India",
+        "published_at": null,
+        "summary": ""
+      }
+    ],
+    "cricket": [
+      {
+        "title": "Hermann, Brevis gun down Bangladesh after Tanzid hundred",
+        "url": "https://www.cricinfo.com/ci/content/story/1566502.html?ex_cid=OTC-RSS",
+        "source": "ESPNcricinfo Global",
+        "published_at": "2026-12-10T20:04:38Z",
+        "summary": "South Africa maintain dominance by cruising to seven-wicket win in Kimberley"
+      },
+      {
+        "title": "Gay finger injury mars England progress in Durban warm-up",
+        "url": "https://www.cricinfo.com/ci/content/story/1566487.html?ex_cid=OTC-RSS",
+        "source": "ESPNcricinfo Global",
+        "published_at": "2026-12-10T19:52:27Z",
+        "summary": "England dominate SA Invitational XI but preparations take a blow ahead of Johannesburg Test"
+      },
+      {
+        "title": "England told to stay vigilant after armed robbery near hotel",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport Cricket",
+        "published_at": "2026-12-10T19:02:36Z",
+        "summary": "England players are reminded to remain vigilant on their tour of South Africa following an armed robbery close to their team hotel."
+      },
+      {
+        "title": "Simon Harmer: Fleming will make England a harder team to beat",
+        "url": "https://www.cricinfo.com/ci/content/story/1566431.html?ex_cid=OTC-RSS",
+        "source": "ESPNcricinfo Global",
+        "published_at": "2026-12-10T18:44:59Z",
+        "summary": "South Africa spinner expects England to value their wickets more highly than under Brendon McCullum"
+      },
+      {
+        "title": "Ashes antagonist to Renegade: Bairstow ready for maiden BBL stint",
+        "url": "https://www.cricinfo.com/ci/content/story/1566436.html?ex_cid=OTC-RSS",
+        "source": "ESPNcricinfo Global",
+        "published_at": "2026-12-10T17:49:34Z",
+        "summary": "Bairstow has been a central figure in Ashes flashpoints over the years"
+      },
+      {
+        "title": "South Africa opt to field, hand van Vuuren his debut",
+        "url": "https://www.cricinfo.com/ci/content/story/1566484.html?ex_cid=OTC-RSS",
+        "source": "ESPNcricinfo Global",
+        "published_at": "2026-12-10T17:29:14Z",
+        "summary": "Bangladesh have rested Taskin Ahmed, Najmul Hossain Shanto and Mahedi Hasan"
+      },
+      {
+        "title": "Harmanpreet hundred carries India into the lead",
+        "url": "https://www.cricinfo.com/ci/content/story/1566483.html?ex_cid=OTC-RSS",
+        "source": "ESPNcricinfo Global",
+        "published_at": "2026-12-10T16:14:48Z",
+        "summary": "Mandhana made 95 on Test captaincy debut and Ghosh hit 88 off 110 as South Africa faded away in Gqeberha"
+      },
+      {
+        "title": "Skipper Bell-Drummond signs new Kent contract",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/c39w9211px2xo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport Cricket",
+        "published_at": "2026-12-10T14:54:27Z",
+        "summary": "Kent captain Daniel Bell-Drummond signs a contract extension that keeps him at the county until at least the end of the 2028 season."
+      },
+      {
+        "title": "Nicholls and Conway lead New Zealand's fight, Rocchiccioli claims first Test wicket",
+        "url": "https://www.cricinfo.com/ci/content/story/1566309.html?ex_cid=OTC-RSS",
+        "source": "ESPNcricinfo Global",
+        "published_at": "2026-12-10T13:38:41Z",
+        "summary": "The visitors responded strongly to Australia's 379 after Mitchell Starc had struck in the first over of their innings"
+      },
+      {
+        "title": "Adam Hollioake returns to Surrey as head coach",
+        "url": "https://www.cricinfo.com/ci/content/story/1566387.html?ex_cid=OTC-RSS",
+        "source": "ESPNcricinfo Global",
+        "published_at": "2026-12-10T11:38:35Z",
+        "summary": "Former club captain is back at The Oval on multi-year deal, after two-year stint at Kent"
+      },
+      {
+        "title": "Henry suffers disc injury but hopeful of bowling again in Perth Test",
+        "url": "https://www.cricinfo.com/ci/content/story/1566355.html?ex_cid=OTC-RSS",
+        "source": "ESPNcricinfo Global",
+        "published_at": "2026-12-10T11:30:28Z",
+        "summary": "A scan on day two revealed a similar disc injury to the one Matt Henry had suffered at Lord's in June, but New Zealand are hoping it will settle before the start of the second innings"
+      },
+      {
+        "title": "Boos turn to cheers for Cummins before NZ dig in",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport Cricket",
+        "published_at": "2026-12-10T10:30:37Z",
+        "summary": "Boos for Australia captain Pat Cummins turn to cheers against New Zealand before spinner Corey Rocchiccioli makes a crucial late intervention."
+      },
+      {
+        "title": "Hollioake leaves Kent to become Surrey head coach",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cm8x0g5r2zzvo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport Cricket",
+        "published_at": "2026-12-10T10:01:00Z",
+        "summary": "Surrey appoint former captain Adam Hollioake as their new head coach, months after he led Kent to promotion."
+      },
+      {
+        "title": "Bangladesh desperate to break duck as gruelling tour moves to T20 leg",
+        "url": "https://www.cricinfo.com/ci/content/story/1566259.html?ex_cid=OTC-RSS",
+        "source": "ESPNcricinfo Global",
+        "published_at": "2026-12-10T09:01:59Z",
+        "summary": "South Africa have a 9-0 record against Bangladesh, and there's little evidence that the visitors can finally get on the board"
+      },
+      {
+        "title": "Rizwan claims Pakistan police took phone against his will during England tour",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cm8e01j70jw3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport Cricket",
+        "published_at": "2026-12-10T06:14:18Z",
+        "summary": "Pakistan cricketer Muhammad Rizwan claims a senior Pakistan police officer took his phone against his will at a London hotel after the Lord's Test against England in August."
+      },
+      {
+        "title": "KL Rahul to replace Axar Patel as Delhi Capitals captain",
+        "url": "https://www.cricinfo.com/ci/content/story/1566278.html?ex_cid=OTC-RSS",
+        "source": "ESPNcricinfo India",
+        "published_at": "2026-12-10T02:58:58Z",
+        "summary": "It is understood that Axar Patel wanted to be relieved of captaincy duties to focus on his cricket"
+      },
+      {
+        "title": "South Africa chase 209 to beat Bangladesh in first T20 - scorecard",
+        "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237005?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport Cricket",
+        "published_at": "2026-12-10T00:00:00Z",
+        "summary": "Latest scorecard as South Africa face Bangladesh in the first T20 international in Kimberley."
+      },
+      {
+        "title": "Sussex appoint Haines as new red-ball captain",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/c60qj2x8d5y4o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport Cricket",
+        "published_at": "2026-12-09T17:24:40Z",
+        "summary": "Sussex appoint opening bat Tom Haines as their new captain for County Championship matches next season."
+      },
+      {
+        "title": "Bowlers shine but familiar errors hurt England in warm-up",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cvze72kld87go?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport Cricket",
+        "published_at": "2026-12-09T15:43:00Z",
+        "summary": "England dismiss a Cricket South Africa XI for 52 but familiar batting errors prevent further time in the middle on day one of their warm-up in Durban."
+      },
+      {
+        "title": "When is the next Ashes series?",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cql4dv4yxg9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport Cricket",
+        "published_at": "2026-12-09T14:14:15Z",
+        "summary": "Our Ask Me Anything team explore when the next Ashes series will be and what venues have been selected."
+      },
+      {
+        "title": "Derbyshire sign South Africa batsman Esterhuizen",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cqy4j211k0zeo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport Cricket",
+        "published_at": "2026-12-09T10:54:57Z",
+        "summary": "Derbyshire sign South Africa batsman Connor Esterhuizen on a deal covering most of the 2027 season."
+      },
+      {
+        "title": "South Africa field six debutants, ask India to bowl in Gqeberha",
+        "url": "https://www.cricinfo.com/ci/content/story/1566203.html?ex_cid=OTC-RSS",
+        "source": "ESPNcricinfo India",
+        "published_at": "2026-12-09T09:34:41Z",
+        "summary": "India left Pratika Rawal out, and named both Yastika Bhatia and Richa Ghosh in the playing XI, with the former listed as wicketkeeper"
+      },
+      {
+        "title": "Mandhana: Playing the longer format helps getting a lot of things right",
+        "url": "https://www.cricinfo.com/ci/content/story/1566068.html?ex_cid=OTC-RSS",
+        "source": "ESPNcricinfo India",
+        "published_at": "2026-12-09T04:57:22Z",
+        "summary": "Smriti Mandhana backs India's \"experienced side\" ahead of the one-off Test against South Africa which begins on Wednesday"
+      },
+      {
+        "title": "'I can only control what I can control' - Jaiswal stresses 'patience' amid white-ball uncertainty",
+        "url": "https://www.cricinfo.com/ci/content/story/1566087.html?ex_cid=OTC-RSS",
+        "source": "ESPNcricinfo India",
+        "published_at": "2026-12-08T15:53:41Z",
+        "summary": "\"I need to keep in my mind whenever I go out that I will enjoy and fight, and find my way to come out.\""
+      }
+    ],
+    "kids": [
+      {
+        "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+        "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
+        "source": "NASA Learning Resources",
+        "published_at": "2026-12-09T23:16:19Z",
+        "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school f…"
+      },
+      {
+        "title": "Extra Time and Frequent Breaks for Students with ADHD? More Research Casts Doubt on Effectiveness of Accommodations",
+        "url": "https://ww2.kqed.org/mindshift/2026/12/07/extra-time-and-frequent-breaks-for-students-with-adhd-more-research-casts-doubt-on-effectiveness-of-accommodations/",
+        "source": "KQED MindShift",
+        "published_at": "2026-12-07T11:00:00Z",
+        "summary": "Researchers argue for more intensive behavioral approaches that are harder for schools to enact."
+      },
+      {
+        "title": "Elf Science Experiments and Investigations",
+        "url": "https://www.science-sparks.com/elf-on-the-shelf-science-investigations/?utm_source=rss&utm_medium=rss&utm_campaign=elf-on-the-shelf-science-investigations",
+        "source": "Science Sparks",
+        "published_at": "2026-12-03T07:01:00Z",
+        "summary": "Sometimes, instead of being cheeky, our Christmas elf leaves the kids a fun science investigation to try. The elf brings everything the children need for the experiment, along with printed instructions to make it as simple as possible. If your elf needs inspiration, here are 7 e…"
+      },
+      {
+        "title": "New Hires Need Critical-thinking Skills More Than AI Tricks, Companies Say",
+        "url": "https://ww2.kqed.org/mindshift/2026/12/02/new-hires-need-critical-thinking-skills-more-than-ai-tricks-companies-say/",
+        "source": "KQED MindShift",
+        "published_at": "2026-12-02T14:31:51Z",
+        "summary": "With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up."
+      },
+      {
+        "title": "What Came First? The Christmas Edit",
+        "url": "https://www.science-sparks.com/what-came-first-the-christmas-edit/?utm_source=rss&utm_medium=rss&utm_campaign=what-came-first-the-christmas-edit",
+        "source": "Science Sparks",
+        "published_at": "2026-11-27T15:48:39Z",
+        "summary": "Christmas dinner tables and cosy winter evenings are perfect for playful debates and games. What came first? is one of the best science conversation starters around. From festive treats and winter wildlife to holiday traditions and space, these surprising timeline head-scratcher…"
+      },
+      {
+        "title": "0.0087 of a Standard Deviation? That’s the Academic Gain From School Cellphone Bans, Studies Show",
+        "url": "https://ww2.kqed.org/mindshift/2026/11/23/0-0087-of-a-standard-deviation-thats-the-academic-gain-from-school-cellphone-bans-studies-show/",
+        "source": "KQED MindShift",
+        "published_at": "2026-11-23T16:54:59Z",
+        "summary": "Education researchers spar over what these small numbers mean."
+      },
+      {
+        "title": "8 Easy Santa STEM Challenges for Kids",
+        "url": "https://www.science-sparks.com/santa-stem-challenges/?utm_source=rss&utm_medium=rss&utm_campaign=santa-stem-challenges",
+        "source": "Science Sparks",
+        "published_at": "2026-11-22T01:17:00Z",
+        "summary": "My Santa STEM Challenges might be my favourite Christmas science activities so far. Help Santa find the North Star, save a pile of presents from crashing to the ground, make a tree and build a raft for the reindeer with these exciting Christmas STEM Activities. Materials to have…"
+      },
+      {
+        "title": "Invitation to Build: Tinkering Trees",
+        "url": "https://leftbraincraftbrain.com/invitation-build-tinkering-trees/",
+        "source": "Left Brain Craft Brain",
+        "published_at": "2026-11-04T20:25:00Z",
+        "summary": "This week’s invitation to build was inspired by two things: the Christmas tree we just decorated and […] The post Invitation to Build: Tinkering Trees appeared first on Left Brain Craft Brain ."
+      },
+      {
+        "title": "Christmas Tree Color by Coding Christmas Coloring Page",
+        "url": "https://leftbraincraftbrain.com/christmas-coloring-pages-color-by-coding/",
+        "source": "Left Brain Craft Brain",
+        "published_at": "2026-11-03T22:22:46Z",
+        "summary": "Christmas is coming! Christmas is coming! But there’s still a few more weeks of school… Time […] The post Christmas Tree Color by Coding Christmas Coloring Page appeared first on Left Brain Craft Brain ."
+      },
+      {
+        "title": "Christmas Tree STEM Activities",
+        "url": "https://leftbraincraftbrain.com/christmas-tree-stem-activities/",
+        "source": "Left Brain Craft Brain",
+        "published_at": "2026-11-03T20:27:00Z",
+        "summary": "The other day I realized I had been on a bit of a Christmas tree binge. […] The post Christmas Tree STEM Activities appeared first on Left Brain Craft Brain ."
+      },
+      {
+        "title": "Ephemera Art: How to Make Stencil Art on Old Book Pages",
+        "url": "https://tinkerlab.com/ephemera-art-book-page-stencil/?utm_source=rss&utm_medium=rss&utm_campaign=ephemera-art-book-page-stencil",
+        "source": "TinkerLab",
+        "published_at": "2026-06-25T05:24:49Z",
+        "summary": "If you enjoy saving and collecting interesting old papers, buy vintage books at thrift stores just for the pages, or have a soft spot for anything analog and hand-made, this ephemera art project is for you. This project takes a single page from an old book (a dictionary, a phone…"
+      },
+      {
+        "title": "What to Say Instead of Follow-Along Art Instructions",
+        "url": "https://tinkerlab.com/what-to-say-instead-of-follow-along-art-instructions/?utm_source=rss&utm_medium=rss&utm_campaign=what-to-say-instead-of-follow-along-art-instructions",
+        "source": "TinkerLab",
+        "published_at": "2025-11-22T07:04:52Z",
+        "summary": "You’ve heard that kids need follow-along instructions to make art. Let’s say you’re drawing a rainbow. First, red at the top. Then add orange. Now yellow… This format feels helpful. It’s structured. Safe. But here’s what actually happens: Kids learn to follow, not create. They w…"
+      },
+      {
+        "title": "How to Start Art Journaling: Beginner’s Guide + Free Download",
+        "url": "https://tinkerlab.com/art-journaling-101-ideas-prompts-get-started/?utm_source=rss&utm_medium=rss&utm_campaign=art-journaling-101-ideas-prompts-get-started",
+        "source": "TinkerLab",
+        "published_at": "2025-07-23T03:07:00Z",
+        "summary": "Ready to start art journaling, but don’t know where to begin? This complete guide covers everything: choosing the right journal, essential supplies, step-by-step techniques, and creative prompts. Plus, download our free starter kit with a supplies list and prompt cards to begin…"
+      }
+    ]
+  }
+}
