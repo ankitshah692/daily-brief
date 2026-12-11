@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T12:35:00Z",
+  "read_minutes": 4,
+  "top3": [
+    {
+      "text": "Anthropic pushes its next frontier model's training to January and raises two risk ratings.",
+      "section": "ai"
+    },
+    {
+      "text": "Android 17 brings post-quantum signing; Chrome drops P-256 CA trust on Mar 15, 2027.",
+      "section": "ai"
+    },
+    {
+      "text": "Market slipped: the S&P 500 ETF fell to about 704, further below its 50-day average; our scan found no full setups.",
+      "section": "markets"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "Anthropic raises two risk ratings and delays its next big model",
+          "what": "Its Risk Report now rates misalignment risk 'low' (was 'very low') and automated AI research risk 'uncertain' (was 'low'); pretraining of the next frontier model moves to January, and a 14-day wait before internal capability work is being tested.",
+          "tag": "Research",
+          "sources": [
+            {
+              "name": "Anthropic, Dec 10",
+              "url": "https://www.anthropic.com/news/risk-report-updates"
+            }
+          ],
+          "via": "gemini",
+          "use": "Don't plan Q1 work around a new frontier Claude model; better harnesses and skills are the near-term gains."
+        },
+        {
+          "headline": "Android goes post-quantum, starting at boot",
+          "what": "Android 17 adds NIST ML-DSA signatures to Verified Boot, Keystore and Play App Signing; Pixel 11 ships with post-quantum secure boot. Chrome stops trusting ECDSA P-256 CA keys on Mar 15, 2027.",
+          "tag": "Tool",
+          "sources": [
+            {
+              "name": "Google, Dec 10",
+              "url": "https://blog.google/security/post-quantum-security-on-android/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Check your apps and API clients for pinned certificates and old key types before March.",
+          "diagram": "flowchart LR\n  Boot[\"Verified Boot (ML-DSA)\"] --> Keys[\"Keystore PQC keys\"]\n  Keys --> Sign[\"Play App Signing (hybrid)\"]\n  Sign --> App[\"Your app\"]\n  App -.->|avoid cert pinning| TLS[\"Hybrid TLS to your APIs\"]"
+        },
+        {
+          "headline": "ChatGPT drops Advanced and Standard Voice today",
+          "what": "From Dec 11, ChatGPT voice defaults to GPT-Live, the full-duplex mode that handles interruptions.",
+          "tag": "Feature",
+          "sources": [
+            {
+              "name": "OpenAI Help Center",
+              "url": "https://help.openai.com/en/articles/20001638"
+            },
+            {
+              "name": "Android Authority",
+              "url": "https://androidauthority.com/openai-retiring-chatgpt-advanced-standard-voice-3733978"
+            }
+          ],
+          "via": "gemini",
+          "use": "A good reference for how voice agents should handle being interrupted mid-answer."
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Stocks to watch",
+      "items": [
+        {
+          "headline": "Market: sideways (neutral)",
+          "what": "S&P 500 ETF at 704, below its 50-day (750) and below its 200-day (733). Our scan found 0 full setups in 902 stocks. Watch list only, not buy advice.",
+          "tag": "Regime",
+          "sources": [
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  U[\"902 stocks\"] --> T[\"121 in uptrend\"]\n  T --> B[\"0 with a tight base\"]\n  B --> P[\"0 full setups\"]"
+        },
+        {
+          "headline": "PAYC — 1.5% below its pivot (256.73)",
+          "what": "Strength rank 96/99, 5-week base (15.4% → 8.8%). Missed one check: last pullback not quite tight enough yet.",
+          "tag": "Near miss",
+          "sources": [
+            {
+              "name": "PAYC quote",
+              "url": "https://finance.yahoo.com/quote/PAYC"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "TRGP — 2.4% above its pivot (300.39)",
+          "what": "Strength rank 93/99, 6-week base (17.5% → 9.1%). Missed one check: last pullback not quite tight enough yet.",
+          "tag": "Near miss",
+          "sources": [
+            {
+              "name": "TRGP quote",
+              "url": "https://finance.yahoo.com/quote/TRGP"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "LIVN — 2.9% below its pivot (100.36)",
+          "what": "Strength rank 95/99, 5-week base (10.8% → 5.5% → 4.1%). Missed one check: had a sharp shakeout, needs to settle.",
+          "tag": "Near miss",
+          "sources": [
+            {
+              "name": "LIVN quote",
+              "url": "https://finance.yahoo.com/quote/LIVN"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "BIIB — 3% off its high",
+          "what": "Strength rank 97/99, up 19% in a month, 20% above its 50-day average. No base yet; watch for a tight pullback. (Health Care)",
+          "tag": "Leader",
+          "sources": [
+            {
+              "name": "BIIB quote",
+              "url": "https://finance.yahoo.com/quote/BIIB"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "CBOE — 5% off its high",
+          "what": "Strength rank 96/99, up 3% in a month, 11% above its 50-day average. No base yet; watch for a tight pullback. (Financials)",
+          "tag": "Leader",
+          "sources": [
+            {
+              "name": "CBOE quote",
+              "url": "https://finance.yahoo.com/quote/CBOE"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "Skill of the day: move teams past the blank chat box",
+          "what": "The Enterprise AI Operating Model Playbook argues near-universal chatbot use gives little productivity until teams get shared harnesses, reusable skills and set workflows.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Fintech Brain Food",
+              "url": "https://www.fintechbrainfood.com/p/enterprise-ai-playbook"
+            }
+          ],
+          "via": "gemini",
+          "diagram": "flowchart LR\n  L0[\"L0: no AI\"] --> L1[\"L1: blank chat box\"]\n  L1 --> L2[\"L2: shared skills + harness\"]\n  L2 --> L3[\"L3: agents in workflows\"]"
+        },
+        {
+          "headline": "Try this week: map three teams on that ladder",
+          "what": "In 45 minutes, place three Dev/PM/QE teams on the ladder, find each one's most painful manual hand-off, and propose one shared harness template to move them up a level.",
+          "tag": "Try",
+          "sources": [
+            {
+              "name": "Fintech Brain Food",
+              "url": "https://www.fintechbrainfood.com/p/enterprise-ai-playbook"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: government",
+      "items": [
+        {
+          "headline": "India and UK hold 14th Economic and Financial Dialogue",
+          "what": "Sitharaman and the UK Chancellor covered infrastructure finance, critical minerals, fintech, AI and digital finance; joint statement issued.",
+          "tag": "Policy",
+          "sources": [
+            {
+              "name": "PIB, Dec 10",
+              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347914"
+            }
+          ],
+          "via": "official"
+        },
+        {
+          "headline": "India–Israel FTA: third round of talks done",
+          "what": "Held in Jerusalem Dec 6–9; next round date to be fixed.",
+          "tag": "Policy",
+          "sources": [
+            {
+              "name": "PIB, Dec 11",
+              "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348402"
+            }
+          ],
+          "via": "official"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "Next: India vs Sri Lanka, 1st ODI, Sun Dec 13",
+          "what": "Visakhapatnam, 2:00 PM IST, which is 2:30 AM Central Saturday night.",
+          "tag": "Fixture",
+          "sources": [
+            {
+              "name": "BCCI",
+              "url": "https://www.bcci.tv/matches/a9cecd28-bc41-41bb-a0a8-e1b145cb8926/india-vs-sri-lanka"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "String-pulley rocket + countdown in Spanish (25 min)",
+          "what": "Tape a paper rocket to a straw on a string stretched across the room and pull it up; count down diez to uno and shout ¡despegue!",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "PBS KIDS for Parents: space",
+              "url": "https://www.pbs.org/parents/space"
+            }
+          ],
+          "via": "gemini",
+          "use": "Simple pulley science plus Spanish numbers 10 to 1.",
+          "extra": {
+            "materials": [
+              "Paper",
+              "String",
+              "Drinking straw",
+              "Tape"
+            ],
+            "minutes": 25,
+            "learns": "How a pulley lifts things, counting down in Spanish"
+          }
+        },
+        {
+          "headline": "Free Spanish space videos and games",
+          "what": "NASA Space Place's Spanish 'Ciencia para niños' playlist and Austin PBS Kids' Spanish games for short listening practice.",
+          "tag": "Resource",
+          "sources": [
+            {
+              "name": "NASA Space Place YouTube",
+              "url": "https://www.youtube.com/c/NASASpacePlace/playlists"
+            },
+            {
+              "name": "Austin PBS Kids",
+              "url": "https://kids.klrubeta.org/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "title": "Golden nuggets",
+      "items": [
+        {
+          "headline": "Aston Martin names Jonathan Wheatley team principal",
+          "what": "Starts Jan 1, 2027 after a 10th-place season; Newey stays as Managing Technical Partner with Cardile reporting to him.",
+          "tag": "F1",
+          "sources": [
+            {
+              "name": "Formula 1, Dec 10",
+              "url": "https://www.formula1.com/en/latest/article/aston-martin-announce-wheatley-as-new-team-principal-in-managerial-reshuffle.6H2o0obz0nexXWW5aSGsZV"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Roman telescope catches two galaxies colliding",
+          "what": "Today's NASA picture: giant Fornax A (NGC 1316) merging with NGC 1317, 60 million light-years away.",
+          "tag": "Cosmology",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 11",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    }
+  ]
+}
