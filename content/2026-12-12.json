@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T12:35:00Z",
+  "read_minutes": 4,
+  "top3": [
+    {
+      "text": "OpenAI's GPT-6.3 Astra adds native audio/video understanding and multi-hour tasks.",
+      "section": "ai"
+    },
+    {
+      "text": "NVIDIA found 1 in 17 test-passing AI-written kernels had memory bugs.",
+      "section": "ai"
+    },
+    {
+      "text": "India v Sri Lanka 1st ODI is tonight at 2:30 AM Central; Geminids peak Sunday night.",
+      "section": "cricket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "OpenAI ships GPT-6.3 Astra, its new flagship",
+          "what": "Better coding and visual design, native audio and video understanding, and a persistent mode for multi-hour tasks; in ChatGPT, Codex and the API (gpt-6.3-astra) at GPT-6.2 Astra prices.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Worth one head-to-head against Claude on a long UI task where the model has to look at its own output."
+        },
+        {
+          "headline": "Custom GPTs are retired in ChatGPT",
+          "what": "They left the sidebar on Dec 11; Enterprise admins who deferred have until Feb 28, 2027 to migrate to plugins.",
+          "tag": "Feature",
+          "sources": [
+            {
+              "name": "OpenAI Help Center",
+              "url": "https://help.openai.com/en/articles/20001519"
+            },
+            {
+              "name": "TechRepublic",
+              "url": "https://www.techrepublic.com/article/news-chatgpt-custom-gpt-retirement-migration/"
+            }
+          ],
+          "via": "gemini",
+          "use": "If any team still leans on a Custom GPT, move it to a versioned skill or MCP tool."
+        },
+        {
+          "headline": "NVIDIA: 1 in 17 AI-written GPU kernels that pass tests are unsafe",
+          "what": "170 of 2,876 benchmark-passing CUDA kernels had memory or thread-safety bugs, including some a production optimizer picked as best.",
+          "tag": "Research",
+          "sources": [
+            {
+              "name": "Help Net Security, Dec 10",
+              "url": "https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Green tests are not enough for AI-written code; add sanitizers and nasty edge cases to the QE gate.",
+          "diagram": "flowchart LR\n  Gen[\"AI writes code\"] --> Tests[\"Unit tests pass\"]\n  Tests --> San[\"Sanitizers + static analysis\"]\n  San -->|5.9% caught| Fix[\"Back to the agent\"]\n  San -->|clean| Merge[\"Merge\"]"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Stocks to watch",
+      "items": [
+        {
+          "headline": "Market: sideways (neutral)",
+          "what": "S&P 500 ETF at 705, below its 50-day (749) and below its 200-day (733). Our scan found 0 full setups in 902 stocks. Watch list only, not buy advice.",
+          "tag": "Regime",
+          "sources": [
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  U[\"902 stocks\"] --> T[\"113 in uptrend\"]\n  T --> B[\"1 with a tight base\"]\n  B --> P[\"0 full setups\"]"
+        },
+        {
+          "headline": "LIVN — 1.7% below its pivot (100.36)",
+          "what": "Strength rank 95/99, 5-week base (10.8% → 5.5% → 4.1%). Missed one check: had a sharp shakeout, needs to settle.",
+          "tag": "Near miss",
+          "sources": [
+            {
+              "name": "LIVN quote",
+              "url": "https://finance.yahoo.com/quote/LIVN"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "CHH — 1.8% below its pivot (127.45)",
+          "what": "Strength rank 95/99, 3-week base (6.8% → 4.8%). Missed one check: had a sharp shakeout, needs to settle.",
+          "tag": "Near miss",
+          "sources": [
+            {
+              "name": "CHH quote",
+              "url": "https://finance.yahoo.com/quote/CHH"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "HLT — 2.5% below its pivot (374.62)",
+          "what": "Strength rank 87/99, 5-week base (7.1% → 2.6%). Missed one check: had a sharp shakeout, needs to settle.",
+          "tag": "Near miss",
+          "sources": [
+            {
+              "name": "HLT quote",
+              "url": "https://finance.yahoo.com/quote/HLT"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "HAE — 3.0% below its pivot (129.36)",
+          "what": "Strength rank 94/99, 5-week base (11.6% → 7.0% → 5.4%). Missed one check: had a sharp shakeout, needs to settle.",
+          "tag": "Near miss",
+          "sources": [
+            {
+              "name": "HAE quote",
+              "url": "https://finance.yahoo.com/quote/HAE"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "PSA — 3.2% below its pivot (341.61)",
+          "what": "Strength rank 81/99, 5-week base (6.1% → 3.8% → 3.4%). Missed one check: had a sharp shakeout, needs to settle.",
+          "tag": "Near miss",
+          "sources": [
+            {
+              "name": "PSA quote",
+              "url": "https://finance.yahoo.com/quote/PSA"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "Skill of the day: 'walk me through the last time you did X'",
+          "what": "In weeks 1–2, skip the pitch: have an operator replay one real recent task and mine every frustration; that's where LLM failure modes show up.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Perspective AI",
+              "url": "https://getperspective.ai/blog/how-forward-deployed-engineers-run-customer-discovery-2026"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Example: Anthropic's 66 interviews on why AI rollouts stall",
+          "what": "Across 58 enterprise customers: top-down automation breeds resistance, bottom-up tool drops stay small; the winners reorganise roles and workflows around AI.",
+          "tag": "Example",
+          "sources": [
+            {
+              "name": "Anthropic, Nov 23",
+              "url": "https://www.anthropic.com/research/working-with-ai"
+            }
+          ],
+          "via": "gemini",
+          "diagram": "flowchart TB\n  TD[\"Top-down automation\"] -->|expert resistance| Stall1[\"Fragile systems\"]\n  BU[\"Bottom-up tool drop\"] -->|single-task wins| Stall2[\"Uneven adoption\"]\n  RO[\"Redesign roles around AI\"] --> Win[\"Org-wide value\"]"
+        },
+        {
+          "headline": "Try this week: one 30-minute walkthrough",
+          "what": "Watch a PM or QE lead run one real recurring workflow end to end, note every copy-paste step, and pick the top candidate for a shared tool.",
+          "tag": "Try",
+          "sources": [
+            {
+              "name": "Perspective AI",
+              "url": "https://getperspective.ai/blog/how-forward-deployed-engineers-run-customer-discovery-2026"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "India Women's only Test in Gqeberha goes to the last day",
+          "what": "India made 457 (lead 181); South Africa were 249/4 at lunch on day 4, 68 ahead.",
+          "tag": "Match",
+          "sources": [
+            {
+              "name": "SuperSport, Dec 12",
+              "url": "https://supersport.com/cricket/news/48c51d7a-6ec0-446b-93ad-50f6b8ca6a94/day-4-luus-holding-south-africa-s-innings-together-at-st-george-s-park"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Tonight: India vs Sri Lanka, 1st ODI",
+          "what": "Visakhapatnam, 2:00 PM IST Sunday, which is 2:30 AM Central tonight.",
+          "tag": "Fixture",
+          "sources": [
+            {
+              "name": "BCCI",
+              "url": "https://www.bcci.tv/matches/a9cecd28-bc41-41bb-a0a8-e1b145cb8926/india-vs-sri-lanka"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Meteor crater lab before the Geminids (30 min)",
+          "what": "Fill a baking tray with flour, dust cocoa on top, and drop marbles from different heights to make craters. Words: asteroide, meteoro, estrella fugaz.",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "NASA APOD: Phaethon's Brood",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Then go out Sunday night to spot real shooting stars.",
+          "extra": {
+            "materials": [
+              "Baking tray",
+              "Flour",
+              "Cocoa powder",
+              "Marbles"
+            ],
+            "minutes": 30,
+            "learns": "How impacts make craters, what meteors are, 3 Spanish words"
+          }
+        },
+        {
+          "headline": "Geminid meteor shower peaks Sunday night",
+          "what": "The Dec 13–14 peak comes from rocky asteroid 3200 Phaethon. Find a dark spot after about 9 PM; no telescope needed.",
+          "tag": "Program",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 12",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "title": "Golden nuggets",
+      "items": [
+        {
+          "headline": "McLaren's Abu Dhabi appeal rejected",
+          "what": "Stewards said the new footage didn't meet the bar to reopen Norris's penalty, so McLaren stay 4th in the Constructors'.",
+          "tag": "F1",
+          "sources": [
+            {
+              "name": "Formula 1, Dec 12",
+              "url": "https://www.formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    }
+  ]
+}
