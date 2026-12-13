@@ -22,17 +22,57 @@ sections:
     cadence: daily
     max_items: 3
     tags:
+      - In the field
       - Skill
-      - Case study
       - Try this week
     focus: >
-      Forward Deployed Engineering and production AI implementation practice:
-      1 concrete skill of the day, 1 real-world case study / job pattern / engineering talk,
-      and 1 actionable "try this week" exercise. Keep career/field practice distinct from
-      general model news.
+      Forward Deployed Engineering and production AI implementation practice, run as a
+      weekly theme (Mon-Fri build on one topic: discovery, prototype, evals, deploy, adoption).
+      1 "In the field" item: a dated, real FDE event (new FDE roles/programs/hiring at AI labs
+      and enterprises, or a customer deployment written up by the company itself).
+      1 skill of the day on the week's theme. "Try this week" on Monday (recap on Friday).
+      Every item ends with "Use at work:" one line for a leader spreading AI across teams.
+      Skill and Try must not cite the same source.
     sources_hint: >
-      Pragmatic Engineer, engineering blogs (Palantir, OpenAI, Anthropic, Scale),
-      field engineering talks, Will Larson, Eugene Yan, Hamel Husain.
+      Primary sources only: engineering blogs and docs (Palantir, OpenAI, Anthropic, Scale,
+      Salesforce, Databricks), official job/program pages, conference talks, Pragmatic Engineer,
+      Hamel Husain, Eugene Yan. No vendor content marketing or SEO blogs.
+
+  - id: markets
+    title: "Stocks to watch"
+    cadence: daily
+    max_items: 7
+    tags:
+      - Regime
+      - Calendar
+      - Setup
+      - Near miss
+      - Leader
+      - Recap
+    focus: >
+      Built by Claude from the public VCP scan (scripts outside this repo): market regime from
+      the numbers, last session's index moves with one sourced "why", upcoming data/earnings,
+      and up to 5 names with a plain trigger. Weekends show a week-in-review instead.
+      Watch list only, not advice.
+
+  - id: us
+    title: "US & Austin"
+    cadence: daily
+    max_items: 5
+    tags:
+      - US politics
+      - Immigration
+      - Local
+      - Weather
+    focus: >
+      Up to 3 US politics items, facts only and non-partisan, prioritising immigration
+      (H-1B, green cards, USCIS), taxes and market-moving policy. Up to 3 Pflugerville /
+      Austin / Travis + Williamson County items: city council, roads (I-35, SH-130, SH-45),
+      Pflugerville ISD and local schools, severe weather, notable weekend events.
+    sources_hint: >
+      AP, Reuters, congress.gov, whitehouse.gov, uscis.gov, Federal Register; Community Impact
+      (Pflugerville-Hutto), KXAN, KUT, Austin American-Statesman, pflugervilletx.gov,
+      austintexas.gov, National Weather Service Austin/San Antonio.
 
   - id: india
     title: "India: government"

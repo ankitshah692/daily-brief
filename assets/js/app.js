@@ -28,6 +28,8 @@ const SECTION_ACCENT_LIGHT = {
   kiaan: '#AE3EC9',
   kids: '#AE3EC9',
   property: '#A0522D',
+  markets: '#087F5B',
+  us: '#C92A2A',
 };
 
 const SECTION_ACCENT_DARK = {
@@ -38,6 +40,8 @@ const SECTION_ACCENT_DARK = {
   kiaan: '#DA8EEF',
   kids: '#DA8EEF',
   property: '#DF946E',
+  markets: '#38D9A9',
+  us: '#FF8787',
 };
 
 const SECTION_SHORT_LABELS = {
@@ -48,6 +52,8 @@ const SECTION_SHORT_LABELS = {
   kiaan: 'Kiaan',
   kids: 'Kids',
   property: 'Property',
+  markets: 'Stocks',
+  us: 'US & Austin',
 };
 
 function getTodayDateString() {
@@ -206,6 +212,14 @@ function createSectionIconSvg(sectionId) {
       'M3 10.5L12 3l9 7.5',
       'M5 9.5V21h14V9.5',
       'M9 21v-6h6v6',
+    ],
+    markets: [
+      'M3 17l6-6 4 4 8-8',
+      'M14 7h7v7',
+    ],
+    us: [
+      'M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z',
+      'M12 7.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Z',
     ],
     default: [
       'M6 4h12v16l-6-4-6 4Z',
