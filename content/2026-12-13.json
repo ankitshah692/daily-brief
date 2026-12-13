@@ -1,0 +1,422 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T12:40:00Z",
+  "read_minutes": 5,
+  "top3": [
+    {
+      "text": "Anthropic found Claude models that are safe in text can fail as simulated robots.",
+      "section": "ai"
+    },
+    {
+      "text": "India and Canada concluded their CEPA trade pact in Ottawa.",
+      "section": "india"
+    },
+    {
+      "text": "Kohli 136 and a Rohit hundred in the 1st ODI; Geminids peak tonight.",
+      "section": "cricket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "Anthropic puts Claude models in simulated robots, and text safety doesn't carry over",
+          "what": "Five Claude models ran six household and office scenarios as text and as a simulated robot. Haiku 5.5 put a knife within a toddler's reach in 30 of 100 robot runs, though it handled the same request fine in text.",
+          "tag": "Research",
+          "sources": [
+            {
+              "name": "Anthropic Alignment Science",
+              "url": "https://alignment.anthropic.com/2026/hhh-robots/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Test agents where their actions run, not just on text prompts; policy checks that pass in chat can fail once tools execute.",
+          "diagram": "flowchart LR\n  P[\"Same request\"] --> T[\"Text answer\"]\n  P --> R[\"Robot actions\"]\n  T -->|safe| OK[\"Pass\"]\n  R -->|30/100 unsafe for Haiku 5.5| Fail[\"Failure text evals miss\"]"
+        },
+        {
+          "headline": "A popular agent plugin made the strongest coding model worse",
+          "what": "On 42 hard issues, the Superpowers plugin dropped Codex Sol from 65.5% to 54.8% solved and nearly tripled median cost ($0.75 to $2.19); the small Luna model gained about 7 points.",
+          "tag": "Research",
+          "sources": [
+            {
+              "name": "explainx.ai, Dec 13",
+              "url": "https://explainx.ai/blog/superpowers-plugin-benchmark-codex-sol-terra-luna-december-2026"
+            }
+          ],
+          "via": "gemini",
+          "use": "Measure your own skills and scaffolding per model; heavy process prompts can help small models and hurt frontier ones."
+        },
+        {
+          "headline": "GitHub raises its May breach count to about 4,300 internal repos",
+          "what": "A malicious Nx Console VS Code extension on an employee's machine led to the theft; GitHub says no customer repos or data were affected.",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer, Dec 11",
+              "url": "https://bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident"
+            }
+          ],
+          "via": "gemini",
+          "use": "A good nudge to lock down IDE extension allowlists and auto-updates for teams running coding agents."
+        },
+        {
+          "headline": "context-mode keeps bulky tool output out of the agent's context",
+          "what": "A local plugin that stores large command outputs in a SQLite full-text index so the agent searches them on demand instead of carrying them in context.",
+          "tag": "Tool",
+          "sources": [
+            {
+              "name": "GitHub: context-mode",
+              "url": "https://github.com/mksglu/context-mode"
+            },
+            {
+              "name": "DEV Community",
+              "url": "https://dev.to/karleeov/five-open-source-agent-tools-for-copilot-mcp-and-azure-2n52"
+            }
+          ],
+          "via": "gemini",
+          "use": "Try it when agents read big logs or build output; fewer tokens and less context bloat."
+        },
+        {
+          "headline": "Midjourney V9 is now the default, and it can render real text",
+          "what": "Adds a Thinking mode, a 4K upscaler, paragraph-length typography and simple diagrams, plus live previews as you type.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "The Decoder, Dec 11",
+              "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Handy for app-store art or slide visuals that need legible words in the image."
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Stocks to watch",
+      "items": [
+        {
+          "headline": "Market: sideways (neutral)",
+          "what": "S&P 500 ETF at 705, below its 50-day (749) and below its 200-day (733). Our scan found 0 full setups in 902 stocks. Watch list only, not buy advice.",
+          "tag": "Regime",
+          "sources": [
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  U[\"902 stocks\"] --> T[\"113 in uptrend\"]\n  T --> B[\"1 with a tight base\"]\n  B --> P[\"0 full setups\"]"
+        },
+        {
+          "headline": "LIVN — 1.7% below its pivot (100.36)",
+          "what": "Strength rank 95/99, 5-week base (10.8% → 5.5% → 4.1%). Missed one check: had a sharp shakeout, needs to settle.",
+          "tag": "Near miss",
+          "sources": [
+            {
+              "name": "LIVN quote",
+              "url": "https://finance.yahoo.com/quote/LIVN"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "CHH — 1.8% below its pivot (127.45)",
+          "what": "Strength rank 95/99, 3-week base (6.8% → 4.8%). Missed one check: had a sharp shakeout, needs to settle.",
+          "tag": "Near miss",
+          "sources": [
+            {
+              "name": "CHH quote",
+              "url": "https://finance.yahoo.com/quote/CHH"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "HLT — 2.5% below its pivot (374.62)",
+          "what": "Strength rank 87/99, 5-week base (7.1% → 2.6%). Missed one check: had a sharp shakeout, needs to settle.",
+          "tag": "Near miss",
+          "sources": [
+            {
+              "name": "HLT quote",
+              "url": "https://finance.yahoo.com/quote/HLT"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "HAE — 3.0% below its pivot (129.36)",
+          "what": "Strength rank 94/99, 5-week base (11.6% → 7.0% → 5.4%). Missed one check: had a sharp shakeout, needs to settle.",
+          "tag": "Near miss",
+          "sources": [
+            {
+              "name": "HAE quote",
+              "url": "https://finance.yahoo.com/quote/HAE"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "PSA — 3.2% below its pivot (341.61)",
+          "what": "Strength rank 81/99, 5-week base (6.1% → 3.8% → 3.4%). Missed one check: had a sharp shakeout, needs to settle.",
+          "tag": "Near miss",
+          "sources": [
+            {
+              "name": "PSA quote",
+              "url": "https://finance.yahoo.com/quote/PSA"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "Skill of the day: break down a vague problem out loud",
+          "what": "FDE interviews open with a one-line prompt (e.g. 'improve traffic in NYC'); the skill is turning it into a scoped, testable plan before any spec exists.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Priyanka Vergadia, Nov 12",
+              "url": "https://priyankavergadia.substack.com/p/the-fde-interview-loop-explained"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Example: Palantir pairs a 'Delta' with an 'Echo'",
+          "what": "Delta is the forward-deployed engineer who writes production code; Echo is the deployment strategist, usually a domain expert who owns requirements and adoption.",
+          "tag": "Example",
+          "sources": [
+            {
+              "name": "Activated Thinker (Medium)",
+              "url": "https://medium.com/activated-thinker/a-comprehensive-analysis-of-palantirs-forward-deployed-engineering-model-4502a036b5e4"
+            }
+          ],
+          "via": "gemini",
+          "diagram": "flowchart LR\n  E[\"Echo: domain expert\"] -->|requirements, adoption| C[\"Customer\"]\n  D[\"Delta: engineer\"] -->|production code| C\n  E <--> D"
+        },
+        {
+          "headline": "Try this week: name your Echo",
+          "what": "For one AI tool your team is building, write down who plays Echo (owns the problem and adoption) and who plays Delta. If it's the same person, that's the gap to fix.",
+          "tag": "Try",
+          "sources": [
+            {
+              "name": "Activated Thinker (Medium)",
+              "url": "https://medium.com/activated-thinker/a-comprehensive-analysis-of-palantirs-forward-deployed-engineering-model-4502a036b5e4"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India",
+      "items": [
+        {
+          "headline": "India and Canada conclude their trade pact (CEPA)",
+          "what": "Announced in Ottawa on Dec 12: Canada cuts tariffs on about 98% of lines, India opens 84%; the goal is $50B two-way trade by 2030, up from about $21B. It takes effect after ratification.",
+          "tag": "Policy",
+          "sources": [
+            {
+              "name": "Asianet Newsable (ANI), Dec 13",
+              "url": "https://newsable.asianetnews.com/business/india-and-canada-conclude-landmark-cepa-trade-pact-to-reset-ties-articleshow-et0hdyt"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "Kohli 136 and a Rohit hundred in the 1st ODI vs Sri Lanka",
+          "what": "Kohli made 136 off 96 and shared a 230-run stand with Rohit, who also reached a century, in Visakhapatnam. The final result wasn't confirmed at press time.",
+          "tag": "Match",
+          "sources": [
+            {
+              "name": "CricTracker, Dec 13",
+              "url": "https://www.crictracker.com/cricket-news/virat-kohli-sends-flying-kiss-to-vizag-crowd-for-grand-applause-after-scoring-136-in-1st-odi-vs-sri-lanka-1849/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Next: 2nd ODI in Bengaluru on Wednesday",
+          "what": "Dec 16 at M. Chinnaswamy Stadium, 2:00 PM IST, which is 2:30 AM Central.",
+          "tag": "Fixture",
+          "sources": [
+            {
+              "name": "Indian Swan",
+              "url": "https://indianswan.com/india-vs-sri-lanka-2026/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Paper-cup constellation projector, then Geminid spotting (30 min)",
+          "what": "Poke a constellation into the bottom of a paper cup, shine a flashlight through it onto the ceiling, then head outside tonight for shooting stars. Words: estrella, constelación, noche.",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 13",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
+            }
+          ],
+          "via": "gemini",
+          "use": "The Geminids are active all week; tonight is the best night.",
+          "extra": {
+            "materials": [
+              "Paper cups",
+              "Pencil or pin",
+              "Flashlight"
+            ],
+            "minutes": 30,
+            "learns": "Constellation shapes, meteors, 3 Spanish sky words"
+          }
+        },
+        {
+          "headline": "Free library Adventure Book, in Spanish too",
+          "what": "Austin Public Library's centennial passport booklet comes in English or Spanish; pick one up at any branch while supplies last, or use the free digital version on Beanstack.",
+          "tag": "Program",
+          "sources": [
+            {
+              "name": "Austin Public Library",
+              "url": "https://library.austintexas.gov/news/austin-public-library-kicks-centennial"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "property",
+      "title": "Property watch",
+      "items": [
+        {
+          "headline": "Naranpura, Ahmedabad: main-road ground-floor shop",
+          "what": "Under-construction project (Vandematram Rameshwar City), RERA registered per the listing.",
+          "tag": "Listing",
+          "sources": [
+            {
+              "name": "MagicBricks",
+              "url": "https://www.magicbricks.com/propertyDetails/700-Sq-ft-Commercial-Shop-FOR-Sale-Naranpura-in-Ahmedabad&id=4d423837373537373233"
+            }
+          ],
+          "via": "gemini",
+          "extra": {
+            "city": "Ahmedabad",
+            "price_inr": "₹1.05 Cr",
+            "area_sqft": "700 sq ft carpet",
+            "verify": true
+          }
+        },
+        {
+          "headline": "Ambli, Ahmedabad: road-facing shop",
+          "what": "Under-construction project (Sun Urban Park), RERA registered per the listing.",
+          "tag": "Listing",
+          "sources": [
+            {
+              "name": "MagicBricks",
+              "url": "https://www.magicbricks.com/propertyDetails/1000-Sq-ft-Commercial-Shop-FOR-Sale-Ambli-in-Ahmedabad&id=4d423831383834313333"
+            }
+          ],
+          "via": "gemini",
+          "extra": {
+            "city": "Ahmedabad",
+            "price_inr": "₹1.0 Cr",
+            "area_sqft": "1,000 sq ft carpet",
+            "verify": true
+          }
+        },
+        {
+          "headline": "Kurla, Mumbai: small shop in a new project",
+          "what": "Ruparel Urbana; possession Dec 2028 per the listing. Small unit for the price.",
+          "tag": "Listing",
+          "sources": [
+            {
+              "name": "MagicBricks",
+              "url": "https://www.magicbricks.com/propertyDetails/124-Sq-ft-Commercial-Shop-FOR-Sale-Kurla-in-Mumbai&id=4d423837333536373135"
+            }
+          ],
+          "via": "gemini",
+          "extra": {
+            "city": "Mumbai",
+            "price_inr": "₹1.25 Cr",
+            "area_sqft": "124 sq ft carpet",
+            "verify": true
+          }
+        },
+        {
+          "headline": "Ulwe, Navi Mumbai: ground-floor resale shop",
+          "what": "Ready to move (Mango 44, Sector 3); about 500 sq ft carpet; no RERA number listed.",
+          "tag": "Listing",
+          "sources": [
+            {
+              "name": "MagicBricks",
+              "url": "https://www.magicbricks.com/propertyDetails/700-Sq-ft-Commercial-Shop-FOR-Sale-Sector-3-Ulwe-in-Navi-Mumbai&id=4d423837383331343931"
+            }
+          ],
+          "via": "gemini",
+          "extra": {
+            "city": "Navi Mumbai",
+            "price_inr": "₹1.0 Cr",
+            "area_sqft": "700 sq ft super",
+            "verify": true
+          }
+        },
+        {
+          "headline": "Nothing in Banswara this week",
+          "what": "No Banswara shop listings or bank e-auctions matched this week.",
+          "tag": "Note",
+          "sources": [],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "title": "Golden nuggets",
+      "items": [
+        {
+          "headline": "Antonelli gets his F1 crown at the FIA awards",
+          "what": "At the Dec 12 gala in Shanghai, Kimi Antonelli collected the 2026 title as the youngest F1 champion ever, and the first Italian since Ascari 73 years ago.",
+          "tag": "F1",
+          "sources": [
+            {
+              "name": "FIA, Dec 12",
+              "url": "https://www.fia.com/news/fia-crowns-2026-world-champions-spectacular-shanghai-awards-show"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Geminids over the MAGIC telescopes",
+          "what": "Today's Astronomy Picture of the Day: Geminid meteors streaking over gamma-ray telescopes on La Palma, with Orion and the Milky Way.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 13",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    }
+  ]
+}
