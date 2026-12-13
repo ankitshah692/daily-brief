@@ -132,8 +132,12 @@
           "tag": "Calendar",
           "sources": [
             {
-              "name": "FMP economic + earnings calendar",
-              "url": "https://site.financialmodelingprep.com/"
+              "name": "BLS December schedule",
+              "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+            },
+            {
+              "name": "Earnings dates",
+              "url": "https://news.ifyouspent.com/en/news/december-2026-earnings-calendar-what-to-watch"
             }
           ],
           "via": "claude"
