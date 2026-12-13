@@ -68,6 +68,14 @@
   --sec-rule: #A0522D;
   --sec-ink: #9B4C27;
 }
+[data-theme="light"] [data-section="markets"] {
+  --sec-rule: #087F5B;
+  --sec-ink: #087F5B;
+}
+[data-theme="light"] [data-section="us"] {
+  --sec-rule: #C92A2A;
+  --sec-ink: #B02525;
+}
 
 /* Section accents — dark mode */
 [data-theme="dark"] [data-section="ai"] {
@@ -94,6 +102,14 @@
 [data-theme="dark"] [data-section="property"] {
   --sec-rule: #DF946E;
   --sec-ink: #DF946E;
+}
+[data-theme="dark"] [data-section="markets"] {
+  --sec-rule: #38D9A9;
+  --sec-ink: #38D9A9;
+}
+[data-theme="dark"] [data-section="us"] {
+  --sec-rule: #FF8787;
+  --sec-ink: #FF8787;
 }
 
 /* Reset & Base */
