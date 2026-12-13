@@ -98,10 +98,14 @@
       "title": "Stocks to watch",
       "items": [
         {
-          "headline": "Market: sideways (neutral)",
-          "what": "S&P 500 ETF at 705, below its 50-day (749) and below its 200-day (733). Our scan found 0 full setups in 902 stocks. Watch list only, not buy advice.",
+          "headline": "Market: Correction",
+          "what": "The Fed raised rates on Dec 9 and signaled two more hikes next year; with inflation still high, the S&P had its worst day in weeks on Dec 10 (−2.9%). VIX 23, 10-year yield 4.88%. S&P 500 ETF 705: 5.8% below its 50-day (749), 3.8% below its 200-day (733). Most breakouts fail in a correction; this is a watch-only stretch. Scan: 0 full setups in 902 stocks. Watch list only, not buy advice.",
           "tag": "Regime",
           "sources": [
+            {
+              "name": "AP, Dec 10",
+              "url": "https://www.timesfreepress.com/news/2026/dec/10/the-sp-500-sinks-2-9-and-the-dow-drops-1500-in-a-wipeout-on-wall-street-as-inflation-stays-high/"
+            },
             {
               "name": "SPY quote",
               "url": "https://finance.yahoo.com/quote/SPY"
@@ -111,9 +115,46 @@
           "diagram": "flowchart LR\n  U[\"902 stocks\"] --> T[\"113 in uptrend\"]\n  T --> B[\"1 with a tight base\"]\n  B --> P[\"0 full setups\"]"
         },
         {
-          "headline": "LIVN — 1.7% below its pivot (100.36)",
-          "what": "Strength rank 95/99, 5-week base (10.8% → 5.5% → 4.1%). Missed one check: had a sharp shakeout, needs to settle.",
+          "headline": "Week in review",
+          "what": "This week: S&P 500 −3.2%, Nasdaq −2.5%, Dow −3.5%.",
+          "tag": "Recap",
+          "sources": [
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Next week",
+          "what": "Tue Dec 15: November producer prices (PPI), 7:30 AM CT; Thu Dec 17: Micron, Nike, General Mills earnings; Fri Dec 18: Darden and Carnival earnings.",
+          "tag": "Calendar",
+          "sources": [
+            {
+              "name": "FMP economic + earnings calendar",
+              "url": "https://site.financialmodelingprep.com/"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "How this week's names did",
+          "what": "Week change: ARMK −3.1%, GKOS −4.0%, ROIV −7.4%, ELF −7.0%, EXPO −0.8%, CBOE +0.9%, LIVN +0.5%, BIIB +0.1%. No longer in an uptrend: AJG, TRGP, CRL, PAYC.",
+          "tag": "Recap",
+          "sources": [
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "On deck Monday: LIVN: 1.7% below its buy point (100.36)",
+          "what": "Price 98.61. Strength 95/99, 5-week base (pullbacks 10.8% → 5.5% → 4.1%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 100.36 on volume about 1.4x normal. On our list since Dec 11.",
           "tag": "Near miss",
+          "symbol": "LIVN",
           "sources": [
             {
               "name": "LIVN quote",
@@ -123,9 +164,10 @@
           "via": "claude"
         },
         {
-          "headline": "CHH — 1.8% below its pivot (127.45)",
-          "what": "Strength rank 95/99, 3-week base (6.8% → 4.8%). Missed one check: had a sharp shakeout, needs to settle.",
+          "headline": "On deck Monday: CHH: 1.8% below its buy point (127.45)",
+          "what": "Price 125.11. Strength 95/99, 3-week base (pullbacks 6.8% → 4.8%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 127.45 on volume about 1.4x normal. On our list since Dec 12.",
           "tag": "Near miss",
+          "symbol": "CHH",
           "sources": [
             {
               "name": "CHH quote",
@@ -135,37 +177,14 @@
           "via": "claude"
         },
         {
-          "headline": "HLT — 2.5% below its pivot (374.62)",
-          "what": "Strength rank 87/99, 5-week base (7.1% → 2.6%). Missed one check: had a sharp shakeout, needs to settle.",
+          "headline": "On deck Monday: HLT: 2.5% below its buy point (374.62)",
+          "what": "Price 365.18. Strength 87/99, 5-week base (pullbacks 7.1% → 2.6%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 374.62 on volume about 1.4x normal. On our list since Dec 12.",
           "tag": "Near miss",
+          "symbol": "HLT",
           "sources": [
             {
               "name": "HLT quote",
               "url": "https://finance.yahoo.com/quote/HLT"
-            }
-          ],
-          "via": "claude"
-        },
-        {
-          "headline": "HAE — 3.0% below its pivot (129.36)",
-          "what": "Strength rank 94/99, 5-week base (11.6% → 7.0% → 5.4%). Missed one check: had a sharp shakeout, needs to settle.",
-          "tag": "Near miss",
-          "sources": [
-            {
-              "name": "HAE quote",
-              "url": "https://finance.yahoo.com/quote/HAE"
-            }
-          ],
-          "via": "claude"
-        },
-        {
-          "headline": "PSA — 3.2% below its pivot (341.61)",
-          "what": "Strength rank 81/99, 5-week base (6.1% → 3.8% → 3.4%). Missed one check: had a sharp shakeout, needs to settle.",
-          "tag": "Near miss",
-          "sources": [
-            {
-              "name": "PSA quote",
-              "url": "https://finance.yahoo.com/quote/PSA"
             }
           ],
           "via": "claude"
