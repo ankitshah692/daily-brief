@@ -1,0 +1,392 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T12:50:00Z",
+  "read_minutes": 6,
+  "top3": [
+    {
+      "text": "Decoy video games slowed frontier AI attack agents by 2.7x in a Tracebit test.",
+      "section": "ai"
+    },
+    {
+      "text": "Sri Lanka chased 341 to win the 1st ODI despite Kohli's 136 and a Rohit hundred.",
+      "section": "cricket"
+    },
+    {
+      "text": "This week's FDE theme is evals: start with error analysis on 30 real traces.",
+      "section": "fde"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "Decoy video games slowed AI attack agents in a test AWS account",
+          "what": "Tracebit planted games offering a fake admin key. With a game present, seven frontier attack agents finished 21% fewer objectives, took 2.7x longer and spent about twice as much; one rotated a Tetris piece 4,003 times.",
+          "tag": "Research",
+          "sources": [
+            {
+              "name": "Help Net Security, Dec 11",
+              "url": "https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/"
+            }
+          ],
+          "via": "gemini",
+          "use": "A reminder that agents chase shiny side-quests; give your own agents tight goals, time limits and alerts on canary credentials.",
+          "diagram": "flowchart LR\n  A[\"AI attack agent\"] --> G[\"Decoy game: win a key\"]\n  G --> K[\"Canary key\"]\n  K --> Al[\"Alert fires\"]\n  A -.->|21% fewer goals, 2.7x slower| T[\"Real targets\"]"
+        },
+        {
+          "headline": "Infisical Agent Vault: agents call APIs without ever holding the keys",
+          "what": "A proxy attaches credentials to the agent's outbound requests; the agent only holds a session token, and access is re-checked every 60 seconds so revoking a user cuts their agents off within about a minute.",
+          "tag": "Tool",
+          "sources": [
+            {
+              "name": "The Voyager deep dive, Dec 11",
+              "url": "https://thevoyager.dev/deep-dives/github/2026-12-11/"
+            },
+            {
+              "name": "GitHub: Infisical",
+              "url": "https://github.com/Infisical/infisical"
+            }
+          ],
+          "via": "gemini",
+          "use": "A pattern worth copying for internal agents: no secrets in the prompt or the sandbox. Note the vault code is under an enterprise licence.",
+          "diagram": "flowchart LR\n  Ag[\"Agent (session token only)\"] --> P[\"Vault proxy\"]\n  P -->|adds real API key| API[\"Enterprise API\"]\n  P <-->|re-check every 60s| V[\"Infisical: who still has access?\"]"
+        },
+        {
+          "headline": "How far OpenAI's persistent mode goes",
+          "what": "Letting GPT-6.3 Astra run up to 24 hours per problem lifted hard open math research from 67.3% to 78.5% and custom-hardware kernel writing from 60.8% to 76.5% versus max effort.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Long unattended runs pay off on verifiable work (tests, benchmarks); keep them for tasks with a clear pass/fail check."
+        },
+        {
+          "headline": "Mistral and Morocco open-source real-time Arabic speech models",
+          "what": "Voxtral Mini 4B Realtime Arabic transcribes with about half a second of delay; the companion LIDstral model identifies Moroccan Darija at 88.67% vs 72.65% for the next best. Apache 2.0.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "iAfrica, Dec 13",
+              "url": "https://iafrica.com/mistral-and-morocco-release-open-source-ai-model-that-transcribes-darija-in-real-time/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Small, dialect-specific open models are a cheap route to regional language support."
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Stocks to watch",
+      "items": [
+        {
+          "headline": "Market: Correction",
+          "what": "Friday: chip and AI stocks rebounded (Broadcom up nearly 9%), lifting the Nasdaq, while falling oil dragged energy shares and the Dow. VIX 23.5; 10-year yield 4.88%. Last session: S&P 500 +0.3%, Nasdaq +1.1%, Dow −0.3%. S&P 500 ETF 705: 5.8% below its 50-day (749), 3.8% below its 200-day (733). Most breakouts fail in a correction; this is a watch-only stretch. Scan: 0 full setups in 902 stocks. Watch list only, not buy advice.",
+          "tag": "Regime",
+          "sources": [
+            {
+              "name": "Motley Fool, Dec 11",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+            },
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  U[\"902 stocks\"] --> T[\"113 in uptrend\"]\n  T --> B[\"1 with a tight base\"]\n  B --> P[\"0 full setups\"]"
+        },
+        {
+          "headline": "Coming up",
+          "what": "Tue Dec 15: Producer prices (PPI); Fed's Bowman testifies to the Senate; Wed Dec 16: Retail sales and industrial production; Thu Dec 17: Nike earnings; housing starts, jobless claims; Fri Dec 18: Triple-witching options expiry; final consumer sentiment.",
+          "tag": "Calendar",
+          "sources": [
+            {
+              "name": "Federal Reserve calendar",
+              "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+            },
+            {
+              "name": "Week ahead (Finviz)",
+              "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "LIVN: 1.7% below its buy point (100.36)",
+          "what": "Price 98.61. Strength 95/99, 5-week base (pullbacks 10.8% → 5.5% → 4.1%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 100.36 on volume about 1.4x normal. On our list since Dec 11.",
+          "tag": "Near miss",
+          "symbol": "LIVN",
+          "sources": [
+            {
+              "name": "LIVN quote",
+              "url": "https://finance.yahoo.com/quote/LIVN"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "CHH: 1.8% below its buy point (127.45)",
+          "what": "Price 125.11. Strength 95/99, 3-week base (pullbacks 6.8% → 4.8%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 127.45 on volume about 1.4x normal. On our list since Dec 12.",
+          "tag": "Near miss",
+          "symbol": "CHH",
+          "sources": [
+            {
+              "name": "CHH quote",
+              "url": "https://finance.yahoo.com/quote/CHH"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "HLT: 2.5% below its buy point (374.62)",
+          "what": "Price 365.18. Strength 87/99, 5-week base (pullbacks 7.1% → 2.6%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 374.62 on volume about 1.4x normal. On our list since Dec 12.",
+          "tag": "Near miss",
+          "symbol": "HLT",
+          "sources": [
+            {
+              "name": "HLT quote",
+              "url": "https://finance.yahoo.com/quote/HLT"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "HAE: 3.0% below its buy point (129.36)",
+          "what": "Price 125.48. Strength 94/99, 5-week base (pullbacks 11.6% → 7.0% → 5.4%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 129.36 on volume about 1.4x normal. New on our list.",
+          "tag": "Near miss",
+          "symbol": "HAE",
+          "sources": [
+            {
+              "name": "HAE quote",
+              "url": "https://finance.yahoo.com/quote/HAE"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "PSA: 3.2% below its buy point (341.61)",
+          "what": "Price 330.56. Strength 81/99, 5-week base (pullbacks 6.1% → 3.8% → 3.4%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 341.61 on volume about 1.4x normal. New on our list.",
+          "tag": "Near miss",
+          "symbol": "PSA",
+          "sources": [
+            {
+              "name": "PSA quote",
+              "url": "https://finance.yahoo.com/quote/PSA"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "In the field: Tech Mahindra starts a 2,000-person FDE unit",
+          "what": "Announced Dec 7: teams embed inside client companies from discovery and prototype through deployment and adoption, split into generalists, agentic-platform and AI-SDLC specialists, and operators. Use at work: the services firms now sell FDE as a product, so expect customers to ask for embedded AI engineers, not slideware.",
+          "tag": "In the field",
+          "sources": [
+            {
+              "name": "CXOToday, Dec 7",
+              "url": "https://cxotoday.com/media-coverage/tech-mahindra-launches-forward-deployed-engineering-unit-to-move-enterprise-ai-from-adoption-to-advantage/"
+            }
+          ],
+          "via": "web"
+        },
+        {
+          "headline": "Skill (theme: evals): error analysis before you write any eval",
+          "what": "Read real traces and note the first failure in each (open coding, at least 30 by hand), group the notes into a counted failure list (axial coding), repeat until nothing new shows up, then write evals only for those failures. Use at work: stops teams from shipping generic 'helpfulness' scores that miss what users actually hit.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Hamel Husain: why error analysis",
+              "url": "https://hamel.dev/blog/posts/evals-faq/why-is-error-analysis-so-important-in-llm-evals-and-how-is-it-performed.html"
+            }
+          ],
+          "via": "gemini",
+          "diagram": "flowchart LR\n  T[\"~100 real traces\"] --> O[\"Open coding: note first failure\"]\n  O --> X[\"Axial coding: group and count\"]\n  X --> E[\"Write evals for top failures\"]\n  E -.->|new traces| T"
+        },
+        {
+          "headline": "Try this week: annotate 30 traces in under an hour",
+          "what": "Export 30 recent runs of one internal agent, write one plain note on the first thing that went wrong in each, then sort them into 3 to 5 buckets. Use at work: you walk into the next Dev/PM/QE sync with a real failure list to turn into regression checks.",
+          "tag": "Try this week",
+          "sources": [
+            {
+              "name": "Hamel Husain: evals FAQ",
+              "url": "https://hamel.dev/blog/posts/evals-faq/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US & Austin",
+      "items": [
+        {
+          "headline": "New US export licence rule for quantum and chip-design tech starts Tuesday",
+          "what": "Commerce (BIS) now requires licences worldwide for large helium refrigeration, cryogenic chip-design software, ultra-stable resonators and backside-power design tech, with exceptions for close allies. Effective Dec 15; comments until Feb 13.",
+          "tag": "US politics",
+          "sources": [
+            {
+              "name": "AI Weekly, Dec 11",
+              "url": "https://aiweekly.co/alerts/us-puts-worldwide-license-on-quantum-backside-power-tech"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Pflugerville picks De J. Lozada for City Council Place 4",
+          "what": "She won Saturday's runoff with 55.2% (1,137 votes) over Trent Barlow, succeeding term-limited Rudy Metayer. Results are unofficial until canvassed.",
+          "tag": "Local",
+          "sources": [
+            {
+              "name": "Community Impact",
+              "url": "https://communityimpact.com/pflugerville-hutto/election/early-voting-results-show-lozada-leads-pflugerville-city-council-place-4-runoff-election/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "ERCOT audit: two-thirds of planned Texas data centers have no customer yet",
+          "what": "429 projects asked for about 177 GW, nearly double the grid's record peak; only 14 expect to draw no net grid power in 2032.",
+          "tag": "Local",
+          "sources": [
+            {
+              "name": "Utility Dive, Dec 11",
+              "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India",
+      "items": [
+        {
+          "headline": "Modi at the Miami G20; US says trade deal is close but not for this summit",
+          "what": "Modi attends the G20 in Miami on Dec 14-15. Secretary of State Rubio said the India deal needs 'a few more weeks' and isn't scheduled to be announced there.",
+          "tag": "Policy",
+          "sources": [
+            {
+              "name": "Outlook India, Dec 10",
+              "url": "https://www.outlookindia.com/international/marco-rubio-says-india-us-trade-deal-close-g20-announcement-unlikely"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "Sri Lanka chase 341 to beat India in the 1st ODI",
+          "what": "Kohli (136) and Rohit (a century) put on 230, but India were all out for 340. Kusal Mendis (123) and Pavan Rathnayake (119) added 243 and Sri Lanka won by 6 wickets to lead 1-0.",
+          "tag": "Result",
+          "sources": [
+            {
+              "name": "India TV, Dec 13",
+              "url": "https://www.indiatvnews.com/sports/cricket/sri-lanka-s-kusal-mendis-pavan-rathnayake-hammer-india-in-vizag-as-hosts-fail-to-defend-340-2026-12-13-1061768"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Next: 2nd ODI in Bengaluru on Wednesday",
+          "what": "Dec 16 at M. Chinnaswamy Stadium, 2:00 PM IST, which is 2:30 AM Central.",
+          "tag": "Fixture",
+          "sources": [
+            {
+              "name": "Indian Swan",
+              "url": "https://indianswan.com/india-vs-sri-lanka-2026/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Planet scavenger hunt with a secret Spanish word (30 min)",
+          "what": "Draw 6 planet clue cards, hide them around the house, and let each found clue give one letter of a secret word like COHETE or GALAXIA. NASA Space Place has ready-made hunts to copy.",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "NASA Space Place scavenger hunts",
+              "url": "https://spaceplace.nasa.gov/scavenger-hunts/en/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Good for a weeknight; the reading clues double as reading practice.",
+          "extra": {
+            "materials": [
+              "Paper cards",
+              "Crayons",
+              "Tape"
+            ],
+            "minutes": 30,
+            "learns": "Planet facts, following clues, 2 Spanish space words"
+          }
+        },
+        {
+          "headline": "Suppertime Star Party: 'Star Stories from Around the World'",
+          "what": "Austin Nature & Science Center's family astronomy talk on Zoom, Jan 11, 6:00-6:45 PM, all ages; registration needed (the page doesn't list a fee).",
+          "tag": "Program",
+          "sources": [
+            {
+              "name": "Austin Parks & Recreation",
+              "url": "https://www.austintexas.gov/parks/austin-nature-science-center-camps-events-and-community-programs"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "title": "Golden nuggets",
+      "items": [
+        {
+          "headline": "Aston Martin drops its military-drone sponsor after less than a month",
+          "what": "The F1 team ended its deal with Ondas, a US maker of attack drones, after backlash; it was signed Nov 18 to run to 2029.",
+          "tag": "F1",
+          "sources": [
+            {
+              "name": "Motorsport.com, Dec 13",
+              "url": "https://www.motorsport.com/f1/news/aston-martin-terminates-controversial-sponsor-deal-with-military-contractor/10882650/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Wings of the Seagull Nebula",
+          "what": "Today's Astronomy Picture of the Day: a red-glowing hydrogen cloud whose wings span more than 10 full Moons across the sky.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 14",
+              "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    }
+  ]
+}
