@@ -1,0 +1,395 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T12:55:00Z",
+  "read_minutes": 6,
+  "top3": [
+    {
+      "text": "The US and India signed an interim trade deal at the Miami G20.",
+      "section": "us"
+    },
+    {
+      "text": "OpenAI's Skydive lets ChatGPT operate your Mac by voice.",
+      "section": "ai"
+    },
+    {
+      "text": "Oracle's cloud infrastructure revenue grew 146% last quarter.",
+      "section": "ai"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "OpenAI 'Skydive' lets ChatGPT drive your Mac",
+          "what": "A new mode in the ChatGPT Mac app that sees the screen and clicks, types and moves between apps from typed or spoken instructions; you can redirect it mid-task. Pro (outside EEA/UK/Switzerland) and Business Premium now; Windows later.",
+          "tag": "Feature",
+          "sources": [
+            {
+              "name": "OpenAI, Dec 14",
+              "url": "https://openai.com/index/meet-skydive/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Computer-use agents are going mainstream; think about which internal desktop workflows you would (and wouldn't) let one touch."
+        },
+        {
+          "headline": "Meta open-sources tools for AI-written proofs about code",
+          "what": "An agent proposes a proof and the Lean proof assistant checks it. Three modes range from strict C verification (Cert) to quick Lean models (Breeze); used on an Apache HTTP Server path fix and 62,000 lines of internal C++.",
+          "tag": "Tool",
+          "sources": [
+            {
+              "name": "The Defiant, Dec 14",
+              "url": "https://thedefiant.io/frontier/ai/meta-releases-open-source-tools-for-ai-code-proofs"
+            },
+            {
+              "name": "GitHub: code-proof",
+              "url": "https://github.com/facebookresearch/code-proof"
+            }
+          ],
+          "via": "gemini",
+          "use": "Formal proofs only cover the stated spec, but for security-critical checks they are a stronger gate than tests.",
+          "diagram": "flowchart LR\n  C[\"Code + spec\"] --> A[\"AI agent drafts proof\"]\n  A --> L[\"Lean checks it\"]\n  L -->|passes| OK[\"Property proven (for this model)\"]\n  L -->|fails| A"
+        },
+        {
+          "headline": "Anthropic Economic Index: AI-exposed industries pull ahead on productivity",
+          "what": "Output per hour in the most AI-exposed industries is over 20% above its Nov 2022 level vs 3% elsewhere; Anthropic credits AI with 0.3 to 1 point a year of that. 34% of workers in AI-exposed jobs saw slower hiring lately vs 25% in others.",
+          "tag": "Research",
+          "sources": [
+            {
+              "name": "Anthropic, Dec 15",
+              "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+            }
+          ],
+          "via": "gemini",
+          "use": "Useful numbers for an AI-ROI readout, with the honest caveat that AI is only part of the gain; plan deliberately for junior engineers."
+        },
+        {
+          "headline": "Oracle beats on revenue as cloud infrastructure grows 146%",
+          "what": "Q2 FY27: revenue $22.1B (+38%), cloud $14.3B (+80%), OCI $10.0B (+146%); remaining performance obligations reached $638B.",
+          "tag": "Business",
+          "sources": [
+            {
+              "name": "Oracle Investor Relations, Dec 14",
+              "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Stocks to watch",
+      "items": [
+        {
+          "headline": "Market: Correction",
+          "what": "Monday: stocks fell on worries about the AI trade and more Fed rate hikes, with Nvidia, Intel and Bristol-Myers Squibb among the big decliners. VIX 23.9; 10-year yield 4.86%. Last session: S&P 500 −1.1%, Nasdaq −1.2%, Dow −1.0%. S&P 500 ETF 697: 6.7% below its 50-day (747), 4.9% below its 200-day (733). Most breakouts fail in a correction; this is a watch-only stretch. Scan: 0 full setups in 903 stocks. Watch list only, not buy advice.",
+          "tag": "Regime",
+          "sources": [
+            {
+              "name": "Yahoo Finance, Dec 14",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-133813134.html"
+            },
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  U[\"903 stocks\"] --> T[\"97 in uptrend\"]\n  T --> B[\"0 with a tight base\"]\n  B --> P[\"0 full setups\"]"
+        },
+        {
+          "headline": "Coming up",
+          "what": "Tue Dec 15: Producer prices (PPI); Fed's Bowman testifies to the Senate; Wed Dec 16: Retail sales and industrial production; Thu Dec 17: Micron and Nike earnings after the close; housing starts, jobless claims; Fri Dec 18: Triple-witching options expiry; final consumer sentiment.",
+          "tag": "Calendar",
+          "sources": [
+            {
+              "name": "Federal Reserve calendar",
+              "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+            },
+            {
+              "name": "Week ahead (Finviz)",
+              "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+            },
+            {
+              "name": "Micron Q1 date",
+              "url": "https://briefglance.com/companies/micron-technology-inc/pulses/98369"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "WMG: 0.6% below its buy point (33.49)",
+          "what": "Price 33.3. Strength 80/99, 5-week base (pullbacks 6.6% → 5.1%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 33.49 on volume about 1.4x normal. New on our list.",
+          "tag": "Near miss",
+          "symbol": "WMG",
+          "sources": [
+            {
+              "name": "WMG quote",
+              "url": "https://finance.yahoo.com/quote/WMG"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "HAE: 1.8% below its buy point (129.36)",
+          "what": "Price 127.0. Strength 96/99, 5-week base (pullbacks 11.6% → 7.0% → 5.4%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 129.36 on volume about 1.4x normal. On our list since Dec 14.",
+          "tag": "Near miss",
+          "symbol": "HAE",
+          "sources": [
+            {
+              "name": "HAE quote",
+              "url": "https://finance.yahoo.com/quote/HAE"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "LIVN: 2.2% below its buy point (100.36)",
+          "what": "Price 98.19. Strength 95/99, 5-week base (pullbacks 10.8% → 5.5% → 4.1%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 100.36 on volume about 1.4x normal. On our list since Dec 11.",
+          "tag": "Near miss",
+          "symbol": "LIVN",
+          "sources": [
+            {
+              "name": "LIVN quote",
+              "url": "https://finance.yahoo.com/quote/LIVN"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "CCK: 2.3% below its buy point (125.41)",
+          "what": "Price 122.51. Strength 80/99, 5-week base (pullbacks 7.9% → 4.0%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 125.41 on volume about 1.4x normal. New on our list.",
+          "tag": "Near miss",
+          "symbol": "CCK",
+          "sources": [
+            {
+              "name": "CCK quote",
+              "url": "https://finance.yahoo.com/quote/CCK"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "SIGI: 5.4% below its buy point (105.79)",
+          "what": "Price 100.12. Strength 81/99, 5-week base (pullbacks 6.9% → 5.8% → 4.2%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 105.79 on volume about 1.4x normal. New on our list.",
+          "tag": "Near miss",
+          "symbol": "SIGI",
+          "sources": [
+            {
+              "name": "SIGI quote",
+              "url": "https://finance.yahoo.com/quote/SIGI"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "In the field: about 2,460 open FDE roles at 1,040 companies",
+          "what": "Landed's tracker (updated Dec 12) shows BCG (80), Databricks (74), Palantir (63), Salesforce (47) and OpenAI (36) hiring the most. Use at work: the title is spreading fast beyond AI labs, so define what your FDEs must ship (an eval harness, not a demo) before the market defines it for you.",
+          "tag": "In the field",
+          "sources": [
+            {
+              "name": "Landed FDE tracker",
+              "url": "https://www.landed.jobs/roles/forward-deployed-engineer"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Skill (evals): check your LLM judge against humans first",
+          "what": "Before trusting an LLM judge, measure how often it agrees with human labels (Cohen's kappa, not raw accuracy). Use direct scoring for objective checks like factuality and pairwise comparison for subjective ones like tone; prefer binary pass/fail so precision and recall work. Use at work: no team should report automated pass rates until its judge has passed a human-agreement check.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Eugene Yan: evaluating LLM-evaluators",
+              "url": "https://eugeneyan.com/writing/llm-evaluators"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Skill (evals): 'critique shadowing' to build the judge",
+          "what": "Have one domain expert give pass/fail plus a written critique on real examples, fix the obvious bugs, then turn those critiques into the judge's few-shot prompt and iterate until it matches the expert (Hamel reports over 90% in three rounds). Report true-positive and true-negative rates separately. Use at work: name one domain expert per AI feature as the owner of 'good'.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Hamel Husain: LLM-as-a-judge guide",
+              "url": "https://hamel.dev/blog/posts/llm-judge/"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  X[\"Domain expert: pass/fail + critique\"] --> F[\"Fix obvious bugs\"]\n  F --> J[\"Judge prompt with critiques as examples\"]\n  J --> M{\"Agrees with expert?\"}\n  M -->|no| J\n  M -->|yes| R[\"Use judge at scale\"]"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US & Austin",
+      "items": [
+        {
+          "headline": "US and India sign an interim trade deal at the Miami G20",
+          "what": "Goyal and Trade Representative Greer signed it Monday with Trump and Modi present. The tariff rate wasn't disclosed; India says dairy, poultry, cereals and meat stay protected. Both sides now start internal steps before it takes effect.",
+          "tag": "US politics",
+          "sources": [
+            {
+              "name": "Boston Globe (AP), Dec 15",
+              "url": "https://www.bostonglobe.com/2026/12/15/nation/india-us-trade-deal/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Immigration: quiet day",
+          "what": "No January 2027 Visa Bulletin yet, and no new H-1B or EB-2 rule in the last 48 hours.",
+          "tag": "Immigration",
+          "sources": [
+            {
+              "name": "State Dept Visa Bulletin",
+              "url": "https://travel.state.gov/content/dam/visas/Bulletins/visabulletin_December2026_vF.pdf"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Pflugerville and Hutto each sold 90+ homes in November",
+          "what": "Sales rose year over year in both; Hutto's median price was about $303,000.",
+          "tag": "Local",
+          "sources": [
+            {
+              "name": "Community Impact, Dec 14",
+              "url": "https://communityimpact.com/pflugerville-hutto/real-estate/more-than-90-homes-sold-in-both-pflugerville-and-hutto-this-november/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India",
+      "items": [
+        {
+          "headline": "India-US interim trade deal signed in Miami",
+          "what": "Commerce Minister Piyush Goyal signed with the US on Dec 14; he said there was 'no compromise whatsoever' on sensitive farm goods and no opening for GM foods.",
+          "tag": "Trade",
+          "sources": [
+            {
+              "name": "Boston Globe (AP), Dec 15",
+              "url": "https://www.bostonglobe.com/2026/12/15/nation/india-us-trade-deal/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "States ask for more capital-spending help in Budget 2027-28",
+          "what": "At Sitharaman's pre-budget meeting, states asked to continue and enlarge the 50-year interest-free capex loan scheme (over ₹6.12 lakh crore lent since 2020-21).",
+          "tag": "Budget",
+          "sources": [
+            {
+              "name": "PIB, Dec 14",
+              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349542"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "Must-win 2nd ODI in Bengaluru tomorrow",
+          "what": "India trail Sri Lanka 0-1. Wednesday Dec 16 at M. Chinnaswamy, 2:00 PM IST, which is 2:30 AM Central.",
+          "tag": "Fixture",
+          "sources": [
+            {
+              "name": "Indian Swan",
+              "url": "https://indianswan.com/india-vs-sri-lanka-2026/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Spinning Sun craft (25 min)",
+          "what": "Glue yellow and orange paper on a paper plate, add red yarn loops for solar filaments, then spin it on a pencil: the middle of the real Sun spins faster than its top and bottom. Words: sol, fuego, girar.",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 15",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/"
+            }
+          ],
+          "via": "gemini",
+          "extra": {
+            "materials": [
+              "Paper plate",
+              "Yellow and orange paper",
+              "Red yarn",
+              "Glue",
+              "Pencil"
+            ],
+            "minutes": 25,
+            "learns": "The Sun spins, what filaments are, 3 Spanish words"
+          }
+        },
+        {
+          "headline": "Noche de Fiesta at the Southeast Library, Friday",
+          "what": "Free, all ages: a bilingual magic show, crafts and snacks. Fri Dec 19, 5-7 PM, 5803 Nuckols Crossing Rd.",
+          "tag": "Program",
+          "sources": [
+            {
+              "name": "Austin Public Library",
+              "url": "https://library.austintexas.gov/event/celebrations/noche-de-fiesta-7773686"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "title": "Golden nuggets",
+      "items": [
+        {
+          "headline": "Trump says Turkey is giving up its S-400s to get F-35s back",
+          "what": "He said so at the G20 on Monday; Turkey's foreign ministry didn't confirm. Separately, Saudi Arabia reportedly moved to start talks on a $24.3B first F-35 order.",
+          "tag": "Fighter jets",
+          "sources": [
+            {
+              "name": "Times of Israel, Dec 15",
+              "url": "https://www.timesofisrael.com/trump-claims-turkey-made-deal-to-get-rid-of-s-400-paving-way-to-sale-of-f-35s/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Filaments on the rotating Sun",
+          "what": "Today's Astronomy Picture of the Day shows dark plasma filaments stretched out because the Sun's equator spins faster than its poles.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 15",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    }
+  ]
+}
