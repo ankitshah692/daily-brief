@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T13:00:00Z",
+  "read_minutes": 6,
+  "top3": [
+    {
+      "text": "Anthropic runs ~43,000 internal agents; they write over 90% of merged code.",
+      "section": "ai"
+    },
+    {
+      "text": "Hot producer prices revived Fed-hike fears; the Dow fell 1.6%.",
+      "section": "markets"
+    },
+    {
+      "text": "Rohit's big hundred powers India in the must-win 2nd ODI.",
+      "section": "cricket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "Anthropic shares data from running ~43,000 internal agents",
+          "what": "Agents now outnumber its ~5,300 staff about 8 to 1 and write over 90% of merged code. On internal tests, 100 agents reached 95% of the final score about 10x faster than 10 agents for about 1.14x the output tokens; about a third of agent output goes to checking work.",
+          "tag": "Research",
+          "sources": [
+            {
+              "name": "Anthropic Institute, Dec 15",
+              "url": "https://www.anthropic.com/institute/scaling-agents"
+            }
+          ],
+          "via": "gemini",
+          "use": "Real numbers for an agentic-engineering pitch: parallel agents buy speed cheaply, and verification is a big, planned share of the cost.",
+          "diagram": "flowchart LR\n  T[\"Task\"] --> A10[\"10 agents\"]\n  T --> A100[\"100 agents\"]\n  A10 -->|baseline time| S[\"95% of final score\"]\n  A100 -->|~10x faster, ~1.14x tokens| S"
+        },
+        {
+          "headline": "Google's Gemini Decision 2 scores yes/no and rubric checks in ~150 ms",
+          "what": "A decision model, not a chat model: give it text, images, audio, video or PDFs (up to 256K tokens) plus fixed questions and it returns a probability per option in 120-170 ms. $0.10 per million input tokens and no output charge; works with LangChain, LiteLLM and Pydantic AI.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "Google, Dec 15",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+            }
+          ],
+          "via": "gemini",
+          "use": "A cheap, fast fit for routing, triage and policy checks, and as a first-pass grader in evals."
+        },
+        {
+          "headline": "GitHub Copilot can now fix PR review comments and test apps with computer use",
+          "what": "Agent Merge now addresses human and Copilot review comments and code-scanning alerts, and orgs can switch it on by policy (all paid plans). Separately, Copilot cloud sessions can run and click through apps in a sandbox and send screenshots or video.",
+          "tag": "Feature",
+          "sources": [
+            {
+              "name": "GitHub Changelog: Agent Merge",
+              "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/"
+            },
+            {
+              "name": "GitHub Changelog: computer use",
+              "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Pilot org-level Agent Merge on a few repos and measure review-to-merge time; usage is billed to whoever opened the PR."
+        },
+        {
+          "headline": "Google DeepMind launches Lyria 4 for music",
+          "what": "Makes 45-second to 5-minute tracks at 48 kHz and edits a section, a single stem or the whole genre; every track carries a SynthID watermark. In Flow Music now, instrumental uploads in the Gemini API.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "Google, Dec 15",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Handy for background music in app ads and demo videos."
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Stocks to watch",
+      "items": [
+        {
+          "headline": "Market: Correction",
+          "what": "Tuesday: core producer prices rose 0.4% in November, double the forecast, and the New York Fed's Williams hinted at more tightening, so rate-hike fears hit all 11 sectors; Oracle jumped nearly 10% on its earnings. VIX 24.6; 10-year yield 4.84%. Last session: S&P 500 −1.3%, Nasdaq −0.9%, Dow −1.6%. S&P 500 ETF 689: 7.7% below its 50-day (746), 6.1% below its 200-day (733). Most breakouts fail in a correction; this is a watch-only stretch. Scan: 1 full setups in 903 stocks. Watch list only, not buy advice.",
+          "tag": "Regime",
+          "sources": [
+            {
+              "name": "KuCoin News, Dec 15",
+              "url": "https://www.kucoin.com/news/flash/us-stocks-drop-on-strong-core-ppi-and-rate-hike-fears-oracle-surges-10"
+            },
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  U[\"903 stocks\"] --> T[\"67 in uptrend\"]\n  T --> B[\"1 with a tight base\"]\n  B --> P[\"1 full setups\"]"
+        },
+        {
+          "headline": "Coming up",
+          "what": "Wed Dec 16: Retail sales and industrial production; Fed's Bowman speaks at 9 AM ET; Thu Dec 17: Micron and Nike earnings after the close; housing starts, jobless claims; Fri Dec 18: Triple-witching options expiry; final consumer sentiment.",
+          "tag": "Calendar",
+          "sources": [
+            {
+              "name": "Federal Reserve calendar",
+              "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+            },
+            {
+              "name": "Week ahead (Finviz)",
+              "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+            },
+            {
+              "name": "Micron Q1 date",
+              "url": "https://briefglance.com/companies/micron-technology-inc/pulses/98369"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "HAS: passed every check",
+          "what": "Price 116.12. Worth a look if it closes above None on volume about 1.4x normal. New on our list.",
+          "tag": "Setup",
+          "symbol": "HAS",
+          "sources": [
+            {
+              "name": "HAS quote",
+              "url": "https://finance.yahoo.com/quote/HAS"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "HAE: 1.4% below its buy point (129.36)",
+          "what": "Price 127.62. Strength 96/99, 5-week base (pullbacks 11.6% → 7.0% → 5.4%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 129.36 on volume about 1.4x normal. On our list since Dec 14.",
+          "tag": "Near miss",
+          "symbol": "HAE",
+          "sources": [
+            {
+              "name": "HAE quote",
+              "url": "https://finance.yahoo.com/quote/HAE"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "WMG: 1.5% below its buy point (33.49)",
+          "what": "Price 33.0. Strength 83/99, 5-week base (pullbacks 6.6% → 5.1%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 33.49 on volume about 1.4x normal. On our list since Dec 15.",
+          "tag": "Near miss",
+          "symbol": "WMG",
+          "sources": [
+            {
+              "name": "WMG quote",
+              "url": "https://finance.yahoo.com/quote/WMG"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "LIVN: 3.3% below its buy point (100.36)",
+          "what": "Price 97.09. Strength 95/99, 6-week base (pullbacks 10.8% → 5.5% → 4.1%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 100.36 on volume about 1.4x normal. On our list since Dec 11.",
+          "tag": "Near miss",
+          "symbol": "LIVN",
+          "sources": [
+            {
+              "name": "LIVN quote",
+              "url": "https://finance.yahoo.com/quote/LIVN"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "ZBH: 5.7% below its buy point (110.99)",
+          "what": "Price 104.67. Strength 70/99, 6-week base (pullbacks 11.4% → 7.2% → 6.1%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 110.99 on volume about 1.4x normal. New on our list.",
+          "tag": "Near miss",
+          "symbol": "ZBH",
+          "sources": [
+            {
+              "name": "ZBH quote",
+              "url": "https://finance.yahoo.com/quote/ZBH"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "In the field: big tech's FDE bets pass $10 billion",
+          "what": "Analytics India Magazine tallies about $10B committed to embedded-engineer programs (OpenAI $4B, Microsoft $2.5B, Anthropic $1.5B, AWS $1B, Google Cloud $750M), while TCS and Infosys each target about 6,000 or more such engineers. Use at work: your peers' customers will soon expect embedded AI engineers; decide now what your team's version looks like.",
+          "tag": "In the field",
+          "sources": [
+            {
+              "name": "Analytics India Magazine, Dec 16",
+              "url": "https://analyticsindiamag.com/ai-features/2026-the-year-the-forward-deployed-engineer-went-mainstream"
+            }
+          ],
+          "via": "web"
+        },
+        {
+          "headline": "Skill (evals): write success criteria before the prompt",
+          "what": "Anthropic's guide: make criteria specific, measurable, achievable and relevant (e.g. 'F1 of at least 0.85 on a held-out set'), cover edge cases like empty, very long or hostile input, prefer many auto-graded cases over a few hand-graded ones, and keep a held-out set you never tune against. Use at work: no pilot demo without a written success bar and a held-out test set.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Anthropic docs: develop tests",
+              "url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests"
+            }
+          ],
+          "via": "gemini",
+          "diagram": "flowchart LR\n  C[\"Success criteria\"] --> T[\"Test cases + edge cases\"]\n  T --> P[\"Draft prompt\"]\n  P --> R[\"Test and refine\"]\n  R --> R\n  R --> H[\"Held-out set\"]\n  H -->|pass| S[\"Ship\"]"
+        },
+        {
+          "headline": "Skill (evals): pick the right grader",
+          "what": "Use code checks where an exact answer exists (labels, formats), an LLM grader with a clear rubric or yes/no question for tone and coverage, and human experts where quality is subtle; use a different model to grade than the one that answered. Use at work: publish a one-page grader guide so teams stop defaulting to 'ask the same model if it's good'.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Anthropic docs: develop tests",
+              "url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US & Austin",
+      "items": [
+        {
+          "headline": "Immigration: quiet day",
+          "what": "No January 2027 Visa Bulletin yet and no new H-1B or EB-2 rules in the last 48 hours.",
+          "tag": "Immigration",
+          "sources": [
+            {
+              "name": "State Dept Visa Bulletin",
+              "url": "https://travel.state.gov/content/dam/visas/Bulletins/visabulletin_December2026_vF.pdf"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Free this week: Light Up Your Night in Hutto",
+          "what": "Holiday lights at Brushy Creek Amphitheater through Dec 23, free. Also: 'A Christmas Carol' in Pflugerville Sat Dec 20, 5 PM ($0-$12.51).",
+          "tag": "Local",
+          "sources": [
+            {
+              "name": "Community Impact",
+              "url": "https://communityimpact.com/pflugerville-hutto/events/here-are-9-events-to-enjoy-in-pflugerville-and-hutto-this-winter/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "Live: Rohit's big hundred powers India in the 2nd ODI",
+          "what": "Batting first in Bengaluru, India were 281/2 after 35 overs with Rohit past 160; India must win to level the series. Result not in at press time.",
+          "tag": "Match",
+          "sources": [
+            {
+              "name": "VAVEL live, Dec 16",
+              "url": "https://www.vavel.com/en/cricket/2026/12/16/1283936-india-vs-sri-lanka-2nd-odi-cricket-live-latest-score-wickets-and-updates.html"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Cotton-ball nebula on black paper (25 min)",
+          "what": "Stretch cotton balls on black paper and rub yellow and brown chalk over them to copy today's Baby Eagle Nebula, where dust glows from starlight. Add a made-up sky creature. Words: nube, estrella, cielo, águila.",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 16",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/"
+            }
+          ],
+          "via": "gemini",
+          "extra": {
+            "materials": [
+              "Black paper",
+              "Cotton balls",
+              "Yellow and brown chalk",
+              "Glue"
+            ],
+            "minutes": 25,
+            "learns": "Nebulas are dust lit by stars, 4 Spanish words"
+          }
+        },
+        {
+          "headline": "Noche de Fiesta Friday (reminder)",
+          "what": "Free bilingual magic show, crafts and snacks at the Southeast Library, Fri Dec 19, 5-7 PM.",
+          "tag": "Program",
+          "sources": [
+            {
+              "name": "Austin Public Library",
+              "url": "https://library.austintexas.gov/event/celebrations/noche-de-fiesta-7773686"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "title": "Golden nuggets",
+      "items": [
+        {
+          "headline": "Verstappen's race engineer is leaving Red Bull for McLaren",
+          "what": "Gianpiero Lambiase becomes McLaren's Chief Racing Officer on July 1, 2027; Tom Hart takes over as Verstappen's engineer.",
+          "tag": "F1",
+          "sources": [
+            {
+              "name": "Formula 1, Dec 15",
+              "url": "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Trump tells Erdoğan Turkey's F-35 and F-16 deal is 'all set to go'",
+          "what": "US law still requires the State Department to certify to Congress that Turkey no longer has the Russian S-400s; Bloomberg reports they are going to Indonesia.",
+          "tag": "Fighter jets",
+          "sources": [
+            {
+              "name": "Al Jazeera, Dec 15",
+              "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "LBN 777, the Baby Eagle Nebula",
+          "what": "Today's Astronomy Picture of the Day: a faint dust cloud in Taurus that glows by scattered starlight.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 16",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    }
+  ]
+}
