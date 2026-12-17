@@ -1,0 +1,380 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T13:00:00Z",
+  "read_minutes": 6,
+  "top3": [
+    {
+      "text": "India and the EU sign their free trade deal.",
+      "section": "india"
+    },
+    {
+      "text": "Chips led stocks to their best day in weeks; S&P +1.2%.",
+      "section": "markets"
+    },
+    {
+      "text": "Rohit's 179 levels the ODI series; decider Saturday.",
+      "section": "cricket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "Google ships Gemini Live 1 and Live Duplex 1 for real-time voice",
+          "what": "Live Duplex 1 listens and talks at the same time, so people can interrupt naturally. Live 1 scores 88.0% on Tau-Bench 3.0 Voice (up from 79.2%); 2,000+ voices, 70+ languages, and a 95% discount on cached input.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "Google, Dec 16",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Worth a prototype for hands-free voice flows; check the cached-input discount when you cost long sessions.",
+          "diagram": "flowchart LR\n  U[\"User speaks\"] <-->|\"audio both ways, barge-in\"| M[\"Live Duplex 1\"]\n  M --> T[\"Tools / APIs\"]\n  T --> M"
+        },
+        {
+          "headline": "Managed Harbor: grade agents by the state they leave behind",
+          "what": "Public preview on the Gemini platform: runs Harbor agent benchmarks in gVisor sandboxes, checks the final files and data with test scripts, adds trajectory metrics, and pins dataset versions. Works with Gemini and Claude models; the walkthrough uses antigravity-cli.",
+          "tag": "Tool",
+          "sources": [
+            {
+              "name": "Google Developers Blog, Dec 16",
+              "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/"
+            }
+          ],
+          "via": "gemini",
+          "use": "For agent pilots, test what the agent changed, not just what it said. Fits this week's evals theme.",
+          "diagram": "flowchart LR\n  D[\"Versioned task set\"] --> S[\"Agent in gVisor sandbox\"]\n  S --> F[\"Final state: files, DB\"]\n  F --> C[\"Test scripts\"]\n  S --> J[\"Trajectory metrics\"]\n  C --> R[\"Score\"]\n  J --> R"
+        },
+        {
+          "headline": "Google's Gemini Titanium hunts security bugs, for approved partners only",
+          "what": "A restricted security model that found 140 Chromium vulnerabilities, and more than 100 in 48 hours of testing. Access is through a gated tier for vetted partners; pricing not confirmed.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "Business Standard, Dec 16",
+              "url": "https://www.business-standard.com/technology/tech-news/google-releases-gemini-titanium-model-to-take-on-gpt-astra-claude-mythos-126121700286_1.html"
+            }
+          ],
+          "via": "gemini",
+          "use": "A sign that AI bug-finding is now real; plan for more, faster security patch cycles."
+        },
+        {
+          "headline": "Google's Agent Development Kit for Java reaches 2.0",
+          "what": "Generally available Dec 14: graph workflows that wire agents, tools and Java functions with routing, parallel branches, loops, retries and human input, plus coordinator and sub-agent modes.",
+          "tag": "Framework",
+          "sources": [
+            {
+              "name": "ADK docs: Java 2.0",
+              "url": "https://adk.dev/2.0/adk-java/"
+            }
+          ],
+          "via": "gemini",
+          "use": "A JVM-native option for agent workflows next to existing Java backends."
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Stocks to watch",
+      "items": [
+        {
+          "headline": "Market: Correction",
+          "what": "Chips led the best day in weeks: Micron +7.9% on a wider Apple deal, AMD +9.2% after word the US may export more chips to China. VIX 22.0; the 10-year yield rose to 4.90%. Last session: S&P 500 +1.2%, Nasdaq +1.5%, Dow +0.4%. S&P 500 ETF 696: 6.4% below its 50-day (744), 5.1% below its 200-day (733). Most breakouts fail in a correction; this is a watch-only stretch. Scan: 1 full setups in 903 stocks. Watch list only, not buy advice.",
+          "tag": "Regime",
+          "sources": [
+            {
+              "name": "AP via WHDH, Dec 16",
+              "url": "https://whdh.com/news/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/"
+            },
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  U[\"903 stocks\"] --> T[\"75 in uptrend\"]\n  T --> B[\"1 with a tight base\"]\n  B --> P[\"1 full setups\"]"
+        },
+        {
+          "headline": "Coming up",
+          "what": "Thu Dec 17: Jobless claims, housing starts, Philly Fed; Micron and Nike report after the close; Fri Dec 18: Triple witching; final consumer sentiment; Carnival and Darden before the open; Mon Dec 21: No major US data; Tue Dec 22: No major US data; Wed Dec 23: US Q3 GDP and PCE inflation.",
+          "tag": "Calendar",
+          "sources": [
+            {
+              "name": "StockHub weekly calendar",
+              "url": "https://stockhub.kr/en/insights/macro-weekly-20261214"
+            },
+            {
+              "name": "Thrive in Markets, week of Dec 21",
+              "url": "https://thriveinmarkets.com/calendar/2026-12-21/"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "ABNB: passed every check",
+          "what": "Price 182.21. Worth a look if it closes above 191.56 (4.9% below) on volume about 1.4x normal. New on our list.",
+          "tag": "Setup",
+          "symbol": "ABNB",
+          "sources": [
+            {
+              "name": "ABNB quote",
+              "url": "https://finance.yahoo.com/quote/ABNB"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "WMG: 1.1% below its buy point (33.49)",
+          "what": "Price 33.13. Strength 85/99, 6-week base (pullbacks 6.6% → 5.1%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 33.49 on volume about 1.4x normal. On our list since Dec 15.",
+          "tag": "Near miss",
+          "symbol": "WMG",
+          "sources": [
+            {
+              "name": "WMG quote",
+              "url": "https://finance.yahoo.com/quote/WMG"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "HAE: 1.3% past its buy point (129.36)",
+          "what": "Price 131.07. Strength 96/99, 6-week base (pullbacks 11.6% → 7.0% → 5.4%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Too late to chase; wait for a new base. On our list since Dec 14.",
+          "tag": "Near miss",
+          "symbol": "HAE",
+          "sources": [
+            {
+              "name": "HAE quote",
+              "url": "https://finance.yahoo.com/quote/HAE"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "HAS: 2.4% below its buy point (120.83)",
+          "what": "Price 117.9. Strength 96/99, 5-week base (pullbacks 13.2% → 5.5%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Worth a look only if it closes above 120.83 on volume about 1.4x normal. On our list since Dec 16.",
+          "tag": "Near miss",
+          "symbol": "HAS",
+          "sources": [
+            {
+              "name": "HAS quote",
+              "url": "https://finance.yahoo.com/quote/HAS"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "LIVN: 3.6% below its buy point (100.36)",
+          "what": "Price 96.75. Strength 94/99, 6-week base (pullbacks 10.8% → 5.5% → 4.1%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 100.36 on volume about 1.4x normal. On our list since Dec 11.",
+          "tag": "Near miss",
+          "symbol": "LIVN",
+          "sources": [
+            {
+              "name": "LIVN quote",
+              "url": "https://finance.yahoo.com/quote/LIVN"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "In the field: CIO names evals a core FDE skill",
+          "what": "A Dec 14 CIO feature lists LLM evaluation and hallucination reduction next to customer discovery, privacy and training as what forward-deployed engineers do; ZipRecruiter puts average pay at about $147,500. Use at work: borrow this skill list when you write up what an embedded AI engineer on your team owns.",
+          "tag": "In the field",
+          "sources": [
+            {
+              "name": "CIO, Dec 14",
+              "url": "https://www.cio.com/article/4259054/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Skill (evals): start from real failures, not leaderboards",
+          "what": "Hamel Husain's FAQ: read real traces, label what went wrong, count failure types, then write a code check or a calibrated LLM judge for each top failure and keep them as a regression suite. Use at work: one shared list of failure types gives PMs and QE the same words for 'is it good'.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Hamel Husain: AI evals FAQ",
+              "url": "https://hamel.dev/blog/posts/evals-faq/"
+            }
+          ],
+          "via": "gemini",
+          "diagram": "flowchart LR\n  T[\"Real traces\"] --> L[\"Label failures\"]\n  L --> C[\"Count by type\"]\n  C --> A[\"Code checks + LLM judge\"]\n  A --> R[\"Regression suite\"]\n  R --> T"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US & Austin",
+      "items": [
+        {
+          "headline": "Immigration: quiet day",
+          "what": "No January 2027 Visa Bulletin or new H-1B / green card rule seen in our sweep.",
+          "tag": "Immigration",
+          "sources": [
+            {
+              "name": "State Dept Visa Bulletin",
+              "url": "https://travel.state.gov/content/dam/visas/Bulletins/visabulletin_December2026_vF.pdf"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Chip stocks jump on word the US may sell more chips to China",
+          "what": "China's leader said Trump told him the US is willing to export more computing chips; AMD rose 9.2% and Nvidia 3.4% on Wednesday.",
+          "tag": "US politics",
+          "sources": [
+            {
+              "name": "AP via WHDH, Dec 16",
+              "url": "https://whdh.com/news/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Today: Austin Baroque Orchestra at the Blanton",
+          "what": "Sound Break concert, Thu Dec 17, 2-3 PM, Michener Gallery Building; included with museum admission (free for kids 5 and under).",
+          "tag": "Local",
+          "sources": [
+            {
+              "name": "Community Impact",
+              "url": "https://communityimpact.com/austin/calendar/sound-break-featuring-austin-baroque-orchestra-cmx4q174b170w01mhzh7plc0y/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: government",
+      "items": [
+        {
+          "headline": "India and the EU sign their free trade deal",
+          "what": "Signed in Brussels on Dec 16. The EU drops tariffs on 91.4% of imports from India (almost 99% counting partial cuts); India frees 93% of EU imports (96.6% with partial). Trade is about EUR 180B a year. It still needs EU Parliament consent before full effect.",
+          "tag": "Trade",
+          "sources": [
+            {
+              "name": "Brussels Times (deal terms)",
+              "url": "https://www.brusselstimes.com/2444678/eu-council-greenlights-singing-of-e180-billion-trade-pact-with-india"
+            },
+            {
+              "name": "Utkarsh (signing)",
+              "url": "https://utkarsh.com/current-affairs/international/agreements-and-mou/india-and-eu-sign-landmark-free-trade-agreement-in-brussels"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "Rohit's 179 levels the series: India beat Sri Lanka by 96 runs",
+          "what": "India made 397/8 in Bengaluru (Rohit 179 off 122 with 11 sixes, Kishan 64, Gill 52). Sri Lanka were all out for 301 despite Wellalage's 94; Siraj took 3/83. Series 1-1.",
+          "tag": "Result",
+          "sources": [
+            {
+              "name": "Deccan Herald, Dec 16",
+              "url": "https://www.deccanherald.com/sports/cricket/rohit-sharmas-majestic-179-helps-india-level-odi-series-with-96-run-win-over-sri-lanka-4257101"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Decider Saturday in Ahmedabad",
+          "what": "3rd ODI, Sat Dec 19, 2 PM IST (2:30 AM Central).",
+          "tag": "Next match",
+          "sources": [
+            {
+              "name": "CricketNews live page",
+              "url": "https://cricketnews.com/en/cricket/news/ind-vs-sl-2nd-odi-scorecard-result-highlights-bengaluru/b491ce8964329ad1cd80361c"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Straw-blown meteor painting (25 min)",
+          "what": "Drip watery white paint on dark blue paper and blow it through a straw into shooting-star streaks over a black tree shape, like today's space photo. Shooting stars are bits of space dust burning up. Words: meteoro, noche, árbol, brillar.",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 17",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/"
+            }
+          ],
+          "via": "gemini",
+          "extra": {
+            "materials": [
+              "Dark blue paper",
+              "White or silver paint, watered down",
+              "Straw",
+              "Black paper for a tree"
+            ],
+            "minutes": 25,
+            "learns": "What makes shooting stars, 4 Spanish words"
+          }
+        },
+        {
+          "headline": "NASA Space Place en español",
+          "what": "Free NASA kids site in Spanish: Moon phases (¿Cuáles son las fases de la Luna?) and the DSN Uplink-Downlink antenna game.",
+          "tag": "Resource",
+          "sources": [
+            {
+              "name": "NASA Space Place",
+              "url": "https://spaceplace.nasa.gov/sp/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "title": "Golden nuggets",
+      "items": [
+        {
+          "headline": "Geminids between winter walnut trees",
+          "what": "Today's Astronomy Picture of the Day: Geminid meteors over walnut trees in Spain, from Earth passing through asteroid Phaethon's dust.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 17",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Kokoro Sato: first Japanese driver in F1 Academy",
+          "what": "Races for TGR Haas F1 Team in the 2027 F1 Academy season.",
+          "tag": "F1",
+          "sources": [
+            {
+              "name": "Toyota Gazoo Racing, Dec 17",
+              "url": "https://toyotagazooracing.com/pressrelease/2026/1217-01/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    }
+  ]
+}
