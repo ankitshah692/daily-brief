@@ -1,0 +1,357 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T13:00:00Z",
+  "read_minutes": 6,
+  "top3": [
+    {
+      "text": "Nvidia +12% powers one of the year's best days; S&P +3.2%.",
+      "section": "markets"
+    },
+    {
+      "text": "Mistral 5 Flash and Nano arrive as open weights.",
+      "section": "ai"
+    },
+    {
+      "text": "Congress overrides the veto on the second Epstein files law.",
+      "section": "us"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "Mistral releases Mistral 5 Flash and Nano as open weights",
+          "what": "Nano (95B total, 7B active) runs on one Hopper GPU at $0.105 per million input tokens; Flash (422B total, 24B active) is $0.21. Mistral says Flash solved 77% of its internal 200-PR coding set vs 60% for Mistral Large 4. Preview; modified-MIT license that charges very large companies and hosts.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "Mistral, Dec 17",
+              "url": "https://mistral.ai/news/mistral-5/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Cheap self-hostable worker models for classification and routing; have legal read the license before any enterprise use."
+        },
+        {
+          "headline": "Perplexity ships a coding agent that runs on your own machines",
+          "what": "Perplexity for Engineering plans, writes and tests code and opens PRs, mixing Anthropic, OpenAI, Google, xAI and open models per step. Tools run on your Mac, devbox or GPU server while the agent loop runs in Perplexity's cloud, so work continues after the laptop closes. Included in Perplexity plans.",
+          "tag": "Tool",
+          "sources": [
+            {
+              "name": "Perplexity",
+              "url": "https://www.perplexity.ai/hub/solutions/engineering"
+            }
+          ],
+          "via": "gemini",
+          "use": "Another option for long background coding jobs; compare it with Antigravity remote agents on one real task.",
+          "diagram": "flowchart LR\n  C[\"Perplexity cloud: agent loop + memory\"] --> M1[\"Your Mac\"]\n  C --> M2[\"Devbox / GPU server\"]\n  M2 --> PR[\"Pull request\"]\n  M1 --> PR"
+        },
+        {
+          "headline": "Perplexity's four rules for building agent harnesses",
+          "what": "Keep the toolset small and let the model write code to combine tools; load skills and tool details only when needed; append to prompts instead of editing them so caching works; and let routine steps run in code so the model only handles real decisions.",
+          "tag": "Research",
+          "sources": [
+            {
+              "name": "Perplexity Research, Dec 17",
+              "url": "https://www.perplexity.ai/hub/blog/intelligence-architecture"
+            }
+          ],
+          "via": "gemini",
+          "use": "A good checklist for reviewing any internal agent or MCP setup for token waste.",
+          "diagram": "flowchart LR\n  P[\"Stable prompt prefix (cached)\"] --> M[\"Model: decisions only\"]\n  S[\"Skills index\"] -->|load on demand| M\n  M --> R[\"Code runtime: few tools, routine steps\"]\n  R -->|append results| P"
+        },
+        {
+          "headline": "Report: Anthropic in talks to borrow about $17B for Nvidia chips",
+          "what": "Bloomberg reports Goldman Sachs, Apollo and Blackstone are in early talks to arrange the debt; it would be the first deal under Nvidia's $500B financing plan. Not confirmed; Anthropic declined to comment.",
+          "tag": "Business",
+          "sources": [
+            {
+              "name": "The Next Web, Dec 16",
+              "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone"
+            }
+          ],
+          "via": "claude",
+          "use": "Compute is being financed like infrastructure now; expect capacity and pricing to keep shifting."
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Stocks to watch",
+      "items": [
+        {
+          "headline": "Market: Downtrend",
+          "what": "AI stocks drove one of the year's best days: Nvidia jumped about 12% on reports Anthropic is lining up ~$17B to buy its chips, and jobless claims unexpectedly fell to 181,000. VIX 20.8; the 10-year yield rose to 4.99%. Last session: S&P 500 +3.2%, Nasdaq +4.1%, Dow +2.2%. S&P 500 ETF 719: 3.2% below its 50-day (743), 2.0% below its 200-day (734). Most breakouts fail in a downtrend; this is a watch-only stretch. Scan: 2 full setups in 903 stocks. Watch list only, not buy advice.",
+          "tag": "Regime",
+          "sources": [
+            {
+              "name": "Yahoo Finance live, Dec 17",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+            },
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  U[\"903 stocks\"] --> T[\"84 in uptrend\"]\n  T --> B[\"2 with a tight base\"]\n  B --> P[\"2 full setups\"]"
+        },
+        {
+          "headline": "Coming up",
+          "what": "Fri Dec 18: Triple witching; final consumer sentiment; Carnival and Darden before the open; Mon Dec 21: No major US data; Tue Dec 22: No major US data; Wed Dec 23: US Q3 GDP and PCE inflation; Thu Dec 24: Christmas Eve; markets closed Fri Dec 25.",
+          "tag": "Calendar",
+          "sources": [
+            {
+              "name": "StockHub weekly calendar",
+              "url": "https://stockhub.kr/en/insights/macro-weekly-20261214"
+            },
+            {
+              "name": "Thrive in Markets, week of Dec 21",
+              "url": "https://thriveinmarkets.com/calendar/2026-12-21/"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "HAS: passed every check",
+          "what": "Price 115.15. Worth a look if it closes above 120.83 (4.7% below) on volume about 1.4x normal. On our list since Dec 16.",
+          "tag": "Setup",
+          "symbol": "HAS",
+          "sources": [
+            {
+              "name": "HAS quote",
+              "url": "https://finance.yahoo.com/quote/HAS"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "ABNB: passed every check",
+          "what": "Price 182.45. Worth a look if it closes above 191.56 (4.8% below) on volume about 1.4x normal. On our list since Dec 17.",
+          "tag": "Setup",
+          "symbol": "ABNB",
+          "sources": [
+            {
+              "name": "ABNB quote",
+              "url": "https://finance.yahoo.com/quote/ABNB"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "DUOL: 0.8% below its buy point (173.48)",
+          "what": "Price 172.18. Strength 75/99, 4-week base (pullbacks 18.0% → 10.9%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Worth a look only if it closes above 173.48 on volume about 1.4x normal. New on our list.",
+          "tag": "Near miss",
+          "symbol": "DUOL",
+          "sources": [
+            {
+              "name": "DUOL quote",
+              "url": "https://finance.yahoo.com/quote/DUOL"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "HAE: 3.3% past its buy point (129.36)",
+          "what": "Price 133.67. Strength 95/99, 6-week base (pullbacks 11.6% → 7.0% → 5.4%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Too late to chase; wait for a new base. On our list since Dec 14.",
+          "tag": "Near miss",
+          "symbol": "HAE",
+          "sources": [
+            {
+              "name": "HAE quote",
+              "url": "https://finance.yahoo.com/quote/HAE"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "EXEL: 3.7% below its buy point (70.58)",
+          "what": "Price 68.0. Strength 93/99, 6-week base (pullbacks 12.5% → 7.0%). Not ready: big sellers showed up on heavy volume recently. Worth a look only if it closes above 70.58 on volume about 1.4x normal. New on our list.",
+          "tag": "Near miss",
+          "symbol": "EXEL",
+          "sources": [
+            {
+              "name": "EXEL quote",
+              "url": "https://finance.yahoo.com/quote/EXEL"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "In the field: 371 live FDE jobs, including Databricks in Austin",
+          "what": "Deming's List verified 371 open FDE seats at 80 employers on Dec 17. New this week: Databricks FDE (Austin among its hubs, $139K-$208K base), Cohere agentic-platform FDE ($140K-$325K) and Harmonic ($175K-$325K). Use at work: the role is now hiring in your own city; benchmark your team's AI-enabler titles and pay against it.",
+          "tag": "In the field",
+          "sources": [
+            {
+              "name": "Deming's List, Dec 17",
+              "url": "https://demingslist.com/jobs/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Skill (evals): test each step, then the whole chain",
+          "what": "Chip Huyen: unit-test every step of a multi-step LLM pipeline, then add an end-to-end check, because of the 'composability gap', where each sub-step passes but the combined answer is still wrong. Use at work: require step-level plus end-to-end evals before any model upgrade on an agent chain.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Chip Huyen: Building LLM applications for production",
+              "url": "https://huyenchip.com/2023/04/11/llm-engineering.html"
+            }
+          ],
+          "via": "gemini",
+          "diagram": "flowchart LR\n  A[\"Step 1 test\"] --> B[\"Step 2 test\"]\n  B --> C[\"Step 3 test\"]\n  C --> E[\"End-to-end test\"]\n  E -->|\"catches the composability gap\"| G[\"Ship gate\"]"
+        },
+        {
+          "headline": "Recap: the evals week in five steps",
+          "what": "1) Read real traces and label failures first. 2) Write success criteria and keep a held-out set before any demo. 3) Check any LLM judge against human labels. 4) Pick graders: code checks where possible, rubric judges for tone, humans for subtle quality. 5) Test steps and the whole chain. Use at work: turn this into a one-page eval gate that every AI feature passes before customers see it.",
+          "tag": "Recap",
+          "sources": [
+            {
+              "name": "Hamel Husain: error analysis",
+              "url": "https://hamel.dev/blog/posts/evals-faq/why-is-error-analysis-so-important-in-llm-evals-and-how-is-it-performed.html"
+            },
+            {
+              "name": "Eugene Yan: LLM evaluators",
+              "url": "https://eugeneyan.com/writing/llm-evaluators"
+            },
+            {
+              "name": "Anthropic docs: develop tests",
+              "url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US & Austin",
+      "items": [
+        {
+          "headline": "Immigration: quiet day",
+          "what": "No January 2027 Visa Bulletin or new H-1B / green card rule seen in our sweep.",
+          "tag": "Immigration",
+          "sources": [
+            {
+              "name": "State Dept Visa Bulletin",
+              "url": "https://travel.state.gov/content/dam/visas/Bulletins/visabulletin_December2026_vF.pdf"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Congress overrides Trump's veto of the second Epstein files law",
+          "what": "House 415-5, Senate 98-1 on Dec 17, so it is now law. It lets victims, state attorneys general and members of Congress sue if the government fails to release Epstein records.",
+          "tag": "US politics",
+          "sources": [
+            {
+              "name": "TIME, Dec 17",
+              "url": "https://time.com/article/2026/12/17/the-five-republicans-who-voted-against-overriding-trump-s-epstein-files-veto/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Saturday: Holidays in the Garden at Zilker",
+          "what": "Sat Dec 19, 10 AM-3 PM: crafts, letters to Santa, Santa photos (11-12 and 12:30-1:30), live music. Free with garden admission ($3 kids, $6 adults for Austin residents).",
+          "tag": "Local",
+          "sources": [
+            {
+              "name": "My Neighborhood News",
+              "url": "https://myneighborhoodnews.com/zilker-botanical-garden-plans-holiday-crafts-santa-visits-and-garden-club-tree-showcase-december-19"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "Series decider Saturday in Ahmedabad",
+          "what": "India and Sri Lanka are 1-1. 3rd ODI at Narendra Modi Stadium, Sat Dec 19, 2 PM IST (2:30 AM Central).",
+          "tag": "Next match",
+          "sources": [
+            {
+              "name": "CricketNews",
+              "url": "https://cricketnews.com/en/cricket/news/ind-vs-sl-2nd-odi-scorecard-result-highlights-bengaluru/b491ce8964329ad1cd80361c"
+            },
+            {
+              "name": "Deccan Herald",
+              "url": "https://www.deccanherald.com/sports/cricket/rohit-sharmas-majestic-179-helps-india-level-odi-series-with-96-run-win-over-sri-lanka-4257101"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Bend light with a glass (20 min)",
+          "what": "In a dark room, shine a flashlight through the thick round bottom of a clear glass onto the wall and watch one dot stretch into a ring or two dots. Space does this too: heavy galaxies bend light, so one far-away flash can show up twice, like in today's space photo. Words: luz, doble, vidrio, espacio.",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 18",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/"
+            }
+          ],
+          "via": "gemini",
+          "extra": {
+            "materials": [
+              "Flashlight",
+              "Clear glass with a thick round bottom",
+              "Dark wall or ceiling"
+            ],
+            "minutes": 20,
+            "learns": "Gravity can bend light, 4 Spanish words"
+          }
+        },
+        {
+          "headline": "ScratchJr: make a space story with code blocks",
+          "what": "Snap picture blocks together to make a rocket fly and a planet spin; made for ages 5-7, no reading needed.",
+          "tag": "Resource",
+          "sources": [
+            {
+              "name": "ScratchJr",
+              "url": "https://www.scratchjr.org/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "title": "Golden nuggets",
+      "items": [
+        {
+          "headline": "One gamma-ray burst, seen twice?",
+          "what": "Today's Astronomy Picture of the Day: two bursts from almost the same spot with matching patterns may be one explosion whose light was bent by gravity. If confirmed, the first lensed gamma-ray burst.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 18",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    }
+  ]
+}
