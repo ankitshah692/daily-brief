@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T13:00:00Z",
+  "read_minutes": 5,
+  "top3": [
+    {
+      "text": "Nasdaq gains 5.5% for the week; Anthropic joins the Nasdaq-100 Monday.",
+      "section": "markets"
+    },
+    {
+      "text": "Google's Gemini Helium: Hydrogen-level smarts with 40% fewer output tokens.",
+      "section": "ai"
+    },
+    {
+      "text": "India chase 312 in the ODI series decider.",
+      "section": "cricket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "Google launches Gemini Helium, a faster, cheaper workhorse model",
+          "what": "1M-token context at $1.50 / $7.50 per million input / output tokens. Google says it matches Hydrogen's top score with over 40% fewer output tokens and cuts live-coding cost 20-30%. In the Gemini API, AI Studio, Antigravity, Gemini app and Workspace.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "Google, Dec 18",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Try it as the default for Antigravity sub-agents and high-volume jobs; compare cost per finished task, not per token."
+        },
+        {
+          "headline": "OpenAI's GPT-Live-1.2 can see your camera or screen while it talks",
+          "what": "Full-duplex voice plus live video; a new speech_eagerness setting controls how fast it jumps in. 40 API voices (10 new). Default voice model in ChatGPT paid plans; video on iOS and Android.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "OpenAI, Dec 18",
+              "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Good for 'show me the screen' support or onboarding helpers; tune speech_eagerness for people who pause to think.",
+          "diagram": "flowchart LR\n  U[\"User: voice + camera/screen\"] <-->|\"full duplex\"| G[\"GPT-Live-1.2\"]\n  E[\"speech_eagerness\"] -.-> G"
+        },
+        {
+          "headline": "Meta's open Muse Glimmer 1.5 runs on one consumer GPU",
+          "what": "A 30B open-source model for coding, video prompts and multi-step business tasks; Meta says it beat four similar-size models on 17 of 18 benchmarks. Ships with two compressed versions and the muse-inference engine.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "SiliconANGLE, Dec 18",
+              "url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/"
+            }
+          ],
+          "via": "gemini",
+          "use": "A local-first option when code or data can't leave the machine; check the license before work use."
+        },
+        {
+          "headline": "Datasette plugins turn open-data URLs into tables in the browser",
+          "what": "Simon Willison's datasette-open-data-search finds government open datasets, and datasette-import-from-url loads any CSV, TSV or JSON link into a table, all in Datasette Lite with no server.",
+          "tag": "Tool",
+          "sources": [
+            {
+              "name": "Simon Willison, Dec 18",
+              "url": "https://simonwillison.net/2026/Dec/18/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Handy for quick data checks and demos without standing up a backend."
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Stocks to watch",
+      "items": [
+        {
+          "headline": "Market: Downtrend",
+          "what": "Friday's gains came despite Micron (-6.2%) giving back its rally after a record but narrower beat and Nike (-6.7%) on an 11% sales drop; Anthropic rose 12.8% as index funds bought ahead of its Nasdaq-100 entry Monday. VIX 17.4; the 10-year yield 4.98%. S&P 500 ETF 727: 2.0% below its 50-day (742), 0.9% below its 200-day (734). Most breakouts fail in a downtrend; this is a watch-only stretch. Scan: 1 full setups in 903 stocks. Watch list only, not buy advice.",
+          "tag": "Regime",
+          "sources": [
+            {
+              "name": "Stock Titan, Dec 18",
+              "url": "https://stocktitan.net/articles/stock-market-today-live-december-18-2026"
+            },
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  U[\"903 stocks\"] --> T[\"92 in uptrend\"]\n  T --> B[\"1 with a tight base\"]\n  B --> P[\"1 full setups\"]"
+        },
+        {
+          "headline": "Week in review",
+          "what": "This week: S&P 500 +3.3%, Nasdaq +5.5%, Dow +1.2%.",
+          "tag": "Recap",
+          "sources": [
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Next week",
+          "what": "Mon Dec 21: Anthropic joins the Nasdaq-100 before the open; no major US data; Tue Dec 22: No major US data; Wed Dec 23: US Q3 GDP and PCE inflation; Thu Dec 24: Christmas Eve; markets closed Fri Dec 25.",
+          "tag": "Calendar",
+          "sources": [
+            {
+              "name": "Thrive in Markets, week of Dec 21",
+              "url": "https://thriveinmarkets.com/calendar/2026-12-21/"
+            },
+            {
+              "name": "The Company Chronicle (Nasdaq-100 entry)",
+              "url": "https://thecompanychronicle.com/story/anthropic-record-12-8-percent-2-07-trillion-nasdaq-100-monday-december-18-2026"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "How this week's names did",
+          "what": "Week change: LIVN −1.5%, HAE +6.0%, WMG −3.7%, SIGI +0.2%, ABNB −2.8%, DUOL +6.2%, EXEL +0.9%. No longer in an uptrend: CHH, HLT, PSA, CCK, HAS, ZBH.",
+          "tag": "Recap",
+          "sources": [
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "On deck Monday: ABNB: passed every check",
+          "what": "Price 184.37. Worth a look if it closes above 191.56 (3.8% below) on volume about 1.4x normal. On our list since Dec 17.",
+          "tag": "Setup",
+          "symbol": "ABNB",
+          "sources": [
+            {
+              "name": "ABNB quote",
+              "url": "https://finance.yahoo.com/quote/ABNB"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "On deck Monday: DUOL: 1.8% past its buy point (173.48)",
+          "what": "Price 176.68. Strength 76/99, 5-week base (pullbacks 18.0% → 10.9%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Too late to chase; wait for a new base. On our list since Dec 18.",
+          "tag": "Near miss",
+          "symbol": "DUOL",
+          "sources": [
+            {
+              "name": "DUOL quote",
+              "url": "https://finance.yahoo.com/quote/DUOL"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "On deck Monday: HAE: 2.8% past its buy point (129.36)",
+          "what": "Price 133.04. Strength 95/99, 6-week base (pullbacks 11.6% → 7.0% → 5.4%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Too late to chase; wait for a new base. On our list since Dec 14.",
+          "tag": "Near miss",
+          "symbol": "HAE",
+          "sources": [
+            {
+              "name": "HAE quote",
+              "url": "https://finance.yahoo.com/quote/HAE"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "Skill (evals): grade agent skills on four things",
+          "what": "OpenAI's guide: before writing a skill, define outcome goals (did the task work?), process goals (did it use the skill and the right tools?), style goals (did it follow conventions?) and efficiency goals (no wasted commands or tokens). Use at work: score every shared team skill or prompt template on all four, not just the final answer.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "OpenAI Developers: testing agent skills",
+              "url": "https://developers.openai.com/blog/eval-skills"
+            }
+          ],
+          "via": "gemini",
+          "diagram": "flowchart LR\n  S[\"Agent skill\"] --> O[\"Outcome: task works?\"]\n  S --> P[\"Process: right skill and tools?\"]\n  S --> St[\"Style: conventions?\"]\n  S --> E[\"Efficiency: no wasted tokens?\"]"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US & Austin",
+      "items": [
+        {
+          "headline": "Immigration: quiet day",
+          "what": "No January 2027 Visa Bulletin or new H-1B / green card rule seen in our sweep.",
+          "tag": "Immigration",
+          "sources": [
+            {
+              "name": "State Dept Visa Bulletin",
+              "url": "https://travel.state.gov/content/dam/visas/Bulletins/visabulletin_December2026_vF.pdf"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Pflugerville: Lozada wins the Place 4 council runoff",
+          "what": "De J. Lozada beat Trent Barlow 55% to 45% in the Dec 12 runoff (unofficial); council canvasses the votes Tue Dec 22, 6 PM.",
+          "tag": "Local",
+          "sources": [
+            {
+              "name": "City of Pflugerville",
+              "url": "https://pflugervilletx.gov/election-information"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Pflugerville holiday closures and trash days",
+          "what": "City offices, library and rec center close Dec 24-25; Friday Dec 25 trash and recycling moves to Sat Dec 26. Christmas trees: drop off at the Recycle Center (15500 Sun Light Near Way).",
+          "tag": "Local",
+          "sources": [
+            {
+              "name": "City of Pflugerville: recycle center",
+              "url": "https://pflugervilletx.gov/recycle-center"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "Live: Sri Lanka set India 312 in the series decider",
+          "what": "In Ahmedabad, India chose to bowl; Sri Lanka made 311/5 with Kusal Mendis 108 and Dasun Shanaka 79 not out. Bumrah took 2/63. India's chase was under way at press time.",
+          "tag": "Match",
+          "sources": [
+            {
+              "name": "Cricket Addictor live",
+              "url": "https://cricketaddictor.com/livescore/india-vs-sri-lanka-3rd-odi-ind-vs-sl-2026/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Shadow tracker before the shortest day (25 min)",
+          "what": "Stand a toy on paper by a sunny window. Trace its shadow in the morning, at lunch and in the afternoon. Winter shadows are long because the Sun stays low; Monday Dec 21 is the shortest day. Words: invierno, sombra, alto, bajo.",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 19",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
+            }
+          ],
+          "via": "gemini",
+          "extra": {
+            "materials": [
+              "Small toy",
+              "Paper",
+              "Pencil",
+              "A sunny window or yard"
+            ],
+            "minutes": 25,
+            "learns": "Why winter shadows are long, 4 Spanish words"
+          }
+        },
+        {
+          "headline": "Save the date: Winter Pfest at the library",
+          "what": "Indoor snow-themed crafts, games and balloon animals for kids 10 and under, Sat Jan 9, 2-4 PM, Pflugerville Public Library.",
+          "tag": "Program",
+          "sources": [
+            {
+              "name": "Pflugerville Public Library",
+              "url": "https://library.pflugervilletx.gov/winter-pfest"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "title": "Golden nuggets",
+      "items": [
+        {
+          "headline": "A year of sunrises in one picture",
+          "what": "Today's Astronomy Picture of the Day: a can with four pinholes left on photo paper for 354 days traced the Sun's path climbing from winter to summer.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 19",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Singapore rolls out its first F-35B, built in Fort Worth",
+          "what": "The jump-jet version that can land vertically; Singapore's crews start training in the US in 2027.",
+          "tag": "Fighter jets",
+          "sources": [
+            {
+              "name": "F-35.com, Dec 19",
+              "url": "https://www.f35.com/f35/news-and-features/RSAF_Rolls_Out_First_F-35B_Fighter_Aircraft.html"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    }
+  ]
+}
