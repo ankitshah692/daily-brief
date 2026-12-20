@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T14:30:00Z",
+  "read_minutes": 5,
+  "top3": [
+    {
+      "text": "Gill and Kohli tons win the ODI series 2-1 for India.",
+      "section": "cricket"
+    },
+    {
+      "text": "Anthropic's Rattle proves code correct down to the machine code.",
+      "section": "ai"
+    },
+    {
+      "text": "Senate blocks the $1 trillion defense bill.",
+      "section": "us"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "Anthropic releases Rattle, a language that proves code correct down to machine code",
+          "what": "A Rust-like language where functions carry contracts, and proofs (in Anthropic's new AnTT proof assistant) show the compiled x86 binary meets them. Apache 2.0 research preview: not maintained, not audited, not for production; x86-64 Linux only.",
+          "tag": "Tool",
+          "sources": [
+            {
+              "name": "OfficeChai, Dec 18",
+              "url": "https://officechai.com/ai/anthropic-releases-rattle-a-rust-like-language-built-to-prove-ai-written-code-is-correct/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Worth watching as a future gate for AI-written security-critical code; not something to adopt yet.",
+          "diagram": "flowchart LR\n  C[\"Rattle code + contracts\"] --> X[\"Compiler\"]\n  X --> B[\"x86 binary\"]\n  B --> P[\"AnTT proof: binary meets contract\"]\n  M[\"Formal x86 + Linux model\"] --> P"
+        },
+        {
+          "headline": "Thinking Machines' Inkling Interaction talks, watches and works at once",
+          "what": "A 410B-parameter (11.6B active) full-duplex model for live voice, video and screen; it decides when to speak or stay quiet and runs tool calls in parallel branches. Free US playground (15 six-minute sessions a day); API in limited preview.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "Thinking Machines, Dec 17",
+              "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Third real-time multimodal model this week (with Gemini Live and GPT-Live); compare them on one screen-assist task."
+        },
+        {
+          "headline": "The 'code vs text' split in how people judge AI",
+          "what": "Maciej Ceglowski saw that people who use AI for coding or data work were convinced it is transformative, while humanities folks saw hype, and the two sides struggle to talk.",
+          "tag": "Research",
+          "sources": [
+            {
+              "name": "Simon Willison, Dec 19",
+              "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+            }
+          ],
+          "via": "gemini",
+          "use": "When enabling PMs and leaders, show live agent tool use on their own work, not chat prompts."
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Stocks to watch",
+      "items": [
+        {
+          "headline": "Market: Downtrend",
+          "what": "Friday's gains came despite Micron (-6.2%) giving back its rally and Nike (-6.7%) on an 11% sales drop; Anthropic rose 12.8% as index funds bought ahead of its Nasdaq-100 entry Monday. VIX 17.4; the 10-year yield 4.98%. S&P 500 ETF 727: 2.0% below its 50-day (742), 0.9% below its 200-day (734). Most breakouts fail in a downtrend; this is a watch-only stretch. Scan: 1 full setups in 903 stocks. Watch list only, not buy advice.",
+          "tag": "Regime",
+          "sources": [
+            {
+              "name": "Stock Titan, Dec 18",
+              "url": "https://stocktitan.net/articles/stock-market-today-live-december-18-2026"
+            },
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  U[\"903 stocks\"] --> T[\"92 in uptrend\"]\n  T --> B[\"1 with a tight base\"]\n  B --> P[\"1 full setups\"]"
+        },
+        {
+          "headline": "Week in review",
+          "what": "This week: S&P 500 +3.3%, Nasdaq +5.5%, Dow +1.2%.",
+          "tag": "Recap",
+          "sources": [
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Next week",
+          "what": "Mon Dec 21: Anthropic joins the Nasdaq-100 before the open; no major US data; Tue Dec 22: No major US data; Wed Dec 23: US Q3 GDP and PCE inflation; Thu Dec 24: Christmas Eve; markets closed Fri Dec 25.",
+          "tag": "Calendar",
+          "sources": [
+            {
+              "name": "Thrive in Markets, week of Dec 21",
+              "url": "https://thriveinmarkets.com/calendar/2026-12-21/"
+            },
+            {
+              "name": "The Company Chronicle (Nasdaq-100 entry)",
+              "url": "https://thecompanychronicle.com/story/anthropic-record-12-8-percent-2-07-trillion-nasdaq-100-monday-december-18-2026"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "How this week's names did",
+          "what": "Week change: LIVN −1.5%, HAE +6.0%, WMG −3.7%, SIGI +0.2%, ABNB −2.8%, DUOL +6.2%, EXEL +0.9%. No longer in an uptrend: CHH, HLT, PSA, CCK, HAS, ZBH.",
+          "tag": "Recap",
+          "sources": [
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "On deck Monday: ABNB: passed every check",
+          "what": "Price 184.37. Worth a look if it closes above 191.56 (3.8% below) on volume about 1.4x normal. On our list since Dec 17.",
+          "tag": "Setup",
+          "symbol": "ABNB",
+          "sources": [
+            {
+              "name": "ABNB quote",
+              "url": "https://finance.yahoo.com/quote/ABNB"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "On deck Monday: DUOL: 1.8% past its buy point (173.48)",
+          "what": "Price 176.68. Strength 76/99, 5-week base (pullbacks 18.0% → 10.9%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Too late to chase; wait for a new base. On our list since Dec 18.",
+          "tag": "Near miss",
+          "symbol": "DUOL",
+          "sources": [
+            {
+              "name": "DUOL quote",
+              "url": "https://finance.yahoo.com/quote/DUOL"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "On deck Monday: HAE: 2.8% past its buy point (129.36)",
+          "what": "Price 133.04. Strength 95/99, 6-week base (pullbacks 11.6% → 7.0% → 5.4%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Too late to chase; wait for a new base. On our list since Dec 14.",
+          "tag": "Near miss",
+          "symbol": "HAE",
+          "sources": [
+            {
+              "name": "HAE quote",
+              "url": "https://finance.yahoo.com/quote/HAE"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "Skill (evals): fix your graders before you trust low scores",
+          "what": "Eugene Yan's review of 12 public evals: prefer code checks to LLM judges, grade the final result not the steps, beware all-or-nothing scoring, and hunt false negatives; 41 of 65 rebuilt Terminal Bench tasks graded on unstated requirements, and fixing them lifted one model from 63% to 89%. Use at work: before reporting a low agent pass rate, audit the checks that most runs fail on.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Eugene Yan: lessons from public evals",
+              "url": "https://eugeneyan.com/writing/public-evals"
+            }
+          ],
+          "via": "gemini",
+          "diagram": "flowchart LR\n  R[\"Low pass rate\"] --> A[\"Audit checks most runs fail\"]\n  A --> U{\"Unstated requirement?\"}\n  U -->|yes| F[\"Fix the task or check\"]\n  U -->|no| M[\"Real model failure\"]"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US & Austin",
+      "items": [
+        {
+          "headline": "Immigration: quiet day",
+          "what": "No January 2027 Visa Bulletin or new H-1B / green card rule seen in our sweep.",
+          "tag": "Immigration",
+          "sources": [
+            {
+              "name": "State Dept Visa Bulletin",
+              "url": "https://travel.state.gov/content/dam/visas/Bulletins/visabulletin_December2026_vF.pdf"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Senate blocks the $1 trillion defense bill",
+          "what": "The vote just after midnight Sunday was 56-42, four short of 60, mainly over limits on Iran operations; the House version also failed days earlier. The bill has passed every year since 1961; Democrats take control Jan 3.",
+          "tag": "US politics",
+          "sources": [
+            {
+              "name": "ABC News (Australia), Dec 20",
+              "url": "https://abc.net.au/news/2026-12-20/trillion-dollar-defence-bill-fails-us-senate/107522076"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "Gill 172*, Kohli 107*: India win the series 2-1",
+          "what": "Chasing 312 in Ahmedabad, India won by 9 wickets with 16 balls left (314/1). The unbroken 273-run stand is India's highest in an ODI chase.",
+          "tag": "Result",
+          "sources": [
+            {
+              "name": "The Tribune, Dec 19",
+              "url": "https://www.tribuneindia.com/news/cricket/3rd-odi-gill-kohli-tons-power-india-to-9-wicket-win-over-sri-lanka-seal-series-2-1"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Next: T20I series starts Tuesday in Rajkot",
+          "what": "1st of 3 T20Is, Tue Dec 22, 7 PM IST (7:30 AM Central).",
+          "tag": "Next match",
+          "sources": [
+            {
+              "name": "World Cricket Buzz",
+              "url": "https://worldcricketbuzz.com/india-vs-sri-lanka-odi-series-highlights/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Where does the Sun set? (20 min)",
+          "what": "Before sunset, draw the skyline you see to the west and mark where the Sun goes down. Do it again in a few weeks: it moves along the horizon. Tomorrow, Dec 21, it sets farthest south. Words: atardecer, oeste, sur, horizonte.",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 20",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
+            }
+          ],
+          "via": "gemini",
+          "extra": {
+            "materials": [
+              "Paper",
+              "Pencil",
+              "A west-facing window or yard"
+            ],
+            "minutes": 20,
+            "learns": "Sunset moves with the seasons, 4 Spanish words"
+          }
+        }
+      ]
+    },
+    {
+      "id": "property",
+      "title": "Property watch",
+      "items": [
+        {
+          "headline": "Navrangpura, Ahmedabad: ground-floor shop",
+          "what": "350 sq ft carpet (450 built-up) in a 3-floor building; about 10 years old; resale.",
+          "tag": "Listing",
+          "sources": [
+            {
+              "name": "Housing.com",
+              "url": "https://housing.com/commercial/buy/resale/100658501-shop-for-sale-in-navrangpura-ahmedabad-for-rs-11000000"
+            }
+          ],
+          "via": "gemini",
+          "extra": {
+            "city": "Ahmedabad",
+            "price_inr": "₹1.1 Cr",
+            "area_sqft": "350 sq ft carpet",
+            "verify": true
+          }
+        },
+        {
+          "headline": "Ghuma, Ahmedabad: large first-floor shop",
+          "what": "1,500 sq ft carpet (1,800 built-up), 1st of 5 floors; about 12 years old; price negotiable.",
+          "tag": "Listing",
+          "sources": [
+            {
+              "name": "Housing.com",
+              "url": "https://housing.com/commercial/buy/resale/100531627-shop-for-sale-in-ghuma-ahmedabad-for-rs-11000000"
+            }
+          ],
+          "via": "gemini",
+          "extra": {
+            "city": "Ahmedabad",
+            "price_inr": "₹1.1 Cr",
+            "area_sqft": "1,500 sq ft carpet",
+            "verify": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "title": "Golden nuggets",
+      "items": [
+        {
+          "headline": "A year of sunsets from Santa Monica",
+          "what": "Today's Astronomy Picture of the Day marks where the Sun set each month for a year: farthest south at the December solstice, farthest north in June.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 20",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    }
+  ]
+}
