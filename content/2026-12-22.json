@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T13:00:00Z",
+  "read_minutes": 5,
+  "top3": [
+    {
+      "text": "Claude Opus 5.6 tops the Artificial Analysis index at the same price.",
+      "section": "ai"
+    },
+    {
+      "text": "OpenAI gates GPT-6.2 Cyber and starts Voyager early access.",
+      "section": "ai"
+    },
+    {
+      "text": "India's T20I series vs Sri Lanka starts today in Rajkot.",
+      "section": "cricket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6",
+          "what": "Same prices as before. Artificial Analysis puts Opus 5.6 (max) at #1 on its Intelligence Index with 65, 10 points above Opus 5.5 and 3 above Fable 5.2 at under half the cost per task; even Opus 5.6 on low effort (59) beats Opus 5.5 on max. Sonnet 5.6 is now the free model in Claude, and paid plans get 2x limits over the holidays.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "Simon Willison, Dec 21",
+              "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+            },
+            {
+              "name": "Artificial Analysis via Simon Willison",
+              "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Re-test your agent workflows on Opus 5.6 at low effort; it may give better results than 5.5 max for less time and cost.",
+          "diagram": "flowchart LR\n  A[\"Opus 5.5 max: 55\"] --> B[\"Opus 5.6 low: 59\"]\n  B --> C[\"Fable 5.2: 62\"]\n  C --> D[\"Opus 5.6 max: 65\"]"
+        },
+        {
+          "headline": "OpenAI's GPT-6.2 Cyber finds and patches exploits, by application only",
+          "what": "Its strongest model for finding exploits, patching the bugs and red-teaming its own patches. Only for its most selective security program and via Amazon Bedrock.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "Fortune, Dec 21",
+              "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Security-grade models are now gated; plan how your security reviews would get access."
+        },
+        {
+          "headline": "OpenAI starts 'Voyager' with GPT-Ada for chosen partners",
+          "what": "A program giving a small group of companies and labs early access to special capabilities, starting with GPT-Ada (tested on chip design, kernel tuning, software and game development, forecasting, physics). Partners and price not disclosed. OpenAI shipped 51 models this year.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "Fortune, Dec 21",
+              "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/"
+            }
+          ],
+          "via": "claude",
+          "use": "Expect labs to offer early-access tracks to strategic customers; know what your org would bring to one."
+        },
+        {
+          "headline": "datasette-files adds file storage to Datasette",
+          "what": "Simon Willison's plugin stores files in a SQLite table, on disk or in S3-style storage.",
+          "tag": "Tool",
+          "sources": [
+            {
+              "name": "Simon Willison, Dec 21",
+              "url": "https://simonwillison.net/2026/Dec/21/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Simple local file store for small tools and agent outputs."
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Stocks to watch",
+      "items": [
+        {
+          "headline": "Market: Downtrend",
+          "what": "Some AI stocks strengthened again for a fourth straight gain, while Anthropic fell 4.2% on its first day in the Nasdaq-100 after a six-day run. VIX 17.7; the 10-year yield rose to 5.02%. Last session: S&P 500 +0.7%, Nasdaq +0.5%, Dow +0.5%. S&P 500 ETF 731: 1.0% below its 50-day (739), 0.1% below its 200-day (732). Most breakouts fail in a downtrend; this is a watch-only stretch. Scan: 1 full setups in 903 stocks. Watch list only, not buy advice.",
+          "tag": "Regime",
+          "sources": [
+            {
+              "name": "AP via WPTF, Dec 21",
+              "url": "https://www.wptf.com/2026/12/21/20158/"
+            },
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  U[\"903 stocks\"] --> T[\"84 in uptrend\"]\n  T --> B[\"1 with a tight base\"]\n  B --> P[\"1 full setups\"]"
+        },
+        {
+          "headline": "Coming up",
+          "what": "Tue Dec 22: No major US data; Wed Dec 23: US Q3 GDP (third estimate) and November PCE, 8:30 AM ET; Thu Dec 24: Christmas Eve; markets closed Fri Dec 25.",
+          "tag": "Calendar",
+          "sources": [
+            {
+              "name": "BEA release schedule",
+              "url": "https://www.bea.gov/news/schedule"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "ABNB: passed every check",
+          "what": "Price 185.18. Worth a look if it closes above 191.56 (3.3% below) on volume about 1.4x normal. On our list since Dec 17.",
+          "tag": "Setup",
+          "symbol": "ABNB",
+          "sources": [
+            {
+              "name": "ABNB quote",
+              "url": "https://finance.yahoo.com/quote/ABNB"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "DUOL: 2.3% past its buy point (173.48)",
+          "what": "Price 177.41. Strength 77/99, 5-week base (pullbacks 18.0% → 10.9%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Too late to chase; wait for a new base. On our list since Dec 18.",
+          "tag": "Near miss",
+          "symbol": "DUOL",
+          "sources": [
+            {
+              "name": "DUOL quote",
+              "url": "https://finance.yahoo.com/quote/DUOL"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "BTSG: 3.0% below its buy point (71.69)",
+          "what": "Price 69.55. Strength 97/99, 5-week base (pullbacks 15.9% → 9.7%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Worth a look only if it closes above 71.69 on volume about 1.4x normal. New on our list.",
+          "tag": "Near miss",
+          "symbol": "BTSG",
+          "sources": [
+            {
+              "name": "BTSG quote",
+              "url": "https://finance.yahoo.com/quote/BTSG"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "EXEL: 3.6% below its buy point (70.58)",
+          "what": "Price 68.01. Strength 92/99, 6-week base (pullbacks 12.5% → 7.0%). Not ready: big sellers showed up on heavy volume recently. Worth a look only if it closes above 70.58 on volume about 1.4x normal. New on our list.",
+          "tag": "Near miss",
+          "symbol": "EXEL",
+          "sources": [
+            {
+              "name": "EXEL quote",
+              "url": "https://finance.yahoo.com/quote/EXEL"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "HAE: 3.9% past its buy point (129.36)",
+          "what": "Price 134.36. Strength 96/99, 6-week base (pullbacks 11.6% → 7.0% → 5.4%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Too late to chase; wait for a new base. On our list since Dec 14.",
+          "tag": "Near miss",
+          "symbol": "HAE",
+          "sources": [
+            {
+              "name": "HAE quote",
+              "url": "https://finance.yahoo.com/quote/HAE"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "In the field: OpenAI opens an early-access deployment track",
+          "what": "With Voyager (Dec 21), OpenAI gives select partners early access to unreleased capabilities, starting with GPT-Ada; applications via a form, price undisclosed. Use at work: copy the pattern internally by giving 2-3 high-signal teams early access to new agent workflows before a broad rollout.",
+          "tag": "In the field",
+          "sources": [
+            {
+              "name": "Fortune, Dec 21",
+              "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Skill (deploy): climb the autonomy ladder on evidence",
+          "what": "Thoughtworks' guide: start in shadow mode (agent suggests, human decides, log accuracy), then supervised, then autonomous within reversible limits; promote only on eval results. Use the caller's own permissions with short-lived task tokens, block bad data with data contracts, and give agents a governed semantic layer (read-only MCP resources first). Use at work: make 'shadow mode first' the default for every new agent.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Martin Fowler site: making data ready for agentic AI",
+              "url": "https://martinfowler.com/articles/making-data-ready-for-agentic-ai.html"
+            }
+          ],
+          "via": "gemini",
+          "diagram": "flowchart LR\n  S[\"Shadow: suggests\"] -->|evals pass| V[\"Supervised: human approves\"]\n  V -->|evals pass| G[\"Autonomous within reversible limits\"]\n  G -->|spot checks| F[\"Full autonomy\"]"
+        },
+        {
+          "headline": "Try this week: write one 'vertical slice' for a live pilot",
+          "what": "Pick one pilot and write half a page: the one narrow kind of work it carries all the way to a usable result, the line between pilot and production, and which customer-specific bits are configuration vs custom code. Use at work: no pilot moves to production without this half page.",
+          "tag": "Try this week",
+          "sources": [
+            {
+              "name": "AI Engineer: forward-deployed engineering guide",
+              "url": "https://ai.engineer/topics/forward-deployed-engineering"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US & Austin",
+      "items": [
+        {
+          "headline": "Immigration: quiet day",
+          "what": "No January 2027 Visa Bulletin or new H-1B / green card rule seen in our sweep.",
+          "tag": "Immigration",
+          "sources": [
+            {
+              "name": "State Dept Visa Bulletin",
+              "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "Today: T20I series opens in Rajkot",
+          "what": "India vs Sri Lanka, 1st of 3 T20Is, Tue Dec 22, 7 PM IST (7:30 AM Central). Shreyas Iyer is expected to lead, with teen opener Vaibhav Sooryavanshi in the predicted XI.",
+          "tag": "Next match",
+          "sources": [
+            {
+              "name": "CricTracker preview",
+              "url": "https://www.crictracker.com/cricket-previews/india-vs-sri-lanka-2026-1st-t20i-preview/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Make your thumb jump (10 min)",
+          "what": "Hold a thumb out at arm's length and look at it with one eye, then the other: it seems to jump. Space telescopes use the same trick, called parallax, to measure how far stars are, like in today's Gaia star video. Words: estrella, distancia, ojo, música.",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 22",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
+            }
+          ],
+          "via": "gemini",
+          "extra": {
+            "materials": [
+              "Just your hands and a wall"
+            ],
+            "minutes": 10,
+            "learns": "How we measure star distances, 4 Spanish words"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "title": "Golden nuggets",
+      "items": [
+        {
+          "headline": "Stars that dance and sing",
+          "what": "Today's Astronomy Picture of the Day: a Gaia video of 8,000 stars moving over six years, with sound mapped to their wobble and drift.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 22",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    }
+  ]
+}
