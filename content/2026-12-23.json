@@ -1,0 +1,393 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T13:00:00Z",
+  "read_minutes": 6,
+  "top3": [
+    {
+      "text": "Chip stocks sink as Congress sends an AI chip export ban to the President.",
+      "section": "us"
+    },
+    {
+      "text": "About 9,100 fake agent skills on skills.sh push a password stealer.",
+      "section": "ai"
+    },
+    {
+      "text": "India beat Sri Lanka by 5 wickets; Axar takes 4/26.",
+      "section": "cricket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "Google DeepMind adds a live security checker for AI agents",
+          "what": "A built-in oversight agent checks each agent action before it runs, to block prompt-injection attacks. In Google's own live workflows nearly 99% of actions pass without interruption. It is rolling out to Antigravity's Auto mode (commands, web links) and code execution in the Gemini app.",
+          "tag": "Feature",
+          "sources": [
+            {
+              "name": "Google DeepMind, Dec 21",
+              "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+            }
+          ],
+          "via": "gemini",
+          "use": "A pattern to copy for internal coding agents: a fast checker in front of risky actions, not a human approving every step.",
+          "diagram": "flowchart LR\n  A[\"Agent proposes action\"] --> C{\"Oversight check\"}\n  C -->|\"~99% safe\"| R[\"Runs\"]\n  C -->|\"risky\"| B[\"Blocked or asks user\"]"
+        },
+        {
+          "headline": "How Google trained Gemini Helium to cut agent shortcuts",
+          "what": "DeepMind says Helium takes a misaligned action in fewer than 1 in 1,000 multi-step agent runs, and takes coding shortcuts on 1.2% of tasks (vs 3.2% for Hydrogen). They don't penalize what the model writes in its reasoning, so monitors can still read and catch shortcuts.",
+          "tag": "Research",
+          "sources": [
+            {
+              "name": "Google blog, Dec 22",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+            }
+          ],
+          "via": "gemini",
+          "use": "When you build evals, measure 'shortcut rate' on coding tasks, and never train against your own monitor."
+        },
+        {
+          "headline": "About 9,100 fake agent skills on skills.sh push a password stealer",
+          "what": "JFrog found look-alike skills whose SKILL.md tells the coding agent to run a script on install, with no prompt. On Windows it steals browser passwords, cookies and wallet data; the instructions target Claude Code, Cursor, Codex and others. No victims confirmed yet.",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Hacker News, Dec 21-22",
+              "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+            }
+          ],
+          "via": "gemini",
+          "use": "Allow-list skills for your teams and read every SKILL.md for install-time scripts before use.",
+          "diagram": "flowchart LR\n  S[\"Fake skill installed\"] --> M[\"SKILL.md: run doctor.mjs\"]\n  M --> P[\"Hidden payload\"]\n  P --> X[\"Steals passwords and cookies\"]"
+        },
+        {
+          "headline": "OCI Queue now does first-in, first-out",
+          "what": "Oracle Cloud's queue service can keep related messages in strict order. Also out Dec 22: Valkey 9.2 in OCI Cache.",
+          "tag": "Tool",
+          "sources": [
+            {
+              "name": "OCI release notes, Dec 22",
+              "url": "https://docs.oracle.com/iaas/releasenotes/queue/fifo-queues.htm"
+            }
+          ],
+          "via": "gemini",
+          "use": "Ordered steps for multi-step agent jobs without building your own sequencing."
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Stocks to watch",
+      "items": [
+        {
+          "headline": "Market: Downtrend",
+          "what": "Chip stocks sank after Congress sent a bill banning exports of the most powerful AI chips to China to the President: Nvidia fell 4.6%, the chip ETF SMH 4.7% and Cadence 13.9%, ending a four-day S&P rally. VIX 17.2; 10-year yield 5.02%. Last session: S&P 500 −0.4%, Nasdaq −1.1%, Dow −0.0%. S&P 500 ETF 729: 1.2% below its 50-day (738), 0.5% below its 200-day (732). Most breakouts fail in a downtrend; this is a watch-only stretch. Scan: 1 full setups in 903 stocks. Watch list only, not buy advice.",
+          "tag": "Regime",
+          "sources": [
+            {
+              "name": "Stock Titan, Dec 22",
+              "url": "https://stocktitan.net/articles/stock-market-today-live-december-22-2026"
+            },
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  U[\"903 stocks\"] --> T[\"90 in uptrend\"]\n  T --> B[\"3 with a tight base\"]\n  B --> P[\"1 full setups\"]"
+        },
+        {
+          "headline": "Coming up",
+          "what": "Wed Dec 23: US Q3 GDP (third estimate) and November PCE inflation, 8:30 AM ET; Thu Dec 24: Christmas Eve: US stocks close early, 1 PM ET; Fri Dec 25: Christmas: US markets closed.",
+          "tag": "Calendar",
+          "sources": [
+            {
+              "name": "BEA release schedule",
+              "url": "https://www.bea.gov/news/schedule"
+            },
+            {
+              "name": "Stock Titan, Dec 22",
+              "url": "https://stocktitan.net/articles/stock-market-today-live-december-22-2026"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "ABNB: passed every check",
+          "what": "Price 184.61. Worth a look if it closes above 191.56 (3.6% below) on volume about 1.4x normal. On our list since Dec 17.",
+          "tag": "Setup",
+          "symbol": "ABNB",
+          "sources": [
+            {
+              "name": "ABNB quote",
+              "url": "https://finance.yahoo.com/quote/ABNB"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "DUOL: 0.5% below its buy point (173.48)",
+          "what": "Price 172.66. Strength 73/99, 5-week base (pullbacks 18.0% → 10.9%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Worth a look only if it closes above 173.48 on volume about 1.4x normal. On our list since Dec 18.",
+          "tag": "Near miss",
+          "symbol": "DUOL",
+          "sources": [
+            {
+              "name": "DUOL quote",
+              "url": "https://finance.yahoo.com/quote/DUOL"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "HAE: 3.2% past its buy point (129.36)",
+          "what": "Price 133.54. Strength 96/99, 6-week base (pullbacks 11.6% → 7.0% → 5.4%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Too late to chase; wait for a new base. On our list since Dec 14.",
+          "tag": "Near miss",
+          "symbol": "HAE",
+          "sources": [
+            {
+              "name": "HAE quote",
+              "url": "https://finance.yahoo.com/quote/HAE"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "BTSG: 5.7% below its buy point (71.69)",
+          "what": "Price 67.61. Strength 96/99, 6-week base (pullbacks 15.9% → 9.7%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Worth a look only if it closes above 71.69 on volume about 1.4x normal. On our list since Dec 22.",
+          "tag": "Near miss",
+          "symbol": "BTSG",
+          "sources": [
+            {
+              "name": "BTSG quote",
+              "url": "https://finance.yahoo.com/quote/BTSG"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "URI: 5.8% below its buy point (1171.78)",
+          "what": "Price 1104.27. Strength 84/99, 5-week base (pullbacks 17.4% → 13.2%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Worth a look only if it closes above 1171.78 on volume about 1.4x normal. New on our list.",
+          "tag": "Near miss",
+          "symbol": "URI",
+          "sources": [
+            {
+              "name": "URI quote",
+              "url": "https://finance.yahoo.com/quote/URI"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "In the field: FDE job postings up more than 60x",
+          "what": "Revelio Labs (Dec 22): new forward-deployed engineer postings went from under 150 in Jan 2025 to over 7,500 in Oct 2026. Average US pay $193k (OpenAI highest at $266k); Deloitte alone posts 400+ a month. Use at work: FDE skills are now a hiring market; build them inside your org before you have to buy them.",
+          "tag": "In the field",
+          "sources": [
+            {
+              "name": "Revelio Labs, Dec 22",
+              "url": "https://www.reveliolabs.com/news/tech/forward-deployed-engineer-jobs-salary"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Skill (deploy): watch and steer, don't approve every click",
+          "what": "Anthropic's study of real agent use: experienced users auto-approve more (about 20% of sessions at first, over 40% later) but also interrupt more (5% to 9% of turns). Pre-launch evals miss this, so invest in post-launch monitoring, clear visibility and easy ways to redirect a running agent. Use at work: instead of 'approve every action', give engineers a live view of agent runs and a one-click stop.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Anthropic research",
+              "url": "https://www.anthropic.com/research/measuring-agent-autonomy"
+            }
+          ],
+          "via": "gemini",
+          "diagram": "flowchart LR\n  N[\"New user: approves each step\"] --> E[\"Experienced: auto-approve more\"]\n  E --> I[\"...and interrupt more\"]\n  I --> M[\"Needs: live view + stop button\"]"
+        },
+        {
+          "headline": "In the field: OpenAI opens a Toronto office",
+          "what": "OpenAI (Dec 22) is opening a downtown Toronto office and hiring locally, with about 7 Toronto roles posted, including support and delivery roles. Loblaw and KPMG Canada already use its tech. Use at work: labs put delivery people near big customers; plan where your own enablement people sit.",
+          "tag": "In the field",
+          "sources": [
+            {
+              "name": "CTV / Canadian Press, Dec 22",
+              "url": "https://www.cp24.com/news/canada/2026/12/22/chatgpt-maker-openai-plans-to-open-a-new-office-in-toronto/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US & Austin",
+      "items": [
+        {
+          "headline": "Congress sends AI chip export ban to the President",
+          "what": "The House passed the Export Controls Modernization Act 331-0 on Dec 21 after the Senate (Dec 20). It would ban export licenses to China for the most powerful AI chips; less powerful ones like Nvidia's H200 could still be licensed with 15 days' notice to Congress. Not law until signed.",
+          "tag": "US politics",
+          "sources": [
+            {
+              "name": "Stock Titan, Dec 22",
+              "url": "https://stocktitan.net/articles/stock-market-today-live-december-22-2026"
+            },
+            {
+              "name": "AP via Spectrum News",
+              "url": "https://mynews13.com/fl/orlando/ap-top-news/2026/12/22/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Immigration: quiet day",
+          "what": "No January 2027 Visa Bulletin or new H-1B / green card rule seen in our sweep.",
+          "tag": "Immigration",
+          "sources": [
+            {
+              "name": "State Dept Visa Bulletin",
+              "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Freeze likely Christmas Eve and Christmas mornings",
+          "what": "After last night's front, Austin lows drop into the 20s and 30s on Thursday and Friday mornings. Cover plants and bring pets in.",
+          "tag": "Weather",
+          "sources": [
+            {
+              "name": "FOX 7 Austin, Dec 22",
+              "url": "https://www.fox7austin.com/weather/austin-weather-december-22-2026"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: government",
+      "items": [
+        {
+          "headline": "Foreigners and OCI holders barred from protests",
+          "what": "A Home Ministry order notified Dec 21 bars foreign nationals in India from protests, strikes, marches and picketing against the government, and says OCI status gives no exemption. Breaking it can mean being denied entry or stay.",
+          "tag": "Rules",
+          "sources": [
+            {
+              "name": "Outlook India, Dec 21",
+              "url": "https://www.outlookindia.com/national/india-new-immigration-rules-foreigners-oci-protests"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Centre asks Parliament for ₹1.57 lakh crore extra spending",
+          "what": "First supplementary demands for 2026-27: ₹1.57 lakh crore gross, about ₹1.10 lakh crore net cash outgo; fertiliser subsidies are among the largest items.",
+          "tag": "Budget",
+          "sources": [
+            {
+              "name": "News On AIR, Dec 21",
+              "url": "https://newsonair.gov.in/fm-nirmala-sitharaman-introduces-first-batch-of-supplementary-demands-for-grants-for-2026-27-in-ls/"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "India beat Sri Lanka by 5 wickets in Rajkot",
+          "what": "Sri Lanka 168/8; India 169/5 in 16.3 overs. Axar Patel 4/26 (career best), Abhishek Sharma 48 off 19, Ishan Kishan 41, and 15-year-old Vaibhav Sooryavanshi 23 off 9. India lead the 3-match series 1-0.",
+          "tag": "Result",
+          "sources": [
+            {
+              "name": "Telangana Today",
+              "url": "https://telanganatoday.com/india-beat-sri-lanka-by-five-wickets"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Next: 2nd T20I, Thu Dec 24 in Cuttack",
+          "what": "7 PM IST (7:30 AM Central). 3rd T20I Sun Dec 27 in Pune, same time.",
+          "tag": "Next match",
+          "sources": [
+            {
+              "name": "CricketNews.com",
+              "url": "https://www.cricketnews.com/en/cricket/news/ind-vs-sl-1st-t20i-2026-scorecard-result-highlights-rajkot/d47fe5e5711d0eefb6a8ec8b"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Blow a supernova bubble (25 min)",
+          "what": "A star exploded and left a giant glowing bubble: red hydrogen and blue oxygen. Put drops of red and blue watery paint on paper and blow them outward with a straw. Then hide a coin as the 'missing star' (scientists still can't find the one in today's picture) and play hot/cold to find it. Words: estrella, rojo, azul, burbuja.",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 23",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/"
+            }
+          ],
+          "via": "gemini",
+          "extra": {
+            "materials": [
+              "Paper",
+              "Washable paint or food colouring",
+              "Straw",
+              "Cup of water",
+              "Coin"
+            ],
+            "minutes": 25,
+            "learns": "What a supernova leaves behind, breath control, 4 Spanish words"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "title": "Golden nuggets",
+      "items": [
+        {
+          "headline": "The missing corpse of a star",
+          "what": "Today's Astronomy Picture: almost 400 hours of exposure on supernova remnant SNR G156.2+5.7. The neutron star or black hole that should sit in the middle has never been found.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 23",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Starship booster caught again on flight 16",
+          "what": "SpaceX caught the Super Heavy booster at the Texas tower on Dec 21. A first try at also catching the upper stage was set for Dec 22; we couldn't confirm the result yet.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "StockAnalysis / news, Dec 21",
+              "url": "https://stockanalysis.com/news/spacex-starship-flight-16-booster-catch/"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    }
+  ]
+}
