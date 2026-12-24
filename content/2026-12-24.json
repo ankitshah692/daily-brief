@@ -1,0 +1,376 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T13:00:00Z",
+  "read_minutes": 6,
+  "top3": [
+    {
+      "text": "Mistral claims a perfect Math Olympiad score for under $1.",
+      "section": "ai"
+    },
+    {
+      "text": "Dow tops 50,000 as chips bounce despite hotter core inflation.",
+      "section": "markets"
+    },
+    {
+      "text": "Curiosity becomes the longest-working mission on Mars.",
+      "section": "nuggets"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "Mistral says a 422B open model got a perfect IMO score for under $1",
+          "what": "Mistral launched 'Mistral Discovery', a science team pairing domain scientists with AI researchers. It says Mistral 5 Flash (422B) scored 42/42 on this year's Math Olympiad for under $1 of compute, vs about $51 for Claude Fable 5, and Mistral 5 Nano reached gold for about $2.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "Mistral, Dec 22",
+              "url": "https://mistral.ai/news/mistral-discovery"
+            }
+          ],
+          "via": "gemini",
+          "use": "Hard reasoning is getting cheap; re-price any 'too expensive to run' agent idea."
+        },
+        {
+          "headline": "Small open models run about 11 months behind the frontier",
+          "what": "Epoch AI: since Jan 2024, the best open models under 40B parameters (laptop-sized) reach frontier capability about 11.2 months later. They improve more slowly than the frontier, so the gap is slowly widening.",
+          "tag": "Research",
+          "sources": [
+            {
+              "name": "Epoch AI, Dec 22",
+              "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+            }
+          ],
+          "via": "gemini",
+          "use": "Use small self-hosted models for routing and extraction; keep frontier APIs for the hard steps.",
+          "diagram": "flowchart LR\n  F[\"Frontier model today\"] -->|\"~11 months\"| S[\"Laptop-size open model matches it\"]"
+        },
+        {
+          "headline": "Anthropic's open-source bug scanner: 21,337 fixes in two months",
+          "what": "Since Oct 15, Anthropic's Claude-based OSS Scanner sent 85,077 reports to 594 opted-in projects; maintainers patched 25% (36% of high and critical). Median fix time 6.6 days.",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "Anthropic, Dec 22",
+              "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+            }
+          ],
+          "via": "gemini",
+          "use": "A realistic benchmark: expect about a quarter of AI-found issues to get fixed, more if you ship a patch with them."
+        },
+        {
+          "headline": "OpenAI puts GPT-6.3 Astra into ChatGPT for Financial Services",
+          "what": "Adds company screeners, LSEG consensus estimates, Grata private-company data and stronger admin controls. OpenAI says Astra scored 50.9% on 56 internal investment-banking tasks vs 46.8% for Claude Fable 5.2, at about 70% lower cost.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "OpenAI, Dec 22",
+              "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Vertical products now ship with their own data and admin controls; compare before building your own."
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Stocks to watch",
+      "items": [
+        {
+          "headline": "Market: Pullback",
+          "what": "Chip stocks bounced (Nvidia +4.4%) and the Dow closed above 50,000, shrugging off core PCE inflation edging up to 3.4% (from 3.3%); the US and China also extended their trade truce to July 10, 2027. VIX 15.6; 10-year yield 5.03%. Last session: S&P 500 +0.8%, Nasdaq +0.9%, Dow +0.7%. S&P 500 ETF 734: 0.5% below its 50-day (738), 0.3% above its 200-day (732). Breakouts fail more often; be picky. Scan: 1 full setups in 902 stocks. Watch list only, not buy advice.",
+          "tag": "Regime",
+          "sources": [
+            {
+              "name": "Stock Titan, Dec 23",
+              "url": "https://stocktitan.net/articles/stock-market-today-live-december-23-2026"
+            },
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  U[\"902 stocks\"] --> T[\"93 in uptrend\"]\n  T --> B[\"3 with a tight base\"]\n  B --> P[\"1 full setups\"]"
+        },
+        {
+          "headline": "Coming up",
+          "what": "Thu Dec 24: Christmas Eve: US stocks close early, 1 PM ET; Fri Dec 25: Christmas: US markets closed; Fri Jan 1: New Year's Day: US markets closed.",
+          "tag": "Calendar",
+          "sources": [
+            {
+              "name": "Stock Titan, Dec 23",
+              "url": "https://stocktitan.net/articles/stock-market-today-live-december-23-2026"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "ABNB: passed every check",
+          "what": "Price 183.6. Worth a look if it closes above 191.56 (4.2% below) on volume about 1.4x normal. On our list since Dec 17.",
+          "tag": "Setup",
+          "symbol": "ABNB",
+          "sources": [
+            {
+              "name": "ABNB quote",
+              "url": "https://finance.yahoo.com/quote/ABNB"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "BTSG: 3.4% below its buy point (71.69)",
+          "what": "Price 69.28. Strength 97/99, 6-week base (pullbacks 15.9% → 9.7%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Worth a look only if it closes above 71.69 on volume about 1.4x normal. On our list since Dec 22.",
+          "tag": "Near miss",
+          "symbol": "BTSG",
+          "sources": [
+            {
+              "name": "BTSG quote",
+              "url": "https://finance.yahoo.com/quote/BTSG"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "URI: 3.4% below its buy point (1171.78)",
+          "what": "Price 1131.42. Strength 87/99, 5-week base (pullbacks 17.4% → 13.2%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Worth a look only if it closes above 1171.78 on volume about 1.4x normal. On our list since Dec 23.",
+          "tag": "Near miss",
+          "symbol": "URI",
+          "sources": [
+            {
+              "name": "URI quote",
+              "url": "https://finance.yahoo.com/quote/URI"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "HAE: 3.5% past its buy point (129.36)",
+          "what": "Price 133.9. Strength 96/99, 6-week base (pullbacks 11.6% → 7.0% → 5.4%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Too late to chase; wait for a new base. On our list since Dec 14.",
+          "tag": "Near miss",
+          "symbol": "HAE",
+          "sources": [
+            {
+              "name": "HAE quote",
+              "url": "https://finance.yahoo.com/quote/HAE"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "HRB: 7.0% below its buy point (52.12)",
+          "what": "Price 48.48. Strength 75/99, 6-week base (pullbacks 22.5% → 11.7%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Worth a look only if it closes above 52.12 on volume about 1.4x normal. New on our list.",
+          "tag": "Near miss",
+          "symbol": "HRB",
+          "sources": [
+            {
+              "name": "HRB quote",
+              "url": "https://finance.yahoo.com/quote/HRB"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "In the field: what made open-source maintainers act on AI bug reports",
+          "what": "Anthropic's Dec 22 write-up of its scanner rollout: reports that came with a patch were about 40% more likely to be fixed within two weeks; opt-in mattered; the top complaints were over-rated severity and too big a first batch. Fixes: severity cut-offs, smaller batches, delivery via GitHub advisories. Use at work: when an AI tool starts filing work for your teams, send small batches with a suggested fix and severity that matches the team's own risk model.",
+          "tag": "In the field",
+          "sources": [
+            {
+              "name": "Anthropic, Dec 22",
+              "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Skill (deploy): ship guardrails as code",
+          "what": "OpenAI's governance cookbook: version policies as code next to the app, check input and output on every AI call automatically, measure guardrails with precision and recall, and package the policy so teams can install it. Use at work: give teams one installable guardrail package in CI so security review becomes an automated check, not a queue.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "OpenAI Cookbook: agentic governance",
+              "url": "https://developers.openai.com/cookbook/examples/partners/agentic_governance_guide/agentic_governance_cookbook"
+            }
+          ],
+          "via": "gemini",
+          "diagram": "flowchart LR\n  P[\"Policy repo (versioned)\"] --> CI[\"CI installs guardrail package\"]\n  CI --> A[\"Every AI call checked\"]\n  A --> M[\"Precision / recall dashboard\"]"
+        },
+        {
+          "headline": "Skill (deploy): canary an agent like a release",
+          "what": "Google SRE: send the change to a small slice of real traffic, compare it to the unchanged group on user-facing metrics (errors, latency), run long enough to be representative, one canary at a time, and roll back when they diverge. Use at work: roll new agent versions to one team first and compare their success and error rates to a control team before going wide.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Google SRE Workbook: canarying releases",
+              "url": "https://sre.google/workbook/canarying-releases/"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US & Austin",
+      "items": [
+        {
+          "headline": "Immigration: quiet day",
+          "what": "No January 2027 Visa Bulletin or new H-1B / green card rule seen in our sweep.",
+          "tag": "Immigration",
+          "sources": [
+            {
+              "name": "State Dept Visa Bulletin",
+              "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "US and China extend trade truce to July 2027",
+          "what": "Announced Dec 23; the AI chip export bill still awaits the President's signature.",
+          "tag": "US politics",
+          "sources": [
+            {
+              "name": "Stock Titan, Dec 23",
+              "url": "https://stocktitan.net/articles/stock-market-today-live-december-23-2026"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Austin opens cold-weather shelters tonight",
+          "what": "Lows in the high 20s Wednesday and Thursday nights. Registration 6-8 PM at One Texas Center, 505 Barton Springs Rd. Protect pipes, plants and pets.",
+          "tag": "Weather",
+          "sources": [
+            {
+              "name": "City of Austin, Dec 23",
+              "url": "https://www.austintexas.gov/communications/news/city-austin-activates-overnight-cold-weather-shelters-wednesday-dec-23-and"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: government",
+      "items": [
+        {
+          "headline": "GST bills would end arrests by tax officers",
+          "what": "Three GST amendment bills introduced Dec 21 scrap officers' arrest powers, make GST offences non-cognisable, raise the prosecution threshold five-fold to ₹5 crore, and skip notices for tax under ₹10,000 when paid on time. Not yet law.",
+          "tag": "Tax",
+          "sources": [
+            {
+              "name": "Deccan Herald, Dec 21",
+              "url": "https://www.deccanherald.com/business/centre-tables-3-gst-amendment-bills-to-ease-tax-compliance-4262698"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "Today: 2nd T20I in Cuttack",
+          "what": "India (1-0 up) vs Sri Lanka, Thu Dec 24, 7 PM IST (7:30 AM Central). 3rd T20I Sun Dec 27 in Pune.",
+          "tag": "Next match",
+          "sources": [
+            {
+              "name": "CricketNews.com",
+              "url": "https://www.cricketnews.com/en/cricket/news/ind-vs-sl-1st-t20i-2026-scorecard-result-highlights-rajkot/d47fe5e5711d0eefb6a8ec8b"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Drive a Mars rover, then make a star tree (30 min)",
+          "what": "Curiosity just became the longest-working rover on Mars. Lay pillows on the floor as Mars rocks and 'drive' a toy rover with Spanish commands: adelante, izquierda, derecha, alto. Then poke holes in a green paper triangle and shine a torch through it in a dark room, like today's 'Christmas Tree' star cluster picture. Words: árbol, estrella.",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "NASA JPL, Dec 23",
+              "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+            },
+            {
+              "name": "NASA APOD, Dec 24",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+            }
+          ],
+          "via": "gemini",
+          "extra": {
+            "materials": [
+              "Pillows",
+              "Toy car",
+              "Green paper",
+              "Pencil",
+              "Flashlight"
+            ],
+            "minutes": 30,
+            "learns": "Directions in Spanish, how rovers are driven, star clusters"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "title": "Golden nuggets",
+      "items": [
+        {
+          "headline": "Curiosity sets the Mars record",
+          "what": "On Dec 23 (sol 5,112) Curiosity passed Opportunity to become the longest-operating mission on the Martian surface, since landing in Gale Crater in 2012.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "NASA JPL, Dec 23",
+              "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "A star siphons off its planet's air",
+          "what": "Hubble caught planet DS Tucanae A b losing its atmosphere, funnelled onto its star by the star's magnetic field: a first.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "NASA, Dec 24",
+              "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "A Christmas tree in X-rays",
+          "what": "Today's APOD: Chandra's view of young stars (1-5 million years old) in NGC 2264, the 'Christmas Tree' cluster.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 24",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    }
+  ]
+}
