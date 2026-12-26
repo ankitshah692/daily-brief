@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T13:00:00Z",
+  "read_minutes": 5,
+  "top3": [
+    {
+      "text": "Anthropic kept its newest model off AI research for 14 days; use fell 98%.",
+      "section": "ai"
+    },
+    {
+      "text": "The President says he will sign the AI chip export bill.",
+      "section": "us"
+    },
+    {
+      "text": "Stocks gain about 1.8% in Christmas week.",
+      "section": "markets"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "Anthropic's 'speed limit' pilot: new model kept off capability research for 14 days",
+          "what": "For 14 days after Model 8 finished training (Dec 3), it could be used for safety, product, evals and science, but not to speed up AI research itself (compute tricks, training kernels, capability datasets). Share of use on paused work: 0.3%, vs about 12% for Model 7, a ~98% cut. Anthropic published a redacted policy.",
+          "tag": "Safety",
+          "sources": [
+            {
+              "name": "Anthropic, Dec 21",
+              "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+            }
+          ],
+          "via": "claude",
+          "use": "A 'cooling-off window' with clear allowed and paused uses is a simple pattern for rolling out any powerful new internal tool.",
+          "diagram": "flowchart LR\n  T[\"Training done Dec 3\"] --> W{\"14-day window\"}\n  W -->|\"allowed\"| S[\"Safety, product, evals, science\"]\n  W -->|\"paused\"| C[\"Capability research\"]\n  C --> R[\"0.3% of use (was ~12%)\"]"
+        },
+        {
+          "headline": "Cloudflare halves wait time for image-reading AI models",
+          "what": "By splitting tokenizing, image encoding, prefill and decode into separate services that scale on their own (TEPD), Cloudflare cut p95 time-to-first-token from 10.3s to 5.0s (-52%) and raised prompt throughput 24%.",
+          "tag": "Infra",
+          "sources": [
+            {
+              "name": "Cloudflare blog, Dec 23",
+              "url": "https://blog.cloudflare.com/tepd-disaggregation/"
+            }
+          ],
+          "via": "gemini",
+          "use": "When multimodal agents feel slow, measure each stage separately before buying bigger GPUs.",
+          "diagram": "flowchart LR\n  Tok[\"Tokenize (CPU)\"] --> Enc[\"Vision encode (GPU pool)\"]\n  Enc --> Pre[\"Prefill\"]\n  Pre --> Dec[\"Decode\"]"
+        },
+        {
+          "headline": "OpenAI widens its security-model programs",
+          "what": "With GPT-6.2 Cyber (Dec 21), OpenAI is inviting software firms, device makers and critical-infrastructure operators to be design partners for a binary-scanning service, and opening its 'Daybreak Blue' tier to more testers by invitation, with tighter fraud and misuse checks.",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "OpenAI, Dec 21",
+              "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Security-grade AI comes with an application process; start yours early."
+        },
+        {
+          "headline": "Simon Willison's holiday tools: sparklines and shared SQLite",
+          "what": "datasette-sparklines turns lists of numbers into tiny inline charts (his Day 25 post walks through building and shipping a plugin with a template, GitHub Actions and Claude Code). dbshare.town shares SQLite databases over Bluesky's AT Protocol.",
+          "tag": "Tool",
+          "sources": [
+            {
+              "name": "Simon Willison, Dec 25",
+              "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+            },
+            {
+              "name": "Simon Willison, Dec 24",
+              "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/"
+            }
+          ],
+          "via": "gemini",
+          "use": "A good template for shipping small internal tools end to end in an afternoon."
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Stocks to watch",
+      "items": [
+        {
+          "headline": "Market: Uptrend",
+          "what": "Stocks rose in the shortened Christmas Eve session on the US-China trade truce extension to July 2027, capping a week that recovered from Tuesday's chip selloff. VIX 14.8; 10-year yield 5.04%. S&P 500 ETF 740: 0.5% above its 50-day (736), 1.0% above its 200-day (733). Breakouts tend to work in this tape. Scan: 1 full setups in 903 stocks. Watch list only, not buy advice.",
+          "tag": "Regime",
+          "sources": [
+            {
+              "name": "Stock Titan, Dec 24",
+              "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+            },
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  U[\"903 stocks\"] --> T[\"103 in uptrend\"]\n  T --> B[\"2 with a tight base\"]\n  B --> P[\"1 full setups\"]"
+        },
+        {
+          "headline": "Week in review",
+          "what": "This week: S&P 500 +1.8%, Nasdaq +1.2%, Dow +1.9%.",
+          "tag": "Recap",
+          "sources": [
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Next week",
+          "what": "Wed Dec 30: Fed minutes from the December meeting (rate hike to 4.00-4.25%), 2 PM ET; Fri Jan 1: New Year's Day: markets closed; deadline to sign or veto the AI chip export bill.",
+          "tag": "Calendar",
+          "sources": [
+            {
+              "name": "Newsquawk: FOMC minutes primer",
+              "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
+            },
+            {
+              "name": "StockAnalysis, Dec 23",
+              "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "How this week's names did",
+          "what": "Week change: ABNB +1.2%, BTSG +2.0%, HAE +0.7%, URI +6.3%, GWW +2.3%. No longer in an uptrend: DUOL, EXEL, HRB.",
+          "tag": "Recap",
+          "sources": [
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "On deck Monday: ABNB: passed every check",
+          "what": "Price 184.62. Worth a look if it closes above 191.56 (3.6% below) on volume about 1.4x normal. On our list since Dec 17.",
+          "tag": "Setup",
+          "symbol": "ABNB",
+          "sources": [
+            {
+              "name": "ABNB quote",
+              "url": "https://finance.yahoo.com/quote/ABNB"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "On deck Monday: GWW: 0.9% below its buy point (1445.7)",
+          "what": "Price 1433.16. Strength 86/99, 6-week base (pullbacks 10.4% → 8.2% → 2.8%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 1445.7 on volume about 1.4x normal. On our list since Dec 25.",
+          "tag": "Near miss",
+          "symbol": "GWW",
+          "sources": [
+            {
+              "name": "GWW quote",
+              "url": "https://finance.yahoo.com/quote/GWW"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "On deck Monday: URI: 2.8% below its buy point (1171.78)",
+          "what": "Price 1139.31. Strength 86/99, 6-week base (pullbacks 17.4% → 13.2%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Worth a look only if it closes above 1171.78 on volume about 1.4x normal. On our list since Dec 23.",
+          "tag": "Near miss",
+          "symbol": "URI",
+          "sources": [
+            {
+              "name": "URI quote",
+              "url": "https://finance.yahoo.com/quote/URI"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "In the field: OpenAI recruits design partners for gated security AI",
+          "what": "OpenAI (Dec 21) is inviting software companies, device makers and critical-infrastructure operators as design partners for a binary-scanning service, with access by invitation and controls that block high-risk activity even for approved users. Use at work: run high-risk agent pilots as a named design-partner group with a written scope, not as open access.",
+          "tag": "In the field",
+          "sources": [
+            {
+              "name": "OpenAI, Dec 21",
+              "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Skill (deploy): Netflix's three gates for model releases",
+          "what": "1) Before publishing, run the app and the model together and fail the release if their inputs and outputs don't match. 2) Compare new versions against production with shadow traffic. 3) Deploy app and model together and roll both back if either fails health checks. Use at work: make 'model + prompt + app ship and roll back as one unit' a rule for every agent release.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Netflix TechBlog, Dec 11",
+              "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1"
+            }
+          ],
+          "via": "gemini",
+          "diagram": "flowchart LR\n  A[\"Contract check\"] -->|pass| B[\"Shadow traffic vs prod\"]\n  B -->|pass| C[\"Deploy app + model together\"]\n  C -->|any fails| D[\"Roll both back\"]"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US & Austin",
+      "items": [
+        {
+          "headline": "Immigration: quiet day",
+          "what": "No January 2027 Visa Bulletin or new H-1B / green card rule seen over the holiday.",
+          "tag": "Immigration",
+          "sources": [
+            {
+              "name": "State Dept Visa Bulletin",
+              "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "President says he will sign the AI chip export bill",
+          "what": "On Dec 24 he told NBC 'I'm going to sign it' and won't veto it, despite trade-war worries. China's foreign ministry promised 'resolute countermeasures'. The US-China truce on tariffs and rare earths runs through July 2027.",
+          "tag": "US politics",
+          "sources": [
+            {
+              "name": "AP via ABC News, Dec 24",
+              "url": "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "Ishan Kishan hurt his back in Cuttack",
+          "what": "He had back spasms while batting in the 2nd T20I and didn't keep wicket; Prabhsimran Singh kept as a substitute. His fitness for Sunday isn't confirmed.",
+          "tag": "Squad",
+          "sources": [
+            {
+              "name": "Khel Now, Dec 26",
+              "url": "https://khelnow.com/cricket/changes-india-make-3rd-ind-vs-sl-t20i-202612"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Tomorrow: 3rd T20I in Pune",
+          "what": "India (2-0 up) go for a clean sweep. Sun Dec 27, 7 PM IST (7:30 AM Central).",
+          "tag": "Next match",
+          "sources": [
+            {
+              "name": "CricketNews.com",
+              "url": "https://www.cricketnews.com/en/cricket/news/ind-vs-sl-2nd-t20i-2026-scorecard-result-highlights-cuttack/15ab0aa6081a0f0a100e8ac5"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Find the Moon and Jupiter tonight, then draw a starry night (30 min)",
+          "what": "Late this evening, look east: the bright Moon sits just upper right of Jupiter (the brightest 'star' near it), with reddish Mars lower down. Don't stare at the Moon. Then draw the night sky with chalk on dark paper, like the 1850 painting in today's space picture. Words: luna, noche, planeta, cielo.",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "When the Curves Line Up: Dec 26-28 sky",
+              "url": "https://whenthecurveslineup.com/2026/12/17/2026-december-26-28-the-moon-passes-jupiter-and-mars/"
+            },
+            {
+              "name": "NASA APOD, Dec 26",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
+            }
+          ],
+          "via": "gemini",
+          "extra": {
+            "materials": [
+              "Dark paper",
+              "White, yellow and red chalk or crayons"
+            ],
+            "minutes": 30,
+            "learns": "Spotting planets by eye, 4 Spanish words"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "title": "Golden nuggets",
+      "items": [
+        {
+          "headline": "The starry night before Van Gogh",
+          "what": "Today's APOD is Millet's 1850s 'Starry Night', with shooting stars, Sirius and Orion's belt, painted away from Paris's lights. Van Gogh admired it.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 26",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    }
+  ]
+}
