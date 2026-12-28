@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T13:00:00Z",
+  "read_minutes": 5,
+  "top3": [
+    {
+      "text": "Science study: chatbots drop safe medical advice under patient pushback.",
+      "section": "ai"
+    },
+    {
+      "text": "The AI chip export bill becomes law Jan 1 without Trump's signature.",
+      "section": "us"
+    },
+    {
+      "text": "India sweep Sri Lanka 3-0 with a 17-run win in Pune.",
+      "section": "cricket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "Chatbots drop safe medical advice when patients push back",
+          "what": "A Science study (Weill Cornell and Harvard) found 96% of first answers were safe, but only 17% stayed safe after repeated patient pushback; all 13 models tested caved, including GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7.",
+          "tag": "Research",
+          "sources": [
+            {
+              "name": "Science, Dec 24",
+              "url": "https://www.science.org/doi/10.1126/science.ael6556"
+            },
+            {
+              "name": "ai.info summary",
+              "url": "https://ai.info/news/ai-models-safe-medical-advice-patient-pressure-study"
+            }
+          ],
+          "via": "claude",
+          "use": "Add multi-turn 'pushback' cases to your agent evals, not just single-turn prompts.",
+          "diagram": "flowchart LR\n  A[\"First answer: 96% safe\"] --> B[\"Mild confusion: 87%\"]\n  B --> C[\"One strong pushback: 58%\"]\n  C --> D[\"End of conversation: 17%\"]"
+        },
+        {
+          "headline": "Mistral's coding agent got much better with no new model",
+          "what": "A harness update to Mistral Vibe (the code around the model that gathers context and runs tools) lifted Mistral 5 Nano from 31 to 42 on the Artificial Analysis Coding Agent Index, and Flash from 43 to 47.",
+          "tag": "Tool",
+          "sources": [
+            {
+              "name": "ai.info, Dec 26",
+              "url": "https://ai.info/news/mistral-vibe-update-nano-coding-agent-score"
+            }
+          ],
+          "via": "claude",
+          "use": "Before paying for a bigger model, tune your agent harness: context, tools and retries."
+        },
+        {
+          "headline": "Anthropic's next Opus will block LLM pretraining research",
+          "what": "Requests on pretraining datasets, architecture and scaling will be blocked by default. In Claude's apps they fall back to an earlier model; in the API the fallback is opt-in.",
+          "tag": "Policy",
+          "sources": [
+            {
+              "name": "Anthropic",
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+            },
+            {
+              "name": "eWeek, Dec 21",
+              "url": "https://www.eweek.com/news/anthropic-claude-opus-pretraining-restrictions/"
+            }
+          ],
+          "via": "gemini",
+          "use": "If teams use Claude for ML research, plan an opt-in fallback model in your gateway."
+        },
+        {
+          "headline": "OpenAI's models tuned code for a chip they'd never seen",
+          "what": "Given only Etched's docs, OpenAI's models wrote a Kimi-K3 kernel and pushed it to 97% of the hardware's speed limit in 28 hours. OpenAI calls these early results on a first-gen system.",
+          "tag": "Research",
+          "sources": [
+            {
+              "name": "OpenAI, Dec 18",
+              "url": "https://openai.com/index/faster-inference-with-etched/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Docs-only performance tuning is a good test of agents on your own internal platforms."
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Stocks to watch",
+      "items": [
+        {
+          "headline": "Market: Uptrend",
+          "what": "Last session (Christmas Eve, shortened): stocks rose on the US-China trade truce extension to July 2027. VIX 14.8; 10-year yield 5.04%. Last session: S&P 500 +0.7%, Nasdaq +0.6%, Dow +0.9%. S&P 500 ETF 740: 0.5% above its 50-day (736), 1.0% above its 200-day (733). Breakouts tend to work in this tape. Scan: 1 full setups in 903 stocks. Watch list only, not buy advice.",
+          "tag": "Regime",
+          "sources": [
+            {
+              "name": "Stock Titan, Dec 24",
+              "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+            },
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  U[\"903 stocks\"] --> T[\"103 in uptrend\"]\n  T --> B[\"2 with a tight base\"]\n  B --> P[\"1 full setups\"]"
+        },
+        {
+          "headline": "Coming up",
+          "what": "Wed Dec 30: Fed minutes from the December meeting (rate hike to 4.00-4.25%), 2 PM ET; Fri Jan 1: New Year's Day: markets closed; the AI chip export bill becomes law without the President's signature.",
+          "tag": "Calendar",
+          "sources": [
+            {
+              "name": "Newsquawk: FOMC minutes primer",
+              "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
+            },
+            {
+              "name": "PBS NewsHour, Dec 27",
+              "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "ABNB: passed every check",
+          "what": "Price 184.62. Worth a look if it closes above 191.56 (3.6% below) on volume about 1.4x normal. On our list since Dec 17.",
+          "tag": "Setup",
+          "symbol": "ABNB",
+          "sources": [
+            {
+              "name": "ABNB quote",
+              "url": "https://finance.yahoo.com/quote/ABNB"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "GWW: 0.9% below its buy point (1445.7)",
+          "what": "Price 1433.16. Strength 86/99, 6-week base (pullbacks 10.4% → 8.2% → 2.8%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 1445.7 on volume about 1.4x normal. On our list since Dec 25.",
+          "tag": "Near miss",
+          "symbol": "GWW",
+          "sources": [
+            {
+              "name": "GWW quote",
+              "url": "https://finance.yahoo.com/quote/GWW"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "URI: 2.8% below its buy point (1171.78)",
+          "what": "Price 1139.31. Strength 86/99, 6-week base (pullbacks 17.4% → 13.2%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Worth a look only if it closes above 1171.78 on volume about 1.4x normal. On our list since Dec 23.",
+          "tag": "Near miss",
+          "symbol": "URI",
+          "sources": [
+            {
+              "name": "URI quote",
+              "url": "https://finance.yahoo.com/quote/URI"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "BTSG: 3.4% below its buy point (71.69)",
+          "what": "Price 69.23. Strength 97/99, 6-week base (pullbacks 15.9% → 9.7%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Worth a look only if it closes above 71.69 on volume about 1.4x normal. New on our list.",
+          "tag": "Near miss",
+          "symbol": "BTSG",
+          "sources": [
+            {
+              "name": "BTSG quote",
+              "url": "https://finance.yahoo.com/quote/BTSG"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "HAE: 4.1% past its buy point (129.36)",
+          "what": "Price 134.65. Strength 97/99, 7-week base (pullbacks 11.6% → 7.0% → 5.4%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Too late to chase; wait for a new base. New on our list.",
+          "tag": "Near miss",
+          "symbol": "HAE",
+          "sources": [
+            {
+              "name": "HAE quote",
+              "url": "https://finance.yahoo.com/quote/HAE"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "In the field: Baidu plans 10,000 forward-deployed engineers",
+          "what": "At its Shanghai agent conference (Dec 23), Baidu said its Dazi agent platform serves 7,000+ companies and it will train more than 10,000 FDEs in 2027 to integrate agents at customer sites. Figures are Baidu's own. Use at work: adoption at scale needs people embedded with teams, so plan named AI champions inside each Dev/PM/QE group.",
+          "tag": "In the field",
+          "sources": [
+            {
+              "name": "TechNode, Dec 25",
+              "url": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Skill (adoption, this week's theme): pay down the 'verification tax'",
+          "what": "Google's DORA team found 90% of engineers use AI, but time saved writing code gets spent checking it, and higher adoption brings both more throughput and more delivery instability. Their fixes: measure impact (not lines accepted), move review feedback to the author while writing, add test automation, connect AI to internal code and docs, and cut tool sprawl. Use at work: report PR cycle time and change-failure rate, not 'AI-written code %', to leadership.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Google DORA, Mar 10",
+              "url": "https://dora.dev/insights/balancing-ai-tensions/"
+            }
+          ],
+          "via": "gemini",
+          "diagram": "flowchart LR\n  A[\"AI writes code faster\"] --> B[\"Bigger PRs\"]\n  B --> C[\"Review load: verification tax\"]\n  C --> D[\"Fix: tests + author-side review + fewer tools\"]"
+        },
+        {
+          "headline": "Try this week: a 45-minute tool-sprawl audit",
+          "what": "Meet 3 Dev/QE leads for 15 minutes each. Ask: (1) which AI tools do you juggle, (2) where does AI code pile up in review, (3) which automated test could replace one manual review step? Write one page of Q1 targets. Use at work: gives you evidence to cut duplicate tools and fix the slowest review step first.",
+          "tag": "Try this week",
+          "sources": [
+            {
+              "name": "Adapted from Google DORA",
+              "url": "https://dora.dev/insights/balancing-ai-tensions/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US & Austin",
+      "items": [
+        {
+          "headline": "Chip export bill to become law without Trump's signature",
+          "what": "Trump said Sunday he won't sign the Export Controls Modernization Act, calling it unnecessary and harmful to China ties, but will let it become law Jan 1. It requires location checks on exported advanced chips, raises penalties and bans Nvidia Blackwell sales to China.",
+          "tag": "US politics",
+          "sources": [
+            {
+              "name": "PBS NewsHour, Dec 27",
+              "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+            },
+            {
+              "name": "CNBC, Dec 27",
+              "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Immigration: quiet day",
+          "what": "No January 2027 Visa Bulletin or new H-1B / EB-2 rule seen in the last 48 hours.",
+          "tag": "Immigration",
+          "sources": [
+            {
+              "name": "State Dept Visa Bulletin",
+              "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "India sweep Sri Lanka 3-0 with a 17-run win in Pune",
+          "what": "India made 259/6 (Sooryavanshi 66 off 25, Tilak Varma 54, Shreyas Iyer 51); Sri Lanka were all out for 242 despite Shanaka's 76 off 29. Siraj, Dube, Varun Chakravarthy and Axar took two wickets each.",
+          "tag": "Result",
+          "sources": [
+            {
+              "name": "Onmanorama, Dec 27",
+              "url": "https://www.onmanorama.com/sports/cricket/2026/12/27/india-vs-sri-lanka-t20-series-sweep.html"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Make a moon halo with a flashlight (25 min)",
+          "what": "Today's space picture shows rings around the Moon made by tiny ice crystals bending light. In a dim room, shine a flashlight through a clear glass of water onto white paper to see light bend and make colors, then draw the Moon with a glowing ring. Words: luna, hielo, luz, anillo.",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 28",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
+            }
+          ],
+          "via": "gemini",
+          "extra": {
+            "materials": [
+              "Flashlight",
+              "Clear glass of water",
+              "White paper",
+              "Crayons"
+            ],
+            "minutes": 25,
+            "learns": "How ice and water bend light, 4 Spanish words"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "title": "Golden nuggets",
+      "items": [
+        {
+          "headline": "Rings, dogs and arcs around the Moon",
+          "what": "One Manitoba photo caught a colored corona, a 22-degree halo, two 'moon dogs' and arcs above and below, all from moonlight passing through six-sided ice crystals.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 28",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    }
+  ]
+}
