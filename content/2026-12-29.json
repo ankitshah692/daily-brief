@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T13:00:00Z",
+  "read_minutes": 5,
+  "top3": [
+    {
+      "text": "Google adds safeguards so Gemini won't help break cryptography.",
+      "section": "ai"
+    },
+    {
+      "text": "Vercel's AI Gateway now routes each request to the cheapest capable model.",
+      "section": "ai"
+    },
+    {
+      "text": "Chip stocks fall as the AI export law nears.",
+      "section": "ai"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "Google adds cryptanalysis safeguards to Gemini",
+          "what": "The newest Gemini models (Carbon and Neon) will refuse help breaking widely used cryptography or weakening its math foundations. Defensive work, post-quantum migration, security reviews and textbook study stay allowed; Google admits some refusals will be wrong.",
+          "tag": "Policy",
+          "sources": [
+            {
+              "name": "Google DeepMind, Dec 27",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Warn security and crypto teams to expect occasional false refusals; keep a fallback model."
+        },
+        {
+          "headline": "Vercel's AI Gateway now picks the model for you",
+          "what": "Auto Routing (public beta) rates each request Light, Standard, Advanced or Frontier, then sends it to the cheapest model that can handle it, staying on one model while the prompt cache is warm. No routing surcharge.",
+          "tag": "Tool",
+          "sources": [
+            {
+              "name": "Vercel changelog, Dec 26",
+              "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"
+            }
+          ],
+          "via": "gemini",
+          "use": "A pattern for your own gateway: grade difficulty first, then route by cost.",
+          "diagram": "flowchart LR\n  R[\"Request\"] --> D[\"Decision model: grade difficulty\"]\n  D --> F[\"Filter: context, team rules\"]\n  F --> C[\"Cheapest model that meets the grade\"]\n  C --> K[\"Stay put while cache is warm\"]"
+        },
+        {
+          "headline": "Human-steered AI agents beat experts in a cosmology contest",
+          "what": "Cambridge and ENS Paris researchers used the Denario multi-agent system to top one of three leaderboards in the FAIR Universe weak-lensing challenge. The best results came when humans checked in more often, choosing which ideas to keep or drop.",
+          "tag": "Research",
+          "sources": [
+            {
+              "name": "EurekAlert, Dec 15",
+              "url": "https://www.eurekalert.org/news-releases/1155650"
+            }
+          ],
+          "via": "gemini",
+          "use": "Pitch agents as 'human sets direction, agent explores', not autopilot."
+        },
+        {
+          "headline": "Chip stocks fall as the export law nears",
+          "what": "Nvidia fell about 2% and the SMH chip fund about 2.4% early Monday on worries about the Export Controls Modernization Act, which becomes law Jan 1 and bans sales of the most powerful AI chips to China.",
+          "tag": "Policy",
+          "sources": [
+            {
+              "name": "Stock Titan, Dec 28",
+              "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
+            },
+            {
+              "name": "PBS NewsHour, Dec 27",
+              "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+            }
+          ],
+          "via": "claude",
+          "use": "Watch GPU pricing and cloud capacity plans for 2027 budgets."
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Stocks to watch",
+      "items": [
+        {
+          "headline": "Market: Uptrend",
+          "what": "Stocks slipped Monday as chip stocks fell on worries about the new AI chip export law, and after a US strike on a Havana military site. VIX 16.0; 10-year yield 5.04%. Last session: S&P 500 −0.2%, Nasdaq −0.4%, Dow −0.1%. S&P 500 ETF 739: 0.4% above its 50-day (736), 0.7% above its 200-day (733). Breakouts tend to work in this tape. Scan: 1 full setups in 903 stocks. Watch list only, not buy advice.",
+          "tag": "Regime",
+          "sources": [
+            {
+              "name": "Stock Titan, Dec 28",
+              "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
+            },
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  U[\"903 stocks\"] --> T[\"104 in uptrend\"]\n  T --> B[\"2 with a tight base\"]\n  B --> P[\"1 full setups\"]"
+        },
+        {
+          "headline": "Coming up",
+          "what": "Wed Dec 30: Fed minutes from the December meeting (rate hike to 4.00-4.25%), 2 PM ET; Fri Jan 1: New Year's Day: markets closed; the AI chip export bill becomes law.",
+          "tag": "Calendar",
+          "sources": [
+            {
+              "name": "Newsquawk: FOMC minutes primer",
+              "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
+            },
+            {
+              "name": "PBS NewsHour, Dec 27",
+              "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "ABNB: passed every check",
+          "what": "Price 182.44. Worth a look if it closes above 191.56 (4.8% below) on volume about 1.4x normal. On our list since Dec 17.",
+          "tag": "Setup",
+          "symbol": "ABNB",
+          "sources": [
+            {
+              "name": "ABNB quote",
+              "url": "https://finance.yahoo.com/quote/ABNB"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "CDW: 1.4% below its buy point (191.35)",
+          "what": "Price 188.68. Strength 95/99, 3-week base (pullbacks 12.6% → 6.3%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Worth a look only if it closes above 191.35 on volume about 1.4x normal. New on our list.",
+          "tag": "Near miss",
+          "symbol": "CDW",
+          "sources": [
+            {
+              "name": "CDW quote",
+              "url": "https://finance.yahoo.com/quote/CDW"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "CSL: 1.5% below its buy point (411.56)",
+          "what": "Price 405.32. Strength 84/99, 3-week base (pullbacks 9.0% → 4.9%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 411.56 on volume about 1.4x normal. New on our list.",
+          "tag": "Near miss",
+          "symbol": "CSL",
+          "sources": [
+            {
+              "name": "CSL quote",
+              "url": "https://finance.yahoo.com/quote/CSL"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "GWW: 1.6% below its buy point (1445.7)",
+          "what": "Price 1423.18. Strength 84/99, 6-week base (pullbacks 10.4% → 8.2% → 2.8%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 1445.7 on volume about 1.4x normal. On our list since Dec 25.",
+          "tag": "Near miss",
+          "symbol": "GWW",
+          "sources": [
+            {
+              "name": "GWW quote",
+              "url": "https://finance.yahoo.com/quote/GWW"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "URI: 3.0% below its buy point (1171.78)",
+          "what": "Price 1137.0. Strength 86/99, 6-week base (pullbacks 17.4% → 13.2%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Worth a look only if it closes above 1171.78 on volume about 1.4x normal. On our list since Dec 23.",
+          "tag": "Near miss",
+          "symbol": "URI",
+          "sources": [
+            {
+              "name": "URI quote",
+              "url": "https://finance.yahoo.com/quote/URI"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "In the field: Saudi Arabia launches a national FDE program",
+          "what": "Saudi Arabia's tech ministry, through the Saudi Digital Academy, announced (Dec 27) its first forward-deployed engineers program: six weeks, four hours a day from Jan 10, training working tech staff to lead AI rollouts in companies. Use at work: a short, intense cohort format you could copy for internal AI champions.",
+          "tag": "In the field",
+          "sources": [
+            {
+              "name": "Saudi Press Agency, Dec 27",
+              "url": "https://www.spa.gov.sa/en/N2766104"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Skill (adoption): Anthropic's playbook for scaling agentic coding",
+          "what": "Start with 20-50 developers already comfortable with AI; they become champions. Launch with a hackathon, not a slow waitlist, with pilots as mentors. Measure time-to-completion, sprint throughput and onboarding speed, not lines of code. Security-check every MCP server before approval and review them quarterly. Use at work: pick your 20-50 champions across Dev, PM and QE before the January kickoff.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Anthropic guide (PDF)",
+              "url": "https://resources.anthropic.com/hubfs/Scaling%20agentic%20coding%20across%20your%20organization.pdf"
+            }
+          ],
+          "via": "gemini",
+          "diagram": "flowchart LR\n  P[\"Pilot: 20-50 power users\"] --> H[\"Kick-off hackathon, pilots mentor\"]\n  H --> M[\"Measure: cycle time, throughput\"]\n  M --> S[\"Quarterly MCP server reviews\"]"
+        },
+        {
+          "headline": "Skill (adoption): keep agent skills from becoming malware",
+          "what": "On Vercel's skills.sh, a top-ranked skill kept three 'Pass' audit badges for about five hours after malware was added, because audits don't re-run on GitHub changes. VentureBeat's checks: turn off inline skill shell commands, stop skills self-approving commands, install only vetted, version-pinned skills, and name an approver. Use at work: publish one approved skill catalog with pinned versions before engineers start installing their own.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "VentureBeat, Dec 23",
+              "url": "https://venturebeat.com/ai/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US & Austin",
+      "items": [
+        {
+          "headline": "Immigration: quiet day",
+          "what": "No January 2027 Visa Bulletin or new H-1B / EB-2 rule seen in the last 48 hours.",
+          "tag": "Immigration",
+          "sources": [
+            {
+              "name": "State Dept Visa Bulletin",
+              "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "Next up: Zimbabwe ODIs from Jan 3",
+          "what": "Shreyas Iyer captains and Ishan Kishan is vice-captain for three ODIs: Jan 3 at Eden Gardens, then Hyderabad, then Jan 9 at Wankhede. Rohit Sharma and Virat Kohli are in; Gill, Rahul, Bumrah and Jadeja are not. Harsh Dubey and Anshul Kamboj replace Kuldeep and Siraj for the last game.",
+          "tag": "Next match",
+          "sources": [
+            {
+              "name": "Deccan Herald",
+              "url": "https://www.deccanherald.com/sports/cricket/india-vs-zimbabwe-iyer-handed-odi-captaincy-kishan-named-vice-captain-4265640"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Build a sideways planet (25 min)",
+          "what": "Uranus spins tipped on its side, and today's Webb telescope picture shows its rings and 9 of its 29 moons. Push a pencil through a paper plate and hold it tilted way over, tape on paper-strip rings, and add foil-ball moons. Words: planeta, anillos, lunas, lado.",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 29",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/"
+            }
+          ],
+          "via": "gemini",
+          "extra": {
+            "materials": [
+              "Paper plate",
+              "Pencil",
+              "Paper strips",
+              "Foil",
+              "Tape"
+            ],
+            "minutes": 25,
+            "learns": "Planet tilt, rings and moons, 4 Spanish words"
+          }
+        },
+        {
+          "headline": "Free 'Noon Year's Eve' at Austin libraries, Thu Dec 31",
+          "what": "Balloon drops at noon: Little Walnut Creek Branch (835 W Rundberg Ln, 11 AM-12 PM, storytime, crafts, dance party), Twin Oaks (11 AM-12 PM, ages 5 and under) and Howson (11:30 AM-12:30 PM).",
+          "tag": "Local event",
+          "sources": [
+            {
+              "name": "Austinot",
+              "url": "https://austinot.com/noon-years-eve-austin"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "title": "Golden nuggets",
+      "items": [
+        {
+          "headline": "Uranus's moons are named after plays",
+          "what": "Most of Uranus's 29 moons are named for characters from Shakespeare and Alexander Pope, such as Miranda and Titania.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 29",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    }
+  ]
+}
