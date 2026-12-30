@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T13:00:00Z",
+  "read_minutes": 5,
+  "top3": [
+    {
+      "text": "Google confirms an attacker copied Gemini 4 model code.",
+      "section": "ai"
+    },
+    {
+      "text": "Ansible Galaxy was breached Dec 7; check collections pulled since then.",
+      "section": "ai"
+    },
+    {
+      "text": "Telegram open-sources tiny offline speech models for 75 languages.",
+      "section": "ai"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "Google confirms theft of Gemini 4 model code",
+          "what": "An attacker used a flaw involving an employee credential to get into a standalone cloud test environment on Dec 24-25 and copied code for Gemini 4 Hydrogen and Carbon. Google says no customer, user or training data was touched and models weren't tampered with; law enforcement is involved.",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "Google blog, Dec 29",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+            }
+          ],
+          "via": "claude",
+          "use": "Treat test and sandbox environments that hold models or prompts with production-grade credential controls."
+        },
+        {
+          "headline": "Ansible Galaxy was breached weeks before anyone noticed",
+          "what": "Security firm Lava says Ansible's public collection registry was broken into on Dec 7 and found Dec 26; the team confirmed an incident on Dec 28, took the site down and rotated credentials. What was changed is still unknown.",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Next Web, Dec 28",
+              "url": "https://thenextweb.com/news/ansible-galaxy-breach-lava-security-red-hat-offline"
+            }
+          ],
+          "via": "gemini",
+          "use": "List every Galaxy collection pulled since Dec 7 (including mirrors and builds), compare against trusted copies, and rotate keys those systems could reach.",
+          "diagram": "flowchart LR\n  A[\"Dec 7: break-in\"] --> B[\"Dec 26: found, site offline\"]\n  B --> C[\"Dec 28: incident confirmed\"]\n  C --> D[\"You: audit pulls since Dec 7, rotate keys\"]"
+        },
+        {
+          "headline": "Telegram open-sources tiny offline speech models",
+          "what": "TinyASR runs on-device in 75 languages at about 30-38 MB per language (GPL v3). Telegram reports a 7.77% word error rate on FLEURS versus 14.15% for Whisper Tiny, and 10.4% on Hindi versus about 26% for Apple and Google.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "Analytics India Magazine, Dec 28",
+              "url": "https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models"
+            }
+          ],
+          "via": "gemini",
+          "use": "Offline voice input is now cheap; note GPL licensing before shipping it in products."
+        },
+        {
+          "headline": "Anthropic turns off a hidden device check in Claude Desktop",
+          "what": "Researchers found an encrypted module ('Umber Finch') that could collect 136 fields of device data to catch account resellers. Anthropic's Addy Osmani said it didn't read chats and the test is off; the newest app version no longer includes it.",
+          "tag": "Policy",
+          "sources": [
+            {
+              "name": "StockAnalysis, Dec 28",
+              "url": "https://stockanalysis.com/news/anthropic-pulls-claude-desktop-pc-scanning-test/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Ask every AI tool vendor for a written list of telemetry the client collects."
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Stocks to watch",
+      "items": [
+        {
+          "headline": "Market: Uptrend",
+          "what": "Stocks slipped again Tuesday as richly valued Big Tech shares pulled back; about 58% of S&P 500 stocks fell, Treasury yields rose and oil fell. VIX 15.6; 10-year yield 5.07%. Last session: S&P 500 −0.3%, Nasdaq −0.6%, Dow −0.1%. S&P 500 ETF 736: 0.1% above its 50-day (735), 0.4% above its 200-day (734). Breakouts tend to work in this tape. Scan: 1 full setups in 903 stocks. Watch list only, not buy advice.",
+          "tag": "Regime",
+          "sources": [
+            {
+              "name": "AP via La Nación, Dec 29",
+              "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-12292026-nid29122026/"
+            },
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  U[\"903 stocks\"] --> T[\"112 in uptrend\"]\n  T --> B[\"1 with a tight base\"]\n  B --> P[\"1 full setups\"]"
+        },
+        {
+          "headline": "Coming up",
+          "what": "Wed Dec 30: Fed minutes from the December meeting (rate hike to 4.00-4.25%), 2 PM ET; Fri Jan 1: New Year's Day: markets closed; the AI chip export bill becomes law.",
+          "tag": "Calendar",
+          "sources": [
+            {
+              "name": "Newsquawk: FOMC minutes primer",
+              "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
+            },
+            {
+              "name": "PBS NewsHour, Dec 27",
+              "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "ABNB: passed every check",
+          "what": "Price 182.12. Worth a look if it closes above 187.54 (2.9% below) on volume about 1.4x normal. On our list since Dec 17.",
+          "tag": "Setup",
+          "symbol": "ABNB",
+          "sources": [
+            {
+              "name": "ABNB quote",
+              "url": "https://finance.yahoo.com/quote/ABNB"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "DLTR: 0.6% below its buy point (152.04)",
+          "what": "Price 151.14. Strength 88/99, 3-week base (pullbacks 9.8% → 4.7%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 152.04 on volume about 1.4x normal. New on our list.",
+          "tag": "Near miss",
+          "symbol": "DLTR",
+          "sources": [
+            {
+              "name": "DLTR quote",
+              "url": "https://finance.yahoo.com/quote/DLTR"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "GWW: 0.9% below its buy point (1445.7)",
+          "what": "Price 1433.09. Strength 86/99, 6-week base (pullbacks 10.4% → 8.2% → 2.8%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 1445.7 on volume about 1.4x normal. On our list since Dec 25.",
+          "tag": "Near miss",
+          "symbol": "GWW",
+          "sources": [
+            {
+              "name": "GWW quote",
+              "url": "https://finance.yahoo.com/quote/GWW"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "CDW: 1.5% below its buy point (191.35)",
+          "what": "Price 188.5. Strength 95/99, 3-week base (pullbacks 12.6% → 6.3%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Worth a look only if it closes above 191.35 on volume about 1.4x normal. On our list since Dec 29.",
+          "tag": "Near miss",
+          "symbol": "CDW",
+          "sources": [
+            {
+              "name": "CDW quote",
+              "url": "https://finance.yahoo.com/quote/CDW"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "URI: 3.4% below its buy point (1171.78)",
+          "what": "Price 1131.71. Strength 87/99, 6-week base (pullbacks 17.4% → 13.2%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Worth a look only if it closes above 1171.78 on volume about 1.4x normal. On our list since Dec 23.",
+          "tag": "Near miss",
+          "symbol": "URI",
+          "sources": [
+            {
+              "name": "URI quote",
+              "url": "https://finance.yahoo.com/quote/URI"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "In the field: India's IT giants race to staff FDEs",
+          "what": "An Analytics India Magazine report (Dec 29) tallies the push: TCS wants up to roughly 8,900 FDEs, Infosys 6,000 'frontier engineers', LTM 1,000, Tech Mahindra 2,000+, while one recruiter counts only about 1,200 FDE-ready people in India. Use at work: grow your own champions inside Dev, PM and QE rather than waiting to hire scarce FDEs.",
+          "tag": "In the field",
+          "sources": [
+            {
+              "name": "Analytics India Magazine, Dec 29",
+              "url": "https://analyticsindiamag.com/ai-features/2026-made-forward-deployed-engineers-a-hot-hire-finding-them-is-harder"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Skill (adoption): Spotify moved from solo tools to shared agents",
+          "what": "Over 99% of Spotify engineers use AI coding tools weekly; 2.5M+ automated maintenance PRs merged, most with no human review, and a Java migration took three days. Two lessons: standardized codebases make agents work better, and the bottleneck shifts to review (76% more PRs). Use at work: start broad adoption with low-risk, high-volume maintenance migrations, and staff up review before you scale.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Spotify Engineering, Jun 3",
+              "url": "https://engineering.atspotify.com/2026/6/code-with-claude-coding-is-no-longer-the-constraint"
+            }
+          ],
+          "via": "gemini",
+          "diagram": "flowchart LR\n  S[\"Standardize codebases\"] --> A[\"Background agents: maintenance PRs\"]\n  A --> R[\"Review becomes the bottleneck\"]\n  R --> M[\"Shared multi-dev agent sessions\"]"
+        },
+        {
+          "headline": "In the field: a hidden telemetry test dents trust",
+          "what": "Anthropic shut off an undisclosed Claude Desktop device check (Dec 27) after researchers flagged it. Use at work: announce any monitoring of AI tools up front, with scope and retention, so one surprise doesn't stall adoption across 500+ engineers.",
+          "tag": "In the field",
+          "sources": [
+            {
+              "name": "StockAnalysis, Dec 28",
+              "url": "https://stockanalysis.com/news/anthropic-pulls-claude-desktop-pc-scanning-test/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US & Austin",
+      "items": [
+        {
+          "headline": "Immigration: quiet day",
+          "what": "No January 2027 Visa Bulletin or new H-1B / EB-2 rule seen in the last 48 hours.",
+          "tag": "Immigration",
+          "sources": [
+            {
+              "name": "State Dept Visa Bulletin",
+              "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "Vijay Hazare quarter-finals set; Jaiswal over 660 runs",
+          "what": "Karnataka, Mumbai, Vidarbha, Punjab, UP, Andhra, Gujarat and Chhattisgarh made it. Quarters: Jan 2 (Vidarbha v Chhattisgarh, Mumbai v UP) and Jan 3 (Punjab v Andhra, Karnataka v Gujarat); final Jan 8 in Visakhapatnam. Jaiswal averaged over 220 in the league.",
+          "tag": "Domestic",
+          "sources": [
+            {
+              "name": "The Cricket Man, Dec 30",
+              "url": "https://thecricketman2.com/cricket/vijay-hazare-trophy-2026-27-quarter-finals-schedule-qualified-teams-1579/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Next India match: 1st ODI vs Zimbabwe, Sun Jan 3",
+          "what": "At Eden Gardens, Kolkata, with Shreyas Iyer captaining.",
+          "tag": "Next match",
+          "sources": [
+            {
+              "name": "Deccan Herald",
+              "url": "https://www.deccanherald.com/sports/cricket/india-vs-zimbabwe-iyer-handed-odi-captaincy-kishan-named-vice-captain-4265640"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Comet on a stick (30 min)",
+          "what": "Wrap a ball of foil, tape paper or ribbon 'tails' to it, and push it onto a pencil. Fly it around a flashlight 'Sun' and keep the tail pointing away from the light, just like real comets. NASA has the steps in Spanish. Words: cometa, sol, cola, volar.",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "NASA Space Place: Cometa en un palito",
+              "url": "https://spaceplace.nasa.gov/comet-stick/sp/"
+            }
+          ],
+          "via": "gemini",
+          "extra": {
+            "materials": [
+              "Foil",
+              "Paper strips or ribbon",
+              "Pencil",
+              "Tape",
+              "Flashlight"
+            ],
+            "minutes": 30,
+            "learns": "Why comet tails point away from the Sun, 4 Spanish words"
+          }
+        },
+        {
+          "headline": "Free early ball drop at Kerbey Lane, Thu Dec 31",
+          "what": "4-7 PM with kids' games, sparkling toasts and a 6 PM ball drop, at Kerbey Lane (listed for Round Rock and William Cannon). RSVP at kerbeylanecafe.com/nye.",
+          "tag": "Local event",
+          "sources": [
+            {
+              "name": "Community Impact",
+              "url": "https://communityimpact.com/austin/calendar/pancakes-pop-and-an-early-ball-drop-cmx566cua00ep01nzcnlcqxxd/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "title": "Golden nuggets",
+      "items": [
+        {
+          "headline": "Meteors over the road to a new year",
+          "what": "Forty minutes of Geminid meteors stacked over a dark road in southern China, with the Carina Nebula and Milky Way near the horizon.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "NASA APOD, Dec 30",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    }
+  ]
+}
