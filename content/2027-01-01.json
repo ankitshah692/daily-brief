@@ -1,0 +1,373 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T13:00:00Z",
+  "read_minutes": 5,
+  "top3": [
+    {
+      "text": "Anthropic says Claude chat titles went to its fraud vendor for 2.5 years.",
+      "section": "ai"
+    },
+    {
+      "text": "India: new fraud-payback and SIM rules start today.",
+      "section": "india"
+    },
+    {
+      "text": "Adoption week recap: five moves for your Q1 plan.",
+      "section": "fde"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "Anthropic says it sent Claude chat titles to its fraud vendor",
+          "what": "Anthropic disclosed that chat, project and artifact titles from Claude web and Desktop went to fraud-prevention vendor Sift from June 2024 to December 2026 (Claude Code and Duet for parts of 2026), plus some phone location data. It says full chats were not shared, calls it unintentional, and says Sift is deleting the data. Update the mobile app to 1.260709+ and restart Desktop.",
+          "tag": "Privacy",
+          "sources": [
+            {
+              "name": "OfficeChai, Jan 1",
+              "url": "https://officechai.com/ai/anthropic-admits-it-sent-claude-chat-titles-to-fraud-detection-firm-sift-for-two-and-a-half-years/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Treat chat titles as data that leaves the tool: keep customer names and secrets out of titles, and ask every AI vendor which sub-processors see metadata."
+        },
+        {
+          "headline": "Grok 5 opens in limited beta at half price",
+          "what": "SpaceXSI (the former xAI) opened a Grok 5 beta for selected enterprise teams on Dec 31. List API price is $2 in / $6 out per million tokens, 50% off during the beta. The company claims 60 on the Artificial Analysis index vs 34 for Grok 4.7; not independently checked.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "DEV Community",
+              "url": "https://dev.to/kdjayakodylk/grok-5-beta-vs-grok-47-whats-actually-confirmed-for-api-users-and-how-to-prepare-for-a-model-2lji"
+            },
+            {
+              "name": "Particle",
+              "url": "https://particle.news/story/spacexsi-launches-grok-5-beta-for-engineers-and-developers"
+            }
+          ],
+          "via": "gemini",
+          "use": "Add it to your eval set only when you get access; beta pricing and gated access make it a test model, not a production choice yet."
+        },
+        {
+          "headline": "Big AI labs hired outside safety auditors by the year-end deadline",
+          "what": "Semafor reports major labs, including OpenAI, Anthropic and Meta, hired outside safety auditors by Dec 31 under the voluntary White House accord, which has eight signatories. TNW says it couldn't confirm every company's compliance.",
+          "tag": "Policy",
+          "sources": [
+            {
+              "name": "Superpower Daily (citing Semafor), Jan 1",
+              "url": "https://superpowerdaily.com/posts/clayton-says-ai-companies-hired-safety-auditors-by-white-house-deadline"
+            }
+          ],
+          "via": "gemini",
+          "use": "Expect third-party audit reports to become a standard ask in 2027 AI vendor reviews; add them to your security questionnaire."
+        },
+        {
+          "headline": "NAVER's new model acts as a team lead for other models",
+          "what": "HyperCLOVA X OMNI (Dec 30) takes text, images, video and audio in one model and acts as an orchestrator: it splits a job across worker models and tools, runs them in parallel, then merges their reports. It finished 88.3% of 692 Korean web tasks.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "NAVER CLOVA blog, Dec 30",
+              "url": "https://www.clova.ai/en/tech-blog/hyperclova-x-omni-from-ai-that-works-alone-to-ai-that-leads-a-team"
+            }
+          ],
+          "via": "claude",
+          "use": "A clear reference for the orchestrator-worker pattern when you design multi-agent flows.",
+          "diagram": "flowchart LR\n  U[\"Task\"] --> O[\"Orchestrator model\"]\n  O --> W1[\"Worker: search\"]\n  O --> W2[\"Worker: vision\"]\n  O --> W3[\"Worker: tools\"]\n  W1 --> R[\"Merged answer\"]\n  W2 --> R\n  W3 --> R"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Stocks to watch",
+      "items": [
+        {
+          "headline": "Market: Downtrend",
+          "what": "Stocks fell a fourth straight day to end 2026 as oil jumped about 5.6% on reports of possible US strikes on Iran, and hawkish Fed minutes lifted the 10-year yield to 5.21%. VIX 17.7. Last session: S&P 500 −0.9%, Nasdaq −1.0%, Dow −0.9%. S&P 500 ETF 723: 1.4% below its 50-day (734), 1.5% below its 200-day (734). Most breakouts fail in a downtrend; this is a watch-only stretch. Scan: 0 full setups in 903 stocks. Watch list only, not buy advice.",
+          "tag": "Regime",
+          "sources": [
+            {
+              "name": "StockMarketWatch digest, Dec 31",
+              "url": "https://stockmarketwatch.com/digest/2026-12-31"
+            },
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  U[\"903 stocks\"] --> T[\"94 in uptrend\"]\n  T --> B[\"3 with a tight base\"]\n  B --> P[\"0 full setups\"]"
+        },
+        {
+          "headline": "Coming up",
+          "what": "Fri Jan 1: New Year's Day: US markets closed; Mon Jan 4: Markets reopen; first trading day of 2027.",
+          "tag": "Calendar",
+          "sources": [
+            {
+              "name": "StockMarketWatch digest",
+              "url": "https://stockmarketwatch.com/digest/2026-12-31"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "QLYS: 1.3% past its buy point (247.76)",
+          "what": "Price 250.96. Strength 98/99, 3-week base (pullbacks 15.6% → 8.4%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Too late to chase; wait for a new base. On our list since Dec 31.",
+          "tag": "Near miss",
+          "symbol": "QLYS",
+          "sources": [
+            {
+              "name": "QLYS quote",
+              "url": "https://finance.yahoo.com/quote/QLYS"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "CDW: 2.3% below its buy point (191.35)",
+          "what": "Price 186.96. Strength 94/99, 4-week base (pullbacks 12.6% → 6.3%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Worth a look only if it closes above 191.35 on volume about 1.4x normal. On our list since Dec 29.",
+          "tag": "Near miss",
+          "symbol": "CDW",
+          "sources": [
+            {
+              "name": "CDW quote",
+              "url": "https://finance.yahoo.com/quote/CDW"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "CRWD: 2.5% past its buy point (262.9)",
+          "what": "Price 269.57. Strength 98/99, 4-week base (pullbacks 20.2% → 6.1%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Too late to chase; wait for a new base. New on our list.",
+          "tag": "Near miss",
+          "symbol": "CRWD",
+          "sources": [
+            {
+              "name": "CRWD quote",
+              "url": "https://finance.yahoo.com/quote/CRWD"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "REGN: 2.7% below its buy point (1055.05)",
+          "what": "Price 1026.73. Strength 94/99, 3-week base (pullbacks 6.6% → 2.9%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Worth a look only if it closes above 1055.05 on volume about 1.4x normal. New on our list.",
+          "tag": "Near miss",
+          "symbol": "REGN",
+          "sources": [
+            {
+              "name": "REGN quote",
+              "url": "https://finance.yahoo.com/quote/REGN"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "HAE: 4.1% past its buy point (129.36)",
+          "what": "Price 134.63. Strength 97/99, 8-week base (pullbacks 11.6% → 7.0% → 5.4%). Not ready: it had a sharp drop inside the base; it needs a calm week first. Too late to chase; wait for a new base. New on our list.",
+          "tag": "Near miss",
+          "symbol": "HAE",
+          "sources": [
+            {
+              "name": "HAE quote",
+              "url": "https://finance.yahoo.com/quote/HAE"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "In the field: 351 open FDE roles, half want LLM skills",
+          "what": "FDE Pulse counted 351 active forward-deployed engineer openings as of Dec 31, led by Intercom and Narrative (12 each), Databricks and Google (10 each). Median base is $195K across postings that list pay, and 50% ask for LLM, RAG or evals work. Use at work: check your FDE charter against that bar: production RAG, agent workflows and measured evals.",
+          "tag": "In the field",
+          "sources": [
+            {
+              "name": "FDE Pulse, Dec 31",
+              "url": "https://fdepulse.com/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Skill (adoption): a shared knowledge base so wins spread",
+          "what": "Meta's ads team moved engineers from hand-porting proven techniques to reviewing agent proposals backed by a shared record of past runs and results. Agents now do over 60% of that work; Meta reports 3x engineering productivity and about $45M in compute saved. Use at work: start a shared run log where teams record what worked, so agents and people reuse it instead of reinventing it.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "Meta Engineering, Nov 18",
+              "url": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Recap: adoption week in five moves",
+          "what": "1) Measure the verification tax and tool sprawl, not lines of AI code (DORA). 2) Seed 20-50 champions, launch with a hackathon, review MCP servers quarterly (Anthropic). 3) Move from solo copilots to shared agent sessions (Spotify). 4) Small teams plus open docs and one AGENTS.md for people and agents (GitHub, Stack Overflow). 5) Keep trust with open telemetry and a shared record of wins (Meta). Use at work: turn these five into your Q1 adoption plan, one per few weeks.",
+          "tag": "Recap",
+          "sources": [
+            {
+              "name": "Meta Engineering",
+              "url": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/"
+            },
+            {
+              "name": "Stack Overflow blog",
+              "url": "https://stackoverflow.blog/2026/03/26/coding-guidelines-for-ai-agents-and-people-too/"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US & Austin",
+      "items": [
+        {
+          "headline": "Immigration: quiet day",
+          "what": "No new USCIS, H-1B or visa bulletin changes were confirmed for Dec 31 to Jan 1.",
+          "tag": "Immigration",
+          "sources": [
+            {
+              "name": "USCIS newsroom",
+              "url": "https://www.uscis.gov/newsroom"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Texas tightens photo ID for car registration from Jan 10",
+          "what": "Starting Jan 10, TxDMV requires stricter photo ID for title work and standard registration renewals, online, by mail or in person. Accepted IDs include an unexpired US passport, a REAL ID, or a green card; check TxDMV's full list if you hold a visa.",
+          "tag": "Local",
+          "sources": [
+            {
+              "name": "Texas Public Radio, Dec 29",
+              "url": "https://www.tpr.org/transportation/2026-12-29/new-texas-vehicle-registration-renewal-and-photo-id-requirements-begin-in-2027"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: government",
+      "items": [
+        {
+          "headline": "New rules from Jan 1: fraud payback, SIM-bound chat apps",
+          "what": "From today, eligible digital-fraud victims (losses up to Rs 50,000) can get 85% of the loss or Rs 25,000, whichever is lower, once in a lifetime, if reported within five days (RBI). New WhatsApp, Telegram and Signal users must keep their SIM in the device. Banks can skip SMS alerts for payments of Rs 500 or less, and shopping sites must show the lowest price of the past 30 days next to a discount.",
+          "tag": "Rules",
+          "sources": [
+            {
+              "name": "Morung Express (IANS), Dec 30",
+              "url": "https://www.morungexpress.com/from-rs-25000-fraud-compensation-to-whatsapp-sim-rule-what-changes-from-jan-1"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "New aviation rules replace the 1937 Aircraft Rules",
+          "what": "The Bharatiya Vayuyan Niyam, 2026 takes effect today. Airlines must show the full fare with a breakdown of base fare, taxes, fees, cancellation charges and refund policy, and crew get flight and duty-time limits.",
+          "tag": "Aviation",
+          "sources": [
+            {
+              "name": "The Hans India (IANS)",
+              "url": "https://www.thehansindia.com/business/market-compass/govt-notifies-new-aviation-rules-bharatiya-vayuyan-niyam-effective-jan-1-2027-1138423"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "India vs Zimbabwe ODIs start Sunday in Kolkata",
+          "what": "Three ODIs: Jan 3 at Eden Gardens, Jan 6 in Hyderabad, Jan 9 at the Wankhede. Shreyas Iyer captains, Ishan Kishan is vice-captain, and Rohit and Kohli are in the squad. Sikandar Raza leads Zimbabwe.",
+          "tag": "Next match",
+          "sources": [
+            {
+              "name": "Outlook India, Dec 29",
+              "url": "https://www.outlookindia.com/sports/cricket/india-vs-zimbabwe-odis-2027-schedule-squads-live-streaming-all-you-need-to-know-ind-vs-zim"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Make a crater moon",
+          "what": "Press bottle caps and coins into playdough (or stamp them in paint) to make a cratered moon, then add stars. Look at today's NASA sky photo together first. Spanish words: luna (moon), cráter (crater), estrella (star), cometa (comet).",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "NASA APOD, Jan 1",
+              "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/"
+            }
+          ],
+          "via": "gemini",
+          "extra": {
+            "materials": "Playdough or paint, paper, bottle caps, coins",
+            "minutes": 25,
+            "learns": "Craters come from space rocks hitting the Moon; 4 Spanish words"
+          }
+        },
+        {
+          "headline": "Free Winter Pfest at the library, Sat Jan 9",
+          "what": "Pflugerville Public Library, 2-4 PM, for kids 10 and under: winter crafts, games, balloon animals and snacks. Free.",
+          "tag": "Local",
+          "sources": [
+            {
+              "name": "City of Pflugerville",
+              "url": "https://www.pflugervilletx.gov/winter-pfest"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "title": "Golden nuggets",
+      "items": [
+        {
+          "headline": "The whole southern summer sky in one picture",
+          "what": "Zihang Zhou stitched about 11 hours of exposures over a New Zealand coast: the Milky Way, the Carina Nebula, Barnard's Loop and both Magellanic Clouds, with Sirius near the center.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "NASA APOD, Jan 1",
+              "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Roman Space Telescope is parked and nearly ready",
+          "what": "NASA's Roman reached its L2 orbit on Dec 11, and its coronagraph passed a key test on Dec 22 by dimming starlight more than 10 million times. Science operations are due to start in early 2027.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "NASA Roman blog",
+              "url": "https://science.nasa.gov/blogs/roman/2026/"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    }
+  ]
+}
