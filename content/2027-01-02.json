@@ -1,0 +1,325 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T13:00:00Z",
+  "read_minutes": 4,
+  "top3": [
+    {
+      "text": "Independent tests put Grok 5 near the top of the leaderboards.",
+      "section": "ai"
+    },
+    {
+      "text": "Stocks lost about 2% this holiday week to end 2026.",
+      "section": "markets"
+    },
+    {
+      "text": "India vs Zimbabwe ODIs start tomorrow, 2:30 AM Austin time.",
+      "section": "cricket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI: latest and greatest",
+      "items": [
+        {
+          "headline": "Independent tests put Grok 5 near the top",
+          "what": "Artificial Analysis scores Grok 5 at 60, up 25 points on Grok 4.7 and level with Gemini 4 Neon, behind only the top Anthropic and OpenAI models. It ranks #2 on Mercor's APEX-Agents (84.0%) and #3 on SemiAnalysis GDPx. It has a 500K context window and is still request-only.",
+          "tag": "Model",
+          "sources": [
+            {
+              "name": "Latent Space, Dec 31",
+              "url": "https://latent.space/p/ainews-grok-5/"
+            }
+          ],
+          "via": "gemini",
+          "use": "Worth a slot in your agent eval set once you have access; check its terms before using outputs for fine-tuning data."
+        },
+        {
+          "headline": "A real Linux kernel running as WebAssembly",
+          "what": "Pooya Parsa's unkernel compiles the Linux kernel to WebAssembly and handles system calls natively, so it's smaller and faster than emulating a whole PC. unkernel-rs runs Linux 7.x micro-VMs through Wasmtime. Simon Willison sees it as a cheap sandbox for running untrusted code.",
+          "tag": "Tool",
+          "sources": [
+            {
+              "name": "Simon Willison, Dec 31",
+              "url": "https://simonwillison.net/2026/Dec/31/unkernel/"
+            }
+          ],
+          "via": "gemini",
+          "use": "A lightweight option to sandbox code that agents write before it touches real systems.",
+          "diagram": "flowchart LR\n  A[\"Agent writes code\"] --> B[\"unkernel micro-VM (Wasm)\"]\n  B --> C[\"Run and test in isolation\"]\n  C --> D[\"Only passing code reaches real systems\"]"
+        },
+        {
+          "headline": "An open 8B model that plans ablation studies",
+          "what": "ABForge post-trains Qwen-3-8B on ablation traces taken from papers, with an audit loop, so it can pick which part of a system to test and draft a controlled plan (baseline, changed setting, metrics). It doesn't run the experiments. Authors report synthesis scores rising from 51.8 to 67.8; code and weights are posted, license unclear.",
+          "tag": "Research",
+          "sources": [
+            {
+              "name": "ExplainX, Jan 2",
+              "url": "https://explainx.ai/blog/abforge-ablation-experiment-design-llm-qwen-8b-january-2027"
+            }
+          ],
+          "via": "gemini",
+          "use": "Borrow the idea for evals: change one prompt, retrieval or tool setting at a time against a fixed baseline."
+        },
+        {
+          "headline": "Hidden notices in Claude Desktop's anti-fraud code",
+          "what": "A Hacker News user found text in two Claude Desktop anti-fraud modules (Umber Finch, Glistening Summit) saying that explaining the checks would aid fraud, and reports Claude then refused to analyze them. This is one tester's report; ExplainX says Anthropic hasn't commented and that both modules were reportedly pulled.",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "ExplainX, Jan 2",
+              "url": "https://explainx.ai/blog/claude-desktop-fraud-module-notice-prompt-injection-agents-january-2027"
+            }
+          ],
+          "via": "gemini",
+          "use": "Text inside files an agent reads can change its behavior; treat any file or binary content as untrusted input."
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Stocks to watch",
+      "items": [
+        {
+          "headline": "Market: Downtrend",
+          "what": "In the last session (Dec 31) stocks fell a fourth straight day as oil jumped about 5.6% on reports of possible US strikes on Iran and hawkish Fed minutes lifted the 10-year yield to 5.21%. VIX 17.7. S&P 500 ETF 723: 1.4% below its 50-day (734), 1.5% below its 200-day (734). Most breakouts fail in a downtrend; this is a watch-only stretch. Scan: 0 full setups in 903 stocks. Watch list only, not buy advice.",
+          "tag": "Regime",
+          "sources": [
+            {
+              "name": "StockMarketWatch digest, Dec 31",
+              "url": "https://stockmarketwatch.com/digest/2026-12-31"
+            },
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude",
+          "diagram": "flowchart LR\n  U[\"903 stocks\"] --> T[\"94 in uptrend\"]\n  T --> B[\"3 with a tight base\"]\n  B --> P[\"0 full setups\"]"
+        },
+        {
+          "headline": "Week in review",
+          "what": "This week: S&P 500 −2.2%, Nasdaq −2.8%, Dow −2.0%.",
+          "tag": "Recap",
+          "sources": [
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "Next week",
+          "what": "Mon Jan 4: Markets reopen; first trading day of 2027; Tue Jan 5: JOLTS job openings (Nov), 10 AM ET; Fri Jan 8: December jobs report, 8:30 AM ET.",
+          "tag": "Calendar",
+          "sources": [
+            {
+              "name": "BLS release schedule, Jan 2027",
+              "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "How this week's names did",
+          "what": "Week change: BTSG −3.4%, HAE +0.6%, CDW +1.1%, DLTR −0.4%, QLYS +6.4%, CRWD +4.9%, REGN −1.6%. No longer in an uptrend: ABNB, GWW, URI, CSL.",
+          "tag": "Recap",
+          "sources": [
+            {
+              "name": "SPY quote",
+              "url": "https://finance.yahoo.com/quote/SPY"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "On deck Monday: QLYS: 1.3% past its buy point (247.76)",
+          "what": "Price 250.96. Strength 98/99, 3-week base (pullbacks 15.6% → 8.4%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Too late to chase; wait for a new base. On our list since Dec 31.",
+          "tag": "Near miss",
+          "symbol": "QLYS",
+          "sources": [
+            {
+              "name": "QLYS quote",
+              "url": "https://finance.yahoo.com/quote/QLYS"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "On deck Monday: CDW: 2.3% below its buy point (191.35)",
+          "what": "Price 186.96. Strength 94/99, 4-week base (pullbacks 12.6% → 6.3%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Worth a look only if it closes above 191.35 on volume about 1.4x normal. On our list since Dec 29.",
+          "tag": "Near miss",
+          "symbol": "CDW",
+          "sources": [
+            {
+              "name": "CDW quote",
+              "url": "https://finance.yahoo.com/quote/CDW"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "On deck Monday: CRWD: 2.5% past its buy point (262.9)",
+          "what": "Price 269.57. Strength 98/99, 4-week base (pullbacks 20.2% → 6.1%). Not ready: its last pullback isn't tight enough yet; it needs one more quiet week. Too late to chase; wait for a new base. On our list since Jan 1.",
+          "tag": "Near miss",
+          "symbol": "CRWD",
+          "sources": [
+            {
+              "name": "CRWD quote",
+              "url": "https://finance.yahoo.com/quote/CRWD"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "title": "FDE corner",
+      "items": [
+        {
+          "headline": "In the field: what Anthropic asks its FDEs to ship",
+          "what": "Anthropic's live FDE listings (checked Dec 31) center on shipping MCP servers, sub-agents and agent skills inside customer systems, then feeding repeat patterns back to product. Interviews ask 'Why did you use an LLM here at all?' US base pay runs $280K-$320K, up to $405K for Staff FDE, Life Sciences. Use at work: make 'why an LLM here?' a required line in every team's AI design review.",
+          "tag": "In the field",
+          "sources": [
+            {
+              "name": "AI Codex, updated Dec 31",
+              "url": "https://www.aicodex.to/articles/anthropic-forward-deployed-engineer"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "Skill (adoption): find the power-user gap",
+          "what": "OpenAI's enterprise data shows frontier users send 6x more messages than the median worker, and 17x more for coding. About 20% of enterprise messages now go through reusable custom GPTs or Projects. Use at work: measure usage by person, not licenses, and turn your top users' workflows into shared skills so the middle catches up.",
+          "tag": "Skill",
+          "sources": [
+            {
+              "name": "OpenAI, State of Enterprise AI (Dec 2025)",
+              "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US & Austin",
+      "items": [
+        {
+          "headline": "Immigration: quiet day",
+          "what": "No new USCIS, H-1B or visa bulletin changes were confirmed for Jan 1 to 2.",
+          "tag": "Immigration",
+          "sources": [
+            {
+              "name": "USCIS newsroom",
+              "url": "https://www.uscis.gov/newsroom"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "New law bans Chinese-linked cars for at least 15 years",
+          "what": "Trump signed a bill banning the import, manufacture and sale of vehicles tied to China, Russia, Iran or North Korea, including some car software, hardware and in-vehicle AI. It lapses after 15 years unless Commerce extends it in 5-year steps.",
+          "tag": "US politics",
+          "sources": [
+            {
+              "name": "FOX 7 Austin, Dec 31",
+              "url": "https://www.fox7austin.com/news/trump-signs-law-banning-chinese-vehicles"
+            }
+          ],
+          "via": "claude"
+        },
+        {
+          "headline": "A younger Congress is sworn in Sunday",
+          "what": "The 120th Congress starts Jan 3 with more than 100 new members. The 110 new House members are on average more than 10 years younger than the people they replace.",
+          "tag": "US politics",
+          "sources": [
+            {
+              "name": "KBTX (Gray), Dec 24",
+              "url": "https://www.kbtx.com/2026/12/24/generational-change-new-members-replace-longtime-lawmakers-120th-congress/?outputType=amp"
+            }
+          ],
+          "via": "gemini"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Indian cricket",
+      "items": [
+        {
+          "headline": "India vs Zimbabwe 1st ODI is tomorrow",
+          "what": "Sun Jan 3 at Eden Gardens, 2:00 PM IST, which is 2:30 AM Sunday in Austin. Shreyas Iyer captains; Rohit and Kohli return. Then Jan 6 in Hyderabad and Jan 9 in Mumbai, same time.",
+          "tag": "Next match",
+          "sources": [
+            {
+              "name": "Khel Now",
+              "url": "https://khelnow.com/cricket/ind-vs-zim-odis-2027-full-schedule-202612"
+            },
+            {
+              "name": "Outlook India, Dec 29",
+              "url": "https://www.outlookindia.com/sports/cricket/india-vs-zimbabwe-odis-2027-schedule-squads-live-streaming-all-you-need-to-know-ind-vs-zim"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids corner",
+      "items": [
+        {
+          "headline": "Build a spaceship window",
+          "what": "Look at today's NASA photo taken from a spaceship window, then cut a circle out of a paper plate, tape dark paper behind it, and dot a band of stars across it for the Milky Way. Spanish words: galaxia (galaxy), ventana (window), nave (spaceship), estrella (star).",
+          "tag": "Activity",
+          "sources": [
+            {
+              "name": "NASA APOD, Jan 2",
+              "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/"
+            }
+          ],
+          "via": "gemini",
+          "extra": {
+            "materials": "Paper plate, scissors, dark paper, tape, white or yellow crayons",
+            "minutes": 25,
+            "learns": "What our galaxy looks like from orbit; 4 Spanish words"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "title": "Golden nuggets",
+      "items": [
+        {
+          "headline": "Our galaxy seen from a spaceship window",
+          "what": "Astronaut Don Pettit shot the Milky Way, both Magellanic Clouds and the Southern Cross through a window of a Dragon capsule docked at the ISS, about 400 km up.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "NASA APOD, Jan 2",
+              "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/"
+            }
+          ],
+          "via": "gemini"
+        },
+        {
+          "headline": "NASA's new law aims at a Moon outpost",
+          "what": "Trump signed the 2026 NASA Authorization Act on Dec 30. It backs Artemis and a lunar outpost, with first pieces prioritized by the end of 2030, and keeps the ISS flying through September 2032.",
+          "tag": "Space",
+          "sources": [
+            {
+              "name": "SpacePolicyOnline",
+              "url": "https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law/"
+            }
+          ],
+          "via": "claude"
+        }
+      ]
+    }
+  ]
+}
